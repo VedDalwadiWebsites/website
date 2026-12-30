@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bay Area Concrete &amp; Rentals: concrete, tools, trailers and party rentals, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Bay Area Concrete &amp; Rentals, a rental yard at 5525 Red Bluff Rd in Pasadena, Texas: tow-it-yourself concrete, tools, trailers, propane, tents and margarita machines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;900&display=swap">
+<style>
+/* Hallmark · shape: The Site Plan, the page is drawn to scale like a yard plan, then lists the whole yard A to Z · genre: editorial · theme: custom · job: visit · idea: "One yard rents you the patio and the party on it, so the first screen is the biggest tent, drawn to scale, with one trailer of concrete poured in the corner" · vibe: "poured gray, kelly green, blunt, measured"
+ * paper: oklch(82% 0.007 140) · accent: kelly green, used as ground · display: Libre Franklin 900 · body: Libre Franklin · hero: a green 40 by 80 rectangle holding the headline, a 9 by 9 gray slab in its corner · nav: the name and two links on one line · footer: plain notes and photo credits · imagery: photographs, 6 · signature: the tent and the slab at one scale
+ * axes: mid/grotesk-heavy/chromatic-green · posture: committed (gray is the concrete, green is the tent and whatever you picked) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V4 · weakest: R, the finder also had a search box; the A to Z order and five filters do that job without it */
+/* Hallmark · waive 26b · no control on the page is ever disabled, the only inputs are six always-on radio buttons · the item finder has nothing to switch off */
+:root {
+  --color-slab: oklch(82% 0.007 140); --color-slab-light: oklch(91.5% 0.006 140); --color-joint: oklch(58% 0.01 145);
+  --color-green: oklch(52% 0.15 152); --color-seam: oklch(44% 0.12 152); --color-green-deep: oklch(33% 0.085 153); --color-on-green: oklch(97% 0.008 150);
+  --color-ink: oklch(20% 0.015 150); --color-ink-2: oklch(35% 0.012 150);
+  --font-display: "Libre Franklin", "Arial Black", ui-sans-serif, sans-serif; --font-body: "Libre Franklin", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.6vw + 1rem, 1.5rem);
+  --text-item: clamp(1.25rem, 1.5vw + 0.8rem, 2rem); --text-say: clamp(1.625rem, 2.2vw + 0.9rem, 2.75rem); --text-section: clamp(2.5rem, 5.2vw + 0.8rem, 5.25rem);
+  --space-2xs: 3px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --gutter: clamp(20px, 3.75vw, 48px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { container-type: inline-size; background: var(--color-slab); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-green-deep); color: var(--color-on-green); }
+h1, h2, h3, p, ul, dl, dd, figure, address, fieldset { margin: 0; padding: 0; border: 0; }
+ul { list-style: none; }
+legend { padding: 0 0 var(--space-xs); }
+address { font-style: normal; }
+img { display: block; width: 100%; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+h1, h2, h3, .say, .item, .name { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.025em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 0.98; text-wrap: balance; }
+.say { font-size: var(--text-say); line-height: 1.1; text-wrap: balance; }
+p { text-wrap: pretty; }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.wrap { padding-inline: var(--edge); }
+.on-green { background: var(--color-green); color: var(--color-on-green); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: var(--space-sm) var(--space-lg); background: var(--color-ink); color: var(--color-on-green); font-weight: 600; font-size: var(--text-lead); line-height: 1.2; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: var(--color-green-deep); }
+.btn:active { transform: translateY(1px); }
+
+.notice { background: var(--color-ink); color: var(--color-on-green); padding: var(--space-xs) var(--space-sm); font-size: var(--text-xs); line-height: 1.35; text-align: center; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 60px; }
+.name { font-size: clamp(1.1875rem, 1vw + 0.85rem, 1.625rem); line-height: 1.1; }
+.top nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+
+/* the tent is 80 by 40 feet: 8 by 4 bays of 10 feet. On a phone it turns upright, 4 by 8 */
+.tent { container-type: inline-size; }
+.tent-in { --bay: calc(100cqw / 8); position: relative; display: grid; grid-template: repeat(4, var(--bay)) / repeat(8, var(--bay)); background-image: linear-gradient(to right, var(--color-seam) 1px, transparent 1px), linear-gradient(to bottom, var(--color-seam) 1px, transparent 1px); background-size: var(--bay) var(--bay); background-position: -1px -1px; }
+h1 { grid-area: 1 / 1 / 3 / 6; padding: calc(0.2 * var(--bay)) 0 0 calc(0.24 * var(--bay)); font-size: calc(0.655 * var(--bay)); line-height: 0.96; letter-spacing: -0.035em; }
+h1 span { display: block; }
+.act { grid-area: 3 / 1 / 5 / 6; align-self: end; display: grid; gap: var(--space-md); justify-items: start; padding: 0 0 calc(0.24 * var(--bay)) calc(0.24 * var(--bay)); max-width: 36rem; }
+.under { grid-area: 1 / 6 / 4 / 9; }
+.under img { height: 100%; object-fit: cover; }
+.slab { grid-area: 4 / 8 / 5 / 9; place-self: center; width: 90%; height: 90%; }
+.slab img { height: 100%; object-fit: cover; }
+.slab-note { grid-area: 4 / 6 / 5 / 8; align-self: center; padding-right: calc(0.12 * var(--bay)); font-size: var(--text-sm); line-height: 1.35; text-align: right; }
+.slab-note b { font-weight: 600; }
+.key { padding-block: var(--space-sm) 0; font-size: var(--text-sm); color: var(--color-ink-2); max-width: 72rem; text-wrap: pretty; }
+
+.finder { padding-block: var(--space-4xl); }
+.finder .lead { margin-top: var(--space-md); }
+.picks { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-block: var(--space-xl) var(--space-md); }
+.picks label { position: relative; display: inline-flex; align-items: center; min-height: 48px; padding: var(--space-xs) var(--space-md); border: 2px solid var(--color-ink); font-weight: 600; cursor: pointer; }
+.picks label:hover { background: var(--color-slab-light); }
+.picks label:has(:checked) { background: var(--color-green); border-color: var(--color-green); color: var(--color-on-green); }
+.picks label:has(:focus-visible) { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+.picks input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.walk { display: flex; flex-wrap: wrap; gap: var(--space-2xs); padding: var(--space-2xs); background: var(--color-joint); }
+.item { flex: 1 1 auto; padding: var(--space-lg) var(--space-lg) var(--space-lg) var(--space-md); background: var(--color-slab-light); font-size: var(--text-item); line-height: 1.1; }
+.finder:has(#f-concrete:checked) .item:not([data-in~="concrete"]), .finder:has(#f-tools:checked) .item:not([data-in~="tools"]), .finder:has(#f-trailers:checked) .item:not([data-in~="trailers"]), .finder:has(#f-propane:checked) .item:not([data-in~="propane"]), .finder:has(#f-party:checked) .item:not([data-in~="party"]) { display: none; }
+.finder:has(.picks input:checked:not(#f-all)) .item { background: var(--color-green); color: var(--color-on-green); }
+.finder .ask { margin-top: var(--space-lg); }
+
+.concrete { background: var(--color-slab-light); }
+.haul { display: grid; gap: var(--space-xl) var(--space-2xl); padding-block: var(--space-3xl); }
+.haul > div { display: grid; align-content: center; gap: var(--space-lg); }
+.sizes { padding-bottom: var(--space-4xl); }
+.sizes h3 { font-size: var(--text-say); line-height: 1.1; }
+.squares { container-type: inline-size; margin-block: var(--space-xl) var(--space-lg); }
+.squares ul { --ft: calc((100cqw - var(--space-lg)) / 17); display: grid; grid-template-columns: auto auto; justify-content: start; align-items: end; gap: var(--space-lg); }
+.squares li { --side: calc(var(--n) * var(--ft)); width: max(var(--side), 6rem); font-size: var(--text-sm); line-height: 1.35; }
+.squares i { display: block; width: var(--side); height: var(--side); margin-bottom: var(--space-xs); background: var(--color-joint) url("img/concrete.jpg") 0 100% / calc(9 * var(--ft)); }
+.squares b { display: block; font-size: var(--text-lead); font-weight: 900; letter-spacing: -0.02em; }
+
+.birthday { display: grid; }
+.birthday .words { display: grid; align-content: center; gap: var(--space-lg); padding-block: var(--space-3xl); }
+.birthday h2 { font-size: clamp(3rem, 7.6vw, 7.25rem); line-height: 0.96; letter-spacing: -0.035em; }
+.birthday p { max-width: 34rem; }
+.birthday img { height: 100%; max-height: 420px; object-fit: cover; }
+
+.party { padding-block: var(--space-4xl); }
+.party .head { display: grid; gap: var(--space-lg) var(--space-2xl); }
+.shots { display: grid; gap: var(--space-2xs); margin-top: var(--space-2xl); }
+.shots img { height: 100%; object-fit: cover; }
+
+.tow { padding-block: var(--space-4xl); display: grid; gap: var(--space-xl) var(--space-2xl); }
+.tow h2 { max-width: 9em; }
+.tow li { font-family: var(--font-display); font-weight: 900; font-size: var(--text-section); line-height: 1.12; letter-spacing: -0.03em; color: var(--color-green-deep); }
+
+.visit { padding-block: var(--space-3xl); display: grid; gap: var(--space-2xl); }
+.visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.reach { display: grid; gap: var(--space-xl) var(--space-2xl); }
+.reach > div { display: grid; align-content: start; justify-items: start; gap: var(--space-md); }
+.hours { width: 100%; max-width: 24rem; border-collapse: collapse; font-size: var(--text-lead); font-variant-numeric: tabular-nums; }
+.hours th, .hours td { padding: var(--space-xs) 0; text-align: left; font-weight: 400; }
+.hours td { font-weight: 600; }
+.mail { font-size: var(--text-lead); font-weight: 600; overflow-wrap: anywhere; }
+
+footer { background: var(--color-green-deep); color: var(--color-on-green); padding-block: var(--space-2xl); font-size: var(--text-sm); }
+footer .cols { display: grid; gap: var(--space-xl) var(--space-2xl); }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (min-width: 760px) {
+  .haul { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .tow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .birthday { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .birthday .words { padding-right: var(--space-2xl); }
+  .birthday img { max-height: none; }
+  .party .head, footer .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; }
+  footer .cols { align-items: start; }
+  .shots { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .reach { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .squares ul { --ft: calc((100cqw - 3 * var(--space-xl)) / 27.7); grid-template-columns: repeat(4, auto); gap: var(--space-xl); justify-content: space-between; }
+  .squares li { width: var(--side); }
+}
+@media (max-width: 759px) {
+  .tent-in { --bay: calc(100cqw / 4); grid-template: repeat(8, var(--bay)) / repeat(4, var(--bay)); }
+  h1 { grid-area: 1 / 1 / 4 / 5; padding: calc(0.2 * var(--bay)) 0 0 var(--space-md); font-size: calc(0.545 * var(--bay)); line-height: 1; }
+  .act { grid-area: 3 / 1 / 6 / 5; align-self: start; padding: calc(0.1 * var(--bay)) var(--space-md) 0; }
+  .under { grid-area: 6 / 1 / 8 / 5; }
+  .slab { grid-area: 8 / 4 / 9 / 5; }
+  .slab-note { grid-area: 8 / 1 / 9 / 4; padding-right: var(--space-sm); }
+  .top .opt { display: none; }
+  .finder, .party { padding-top: var(--space-3xl); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="notice">Unofficial design concept. Not the official website of Bay Area Concrete &amp; Rentals.</p>
+<header class="top wrap">
+  <p class="name">Bay Area Concrete &amp; Rentals</p>
+  <nav aria-label="Page">
+    <a class="opt" href="#find">Find an item</a>
+    <a href="#visit">Hours</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="tent">
+      <div class="tent-in on-green">
+        <h1><span>Pour the patio,</span> <span>then throw</span> <span>the party.</span></h1>
+        <div class="act">
+          <p class="lead">Tow-it-yourself concrete, tools, trailers, propane and party rentals in Pasadena, Texas.</p>
+          <a class="btn" href="tel:+12814798394">Call (281) 479-8394</a>
+        </div>
+        <figure class="under"><img src="img/tent.jpg" width="1500" height="999" fetchpriority="high" alt="Guests on white folding chairs under a long white frame tent on a lawn by the water"></figure>
+        <p class="slab-note"><b>One trailer of concrete</b><br>9 by 9 feet, 4 inches thick</p>
+        <figure class="slab"><img src="img/concrete.jpg" width="560" height="560" alt=""></figure>
+      </div>
+      <p class="key">Drawn to scale. The whole rectangle is their biggest tent, 40 by 80 feet. Each square is their smallest, 10 by 10, and the gray slab fits inside it.</p>
+    </section>
+  </div>
+
+  <section class="finder wrap" id="find">
+    <h2>The whole yard, A to Z.</h2>
+    <p class="lead">Alphabetical, which puts the crawfish pots beside the cut-off saw.</p>
+    <fieldset class="picks">
+      <legend class="lead">Show me</legend>
+      <label><input type="radio" name="f" id="f-all" checked>Everything</label>
+      <label><input type="radio" name="f" id="f-concrete">Concrete</label>
+      <label><input type="radio" name="f" id="f-tools">Tools</label>
+      <label><input type="radio" name="f" id="f-trailers">Trailers</label>
+      <label><input type="radio" name="f" id="f-propane">Propane</label>
+      <label><input type="radio" name="f" id="f-party">Party</label>
+    </fieldset>
+    <ul class="walk">
+      <li class="item" data-in="trailers">Box trailer, enclosed</li>
+      <li class="item" data-in="trailers">Car hauler</li>
+      <li class="item" data-in="party">Chairs</li>
+      <li class="item" data-in="concrete">Concrete by the quarter yard</li>
+      <li class="item" data-in="concrete tools">Concrete tools</li>
+      <li class="item" data-in="party">Crawfish pots</li>
+      <li class="item" data-in="concrete tools">Cut-off saw</li>
+      <li class="item" data-in="tools">Engine hoist</li>
+      <li class="item" data-in="tools">Fans, Port-a-Cool</li>
+      <li class="item" data-in="party">Hot dog machine</li>
+      <li class="item" data-in="trailers">Lowboy trailer</li>
+      <li class="item" data-in="party">Margarita machine</li>
+      <li class="item" data-in="trailers">Motorcycle trailer</li>
+      <li class="item" data-in="party">Popcorn machine</li>
+      <li class="item" data-in="propane">Propane hoses and fittings</li>
+      <li class="item" data-in="propane">Propane refills</li>
+      <li class="item" data-in="propane">Propane tanks, new</li>
+      <li class="item" data-in="tools">Refrigerator dollies</li>
+      <li class="item" data-in="tools">Roto hammers</li>
+      <li class="item" data-in="propane">RV propane</li>
+      <li class="item" data-in="tools">Sink auger</li>
+      <li class="item" data-in="party">Sno-cone machine</li>
+      <li class="item" data-in="party">Tables</li>
+      <li class="item" data-in="propane">Tank certification and repair</li>
+      <li class="item" data-in="party">Tents</li>
+      <li class="item" data-in="concrete tools">Wheelbarrows</li>
+    </ul>
+    <p class="ask lead">Call to check that it is in for your date: <a href="tel:+12814798394">(281) 479-8394</a>.</p>
+  </section>
+
+  <div class="concrete">
+    <section class="haul wrap">
+      <figure><img src="img/pour.jpg" width="1500" height="1000" loading="lazy" alt="Wet concrete sliding out of a mixer drum into a wheelbarrow"></figure>
+      <div>
+        <h2>You tow it home wet.</h2>
+        <p class="lead">Ready-mixed concrete, 2,500 to 4,000 PSI, in a trailer behind your truck.</p>
+        <p class="say">Bring a driver license and a 2-inch ball. You get 3 hours a load.</p>
+      </div>
+    </section>
+    <section class="sizes wrap">
+      <h3>Buy it by the quarter yard, up to one yard a trailer.</h3>
+      <div class="squares">
+        <ul>
+          <li style="--n:4.5"><i></i><b>¼ yard</b>20 square feet</li>
+          <li style="--n:6.36"><i></i><b>½ yard</b>40 square feet</li>
+          <li style="--n:7.8"><i></i><b>¾ yard</b>61 square feet</li>
+          <li style="--n:9"><i></i><b>1 yard</b>81 square feet</li>
+        </ul>
+      </div>
+      <p>Squares are to scale, for a slab 4 inches thick with nothing spilled. Order a little over.</p>
+    </section>
+  </div>
+
+  <section class="tow wrap">
+    <h2>Four kinds of trailer for everything else you haul.</h2>
+    <ul>
+      <li>Lowboy</li>
+      <li>Car hauler</li>
+      <li>Enclosed box</li>
+      <li>Motorcycle</li>
+    </ul>
+  </section>
+
+  <section class="birthday on-green">
+    <div class="words wrap">
+      <h2>Free propane on your birthday.</h2>
+      <p class="lead">They fill one 20 lb tank free on the day. Call first to confirm.</p>
+      <p>The rest of the year they fill tanks and RVs, sell new tanks, and certify and repair the one you have.</p>
+    </div>
+    <figure><img src="img/tank.jpg" width="1100" height="1436" loading="lazy" alt="A white 20 pound propane tank standing on the ground"></figure>
+  </section>
+
+  <section class="party">
+    <div class="wrap head">
+      <h2>Tents, tables and a margarita machine.</h2>
+      <p class="lead">Tents start at 10 by 10 feet, which just covers a one-yard patio. There are machines for popcorn, hot dogs and sno-cones too, and pots for crawfish.</p>
+    </div>
+    <div class="shots wrap">
+      <img src="img/margarita.jpg" width="1100" height="876" loading="lazy" alt="A frosty margarita in a green-rimmed glass with a slice of lime">
+      <img src="img/popcorn.jpg" width="1300" height="867" loading="lazy" alt="Popcorn spilling out of the steel kettle of a popcorn machine">
+    </div>
+  </section>
+
+  <section class="visit concrete wrap" id="visit">
+    <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=5525+Red+Bluff+Rd%2C+Pasadena%2C+TX+77505">5525 Red Bluff Rd, Pasadena, TX 77505</a></h2>
+    <div class="reach">
+      <div>
+        <table class="hours">
+          <tr><th scope="row">Monday to Friday</th><td>8 to 5</td></tr>
+          <tr><th scope="row">Saturday</th><td>8 to 1</td></tr>
+          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+        </table>
+      </div>
+      <div>
+        <a class="btn" href="tel:+12814798394">Call (281) 479-8394</a>
+        <a class="mail" href="mailto:sales@bayarearentalsinc.com">sales@bayarearentalsinc.com</a>
+      </div>
+      <p class="lead">A husband and wife opened the yard in 1983. It is still family owned.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of Bay Area Concrete &amp; Rentals.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul data-credits>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Highlights_from_our_September_wedding_(29144992244).jpg">Highlights from our September wedding</a> by vastateparksstaff, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Finishing_the_poured_concrete_foundation_for_a_future_facility_power_substation._08-06-2019_(48497492092).jpg">Finishing the poured concrete foundation for a future facility power substation</a> by MTA Capital Construction Mega Projects, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped and color adjusted</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:KM23-_Goldie_River_SWA_Huts_(7936949).jpg">KM23: Goldie River SWA Huts</a> by Lance Cpl. Ricardo Ramirez, U.S. Marine Corps, public domain, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Propane_tank_20lb.jpg">Propane tank 20lb</a> by Hustvedt, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Maya_Restaurant_-_2021-10-14_-_Sarah_Stierch_02.jpg">Maya Restaurant, 2021-10-14</a> by Sarah Stierch, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:POPCORN_MACHINE_MAKER_POPPER.jpg">Popcorn machine maker popper</a> by Bharathesha Alasandemajalu, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

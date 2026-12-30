@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Arjona Upholstery: furniture, boats, aircraft and convertible tops, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Arjona Upholstery, a shop at 424 Pasadena Blvd in Pasadena, Texas for furniture, boat and aircraft upholstery and convertible tops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@700&family=Figtree:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Channel Back, four jobs side by side like the padded channels of one chair · genre: editorial · theme: custom · job: visit · idea: "A sofa, a boat, a plane and a convertible are one trade here, so all four sit in one teal seat back" · vibe: "deep teal velvet, mahogany arm, sea mist"
+ * paper: oklch(29% 0.052 200) · accent: oklch(30% 0.055 40) · display: Besley · body: Figtree · hero: headline over four photographs whose rounded tops form a channel-back chair · nav: name left, two links right · footer: plain notes and photo credits · imagery: photographs, 6 files from 5 photos, blues shifted to teal · signature: the channel back
+ * axes: dark/roman-slab/warm · posture: full palette (deep teal is the shop, lit teal is the nap brushed the other way, mist is the show car, mahogany is the visit) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, four photographs compete with the headline; gave the headline the full width above them and put every photo in the same teal */
+/* Hallmark · dismissed F4 · the call button swaps ground with its section, one recipe in two tones */
+:root {
+  --color-teal: oklch(29% 0.052 200); --color-teal-deep: oklch(22% 0.04 202); --color-nap: oklch(38% 0.068 197);
+  --color-mist: oklch(92% 0.022 195); --color-foam: oklch(96% 0.012 190); --color-foam-2: oklch(84% 0.03 195);
+  --color-mahogany: oklch(30% 0.055 40);
+  --font-display: "Besley", Rockwell, ui-serif, serif; --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1.05rem, 1.5rem);
+  --text-name: clamp(1.25rem, 1.8vw, 1.625rem); --text-label: clamp(1.0625rem, 1.75vw, 1.5rem);
+  --text-section: clamp(2.125rem, 4.6vw, 4.375rem); --text-display: clamp(2.375rem, 7.3vw, 6.75rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --gutter: clamp(20px, 3.4vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--color-foam-2) var(--color-teal); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { container-type: inline-size; background: var(--color-teal); color: var(--color-foam); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-foam); color: var(--color-teal-deep); }
+h1, h2, p, ul, figure, address { margin: 0; padding: 0; }
+ul { list-style: none; }
+address { font-style: normal; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, .name, figcaption { font-family: var(--font-display); font-weight: 700; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance; }
+p, li { text-wrap: pretty; }
+.wrap { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.keep { white-space: nowrap; }
+
+.notice { padding: var(--space-xs) var(--space-sm); background: var(--color-teal-deep); font-size: var(--text-sm); line-height: 1.3; text-align: center; text-wrap: balance; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: var(--space-xs) var(--space-lg); border-radius: 4px; background: var(--color-foam); color: var(--color-teal-deep); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.btn:hover, .btn:active { background: var(--color-foam-2); }
+.btn:focus-visible { outline-color: var(--color-foam); }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); min-height: 68px; }
+.name { font-size: var(--text-name); line-height: 1.15; }
+.top nav { display: flex; gap: var(--space-lg); }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; }
+h1 { padding-top: var(--space-md); font-size: var(--text-display); line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }
+h1 span { display: block; }
+.act { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); padding-block: var(--space-lg) var(--space-xl); }
+
+/* the channel back: rounded tops, the middle two standing higher, all four seated on one line */
+.back { display: grid; grid-template-columns: minmax(0, 10fr) minmax(0, 11fr) minmax(0, 10fr) minmax(0, 14fr); gap: var(--space-xs); align-items: end; padding-bottom: var(--space-3xl); }
+.back img { width: 100%; height: clamp(340px, 34cqw, 500px); object-fit: cover; border-radius: 50% 50% 0 0 / 13% 13% 0 0; }
+.back figure:nth-child(1) img, .back figure:nth-child(4) img { height: calc(clamp(340px, 34cqw, 500px) - var(--space-xl)); }
+.back figcaption { padding-top: var(--space-md); font-size: var(--text-label); line-height: 1.2; letter-spacing: -0.01em; }
+
+.show { background: var(--color-mist); color: var(--color-teal-deep); padding-block: var(--space-3xl) 0; }
+.show div { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-lg) var(--space-2xl); align-items: end; padding-bottom: var(--space-2xl); }
+.show img { width: min(100%, 1800px); margin-inline: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 45%; }
+
+.ask { background: var(--color-nap); padding-block: var(--space-4xl); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); }
+.ask ul { display: grid; gap: var(--space-lg); align-content: start; }
+.ask li { font-size: var(--text-lead); line-height: 1.4; }
+.ask strong { display: block; font-weight: 600; }
+
+.nap { background: var(--color-nap); }
+.nap img { width: 100%; height: clamp(170px, 25cqw, 420px); object-fit: cover; }
+.visit { background: var(--color-mahogany); padding-block: var(--space-3xl); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-2xl); }
+.visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.visit h2 a:hover { text-decoration-thickness: 5px; }
+.visit .hours { display: grid; align-content: start; gap: var(--space-sm); max-width: 44ch; }
+.visit address { grid-area: 2 / 1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-lg); }
+.visit .hours { grid-area: 1 / 2 / 3; }
+[data-credits] a:last-of-type { white-space: nowrap; }
+.mail { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+
+footer { background: var(--color-teal-deep); color: var(--color-foam-2); padding-block: var(--space-2xl); display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-xl) var(--space-2xl); font-size: var(--text-sm); }
+footer div, footer ul { display: grid; gap: var(--space-xs); align-content: start; }
+footer p { max-width: 58ch; }
+
+@media (max-width: 760px) {
+  .top { min-height: 56px; }
+  .top nav { display: none; }
+  h1 { padding-top: var(--space-xs); font-size: min(12.2cqw, 4.5rem); }
+  h1 span { display: inline; }
+  .act { flex-direction: column; align-items: flex-start; padding-block: var(--space-md) var(--space-lg); gap: var(--space-md); }
+  .back { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-lg) var(--space-xs); padding-bottom: var(--space-2xl); }
+  .back img, .back figure:nth-child(1) img, .back figure:nth-child(4) img { height: 60cqw; }
+  .back figcaption { padding-top: var(--space-sm); }
+  .show { padding-top: var(--space-2xl); }
+  .show div, .ask, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .show div { padding-bottom: var(--space-xl); }
+  .show img { aspect-ratio: 4 / 3; object-position: 40% 50%; }
+  .ask { padding-block: var(--space-2xl); gap: var(--space-xl); }
+  .visit { padding-block: var(--space-2xl); }
+  .visit address, .visit .hours { grid-area: auto; }
+}
+</style>
+</head>
+<body>
+<p class="notice">Unofficial design concept. Not the official website of Arjona Upholstery.</p>
+
+<header>
+  <div class="top wrap">
+    <p class="name">Arjona Upholstery</p>
+    <nav aria-label="Page"><a href="#call">Before you call</a><a href="#visit">Hours and address</a></nav>
+  </div>
+  <h1 class="wrap"><span>Sofas, boats, planes</span> <span>and convertibles.</span></h1>
+  <div class="act wrap">
+    <p class="lead">One upholstery shop in Pasadena, Texas. Established 1978.</p>
+    <a class="btn" href="tel:+17134730843">Call (713) 473-0843</a>
+  </div>
+  <div class="back wrap">
+    <figure><img src="img/chair.webp" width="860" height="1169" alt="Teal velvet wing chair with a channeled back, a carved wooden arm and an embroidered pillow"><figcaption>Furniture</figcaption></figure>
+    <figure><img src="img/boat.webp" width="900" height="988" alt="Small wooden motorboat with a teal and white bench seat, a white steering wheel and a padded teal dashboard"><figcaption>Boats</figcaption></figure>
+    <figure><img src="img/plane.webp" width="860" height="1254" alt="Teal leather seat beside the oval windows of a small aircraft"><figcaption>Aircraft</figcaption></figure>
+    <figure><img src="img/softtop.webp" width="1000" height="770" alt="Pale blue 1950s car with its cream convertible top up"><figcaption>Convertible tops</figcaption></figure>
+  </div>
+</header>
+
+<main>
+  <section class="show">
+    <div class="wrap">
+      <h2>Foreign cars and show cars, too.</h2>
+      <p class="lead">Bring the car in for its seats or for the top over them.</p>
+    </div>
+    <img src="img/showcar.webp" width="1800" height="1070" loading="lazy" alt="Teal 1940s British convertible parked on gravel with its top folded down">
+  </section>
+
+  <section class="ask wrap" id="call">
+    <h2>Say what it is and what is wrong with it.</h2>
+    <ul>
+      <li><strong>The piece</strong> A sofa, a boat seat, a cabin, a top.</li>
+      <li><strong>The count</strong> How many seats or cushions.</li>
+      <li><strong>The damage</strong> What is torn, worn or missing.</li>
+    </ul>
+  </section>
+
+  <figure class="nap"><img src="img/channels.webp" width="1500" height="514" loading="lazy" alt="Close view of teal velvet stitched into upright padded channels"></figure>
+
+  <section class="visit wrap" id="visit">
+    <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=424+Pasadena+Blvd%2C+Pasadena%2C+TX+77506">424 Pasadena Blvd, Pasadena, <span class="keep">TX 77506</span></a></h2>
+    <div class="hours">
+      <p class="lead">Opens at 9am Monday to Saturday. Closed Sunday.</p>
+      <p>Listings differ on closing time, so call to confirm. The shop is between Jackson Ave and Whitaker Ave, and it posts holiday hours on <a href="https://www.facebook.com/p/Arjona-Upholstery-100083368740867/">Facebook</a>.</p>
+    </div>
+    <address>
+      <a class="btn" href="tel:+17134730843">Call (713) 473-0843</a>
+      <a class="mail lead" href="mailto:arjona31@hotmail.com">arjona31@hotmail.com</a>
+    </address>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Arjona Upholstery.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul data-credits>
+    <li><a href="https://commons.wikimedia.org/wiki/File:BlueChair_Culver_City.jpg">BlueChair Culver City</a> by mickeypi6fish, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, color shifted to teal, used whole and as a close crop</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Riva_junior.jpg">Riva junior</a> by Siren-Com, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and color adjusted</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:EBACE_2019,_Le_Grand-Saconnex_(EB190621).jpg">EBACE 2019, Le Grand-Saconnex (EB190621)</a> by Matti Blume, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped and color shifted to teal</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Edsel_Pacer_IMG_4404.jpg">Edsel Pacer IMG 4404</a> by Alexander Migl, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped and color adjusted</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Austin_A90_Atlantic_(1949)_Classic-Gala_2022_1X7A0407.jpg">Austin A90 Atlantic (1949) Classic-Gala 2022 1X7A0407</a> by Alexander Migl, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+  </ul>
+</footer>
+</body>
+</html>

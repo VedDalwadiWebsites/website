@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Swindoll Paint &amp; Body Shop: body work, paint and diesel fleet service, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Swindoll Paint &amp; Body Shop at 1603 Shaver St in Pasadena, Texas: paint and body work, diesel repair and commercial fleet service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&family=Sofia+Sans:wght@400;700&display=swap">
+<style>
+/* Hallmark · shape: The Two-Tone, one stepped paint line runs down the page and changes the ground each time it crosses · genre: editorial · theme: custom · job: visit · idea: "The shop has done two trades since the 1970s, so the page is painted two-tone like a truck from then: copper for body work, primer gray for diesel, pinstripes between" · vibe: "copper brown, primer gray, lettered like a truck door"
+ * paper: oklch(80% 0.005 250) · accent: copper brown, used as ground · display: Bevan · body: Sofia Sans · hero: the headline lettered on copper paint above a stepped two-tone line · nav: the name and two links on one line · footer: plain notes and photo credits · imagery: photographs, 4 · signature: the stepped two-tone line with its pinstripes
+ * axes: dark/slab-heavy/chromatic-copper · posture: committed (copper is the paint, gray is the primer) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: R, the drop shade was on every heading; it stays on the hero and the lettered door only */
+:root {
+  --color-copper: oklch(42% 0.075 48); --color-copper-lift: oklch(50% 0.085 50); --color-copper-deep: oklch(33% 0.058 46); --color-shade: oklch(21% 0.03 45);
+  --color-primer: oklch(80% 0.005 250); --color-primer-light: oklch(90% 0.004 250); --color-primer-dark: oklch(66% 0.007 250);
+  --color-letter: oklch(96% 0.008 70); --color-ink: oklch(22% 0.02 50);
+  --paint: linear-gradient(177deg, var(--color-copper) 0%, var(--color-copper-lift) 38%, var(--color-copper) 41%, var(--color-copper-deep) 100%);
+  --font-display: "Bevan", Rockwell, "Rockwell Extra Bold", ui-serif, serif; --font-body: "Sofia Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.875rem; --text-sm: 1rem; --text-md: 1.1875rem; --text-lead: clamp(1.25rem, 0.6vw + 1.05rem, 1.625rem);
+  --text-say: clamp(1.625rem, 2vw + 0.95rem, 2.625rem); --text-section: clamp(2.25rem, 4.4vw + 0.9rem, 4.75rem); --text-display: clamp(2.5rem, 9.2cqw, 8.5rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 128px;
+  --gutter: clamp(20px, 3.75vw, 48px); --container: 1440px; --line: clamp(48px, 7cqw, 104px);
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { container-type: inline-size; background: var(--color-primer); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-ink); color: var(--color-letter); }
+h1, h2, h3, p, ul, figure, address { margin: 0; padding: 0; }
+ul { list-style: none; }
+address { font-style: normal; }
+img, svg { display: block; width: 100%; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, .say, .name { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; }
+h1 { font-size: var(--text-display); line-height: 1; letter-spacing: -0.015em; }
+h2 { font-size: var(--text-section); line-height: 1.06; text-wrap: balance; }
+.say { font-size: var(--text-say); line-height: 1.2; text-wrap: balance; }
+p { text-wrap: pretty; }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.wrap { padding-inline: var(--edge); }
+.on-copper { background: var(--paint); color: var(--color-letter); }
+.shade { text-shadow: 0.022em 0.022em 0 var(--color-shade), 0.044em 0.044em 0 var(--color-shade), 0.06em 0.06em 0 var(--color-shade); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: var(--space-sm) var(--space-lg); background: var(--color-primer-light); color: var(--color-ink); font-weight: 700; font-size: var(--text-lead); line-height: 1.2; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: var(--color-letter); }
+.btn:active { transform: translateY(1px); }
+
+.notice { background: var(--color-ink); color: var(--color-letter); padding: var(--space-xs) var(--space-sm); font-size: var(--text-xs); line-height: 1.35; text-align: center; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding-top: var(--space-md); }
+.name { font-size: clamp(1.1875rem, 1vw + 0.85rem, 1.625rem); line-height: 1.15; }
+.top nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+
+/* the two-tone line: an angled step in the paint edge, with two pinstripes that follow it */
+.step { display: block; position: relative; width: 100%; height: var(--line); margin-top: calc(-1 * var(--line)); pointer-events: none; }
+.step path, .cut path { vector-effect: non-scaling-stroke; fill: none; stroke: none; }
+.step .copper, .cut .copper { fill: var(--color-copper); }
+.step .primer { fill: var(--color-primer); }
+.pin { stroke-width: 4; }
+.pin + .pin { stroke-width: 2; }
+.on-dark .pin { stroke: var(--color-letter); }
+.on-light .pin { stroke: var(--color-copper-deep); }
+
+.hero { background: var(--color-copper); color: var(--color-letter); }
+.hero .paint { padding-bottom: var(--space-lg); background: linear-gradient(177deg, var(--color-copper-deep) 0%, var(--color-copper-lift) 50%, var(--color-copper) 54%, var(--color-copper) 100%); }
+.hero h1 { padding-top: clamp(28px, 3.4vw, 52px); }
+.act { display: grid; gap: var(--space-lg); justify-items: start; }
+.deep { display: grid; }
+.deep .act { padding: 0 var(--edge) var(--space-xl); }
+.stage, .cut { grid-area: 2 / 1; }
+.cut { display: block; align-self: start; position: relative; width: 100%; height: 72px; }
+.stage img { width: 100%; }
+
+.body { padding-block: var(--space-2xl) calc(var(--space-3xl) + var(--line)); }
+.split { display: grid; gap: var(--space-xl) var(--space-2xl); }
+.split > div { display: grid; align-content: center; gap: var(--space-lg); }
+.split + .split { margin-top: var(--space-3xl); }
+.jobs li + li { margin-top: var(--space-sm); }
+
+.diesel { padding-block: var(--space-2xl) calc(var(--space-3xl) + var(--line)); }
+.makes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--space-lg); margin-block: var(--space-xl) var(--space-2xl); color: var(--color-copper-deep); }
+.makes li { font-family: var(--font-display); font-size: clamp(1.375rem, 7cqw, 6.25rem); line-height: 1.12; letter-spacing: -0.015em; }
+
+.fetch { padding-block: var(--space-2xl) calc(var(--space-3xl) + var(--line)); }
+.fetch .cols { display: grid; gap: var(--space-2xl); }
+.fetch .cols > div { display: grid; align-content: start; gap: var(--space-md); }
+
+.visit { padding-block: var(--space-2xl) var(--space-4xl); }
+.door { display: grid; align-content: center; justify-items: center; gap: var(--space-md); padding: var(--space-2xl) var(--space-md); text-align: center; border-radius: 12px 12px 64px 12px; }
+.door h2 { font-size: clamp(3rem, 8.2cqw, 7.5rem); line-height: 1; }
+.door .say { line-height: 1.3; }
+.door a { text-decoration-thickness: 2px; }
+.reach > div { gap: var(--space-xs); }
+.reach { display: grid; gap: var(--space-xl); align-content: center; }
+.reach p + p { margin-top: var(--space-xs); }
+.mail { overflow-wrap: anywhere; }
+
+footer { background: var(--color-ink); color: var(--color-letter); padding-block: var(--space-2xl); font-size: var(--text-sm); }
+footer .cols { display: grid; gap: var(--space-xl) var(--space-2xl); }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (min-width: 760px) {
+  .split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .split.flip { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .fetch .cols { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  footer .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 960px) {
+  /* the deep half of the step holds the sentence and the button, the truck stands under the shallow half */
+  .hero { display: grid; }
+  .hero .paint { padding-bottom: var(--space-xs); }
+  .deep > * { grid-area: 1 / 1; }
+  .cut { height: clamp(208px, 15.5cqw, 272px); }
+  .deep .act { position: relative; z-index: 1; align-self: start; margin-left: 58%; padding: var(--space-xs) var(--edge) 0 0; }
+  .stage { margin-top: var(--space-xl); }
+  .narrow { display: none; }
+}
+@media (max-width: 959px) { .broad { display: none; } h1 { font-size: clamp(2rem, 12cqw, 7rem); } }
+@media (max-width: 759px) { .top .opt { display: none; } .pin { stroke-width: 2; } .pin + .pin { stroke-width: 1; } .door { padding-block: var(--space-xl); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="notice">Unofficial design concept. Not the official website of Swindoll Paint &amp; Body Shop.</p>
+<main>
+  <section class="hero">
+    <div class="paint wrap">
+      <header class="top">
+        <p class="name">Swindoll Paint &amp; Body Shop</p>
+        <nav aria-label="Page">
+          <a class="opt" href="#body">Body and paint</a>
+          <a class="opt" href="#diesel">Diesel and fleet</a>
+          <a href="#visit">Hours</a>
+        </nav>
+      </header>
+      <h1 class="shade">Dented doors <br class="narrow">and <br class="broad">dead <br class="narrow">diesels.</h1>
+    </div>
+    <div class="deep">
+      <div class="act">
+        <p class="lead">Paint and body work, plus diesel and fleet service in Pasadena, Texas.</p>
+        <a class="btn" href="tel:+17134779414">Call (713) 477-9414</a>
+      </div>
+      <figure class="stage"><img src="img/truck.jpg" width="1920" height="941" fetchpriority="high" alt="A dark gray semi truck with chrome exhaust stacks and an empty flatbed trailer, parked on asphalt"></figure>
+      <svg class="cut on-dark" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path class="copper" d="M0 -2H1440V236H800L650 52H0Z"/><path class="pin" d="M0 38H657L807 222H1440"/><path class="pin" d="M0 28H662L812 212H1440"/></svg>
+    </div>
+  </section>
+
+  <svg class="step on-dark" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path class="copper" d="M0 72H330L400 12H1440V101H0Z"/><path class="pin" d="M0 84H330L400 24H1440"/><path class="pin" d="M0 91H330L400 31H1440"/></svg>
+  <section class="body on-copper wrap" id="body">
+    <div class="split">
+      <figure><img src="img/car.jpg" width="1500" height="1125" loading="lazy" alt="A dark gray car stripped for collision repair, its tailgate copper brown"></figure>
+      <div>
+        <h2>Wrecked cars go home painted.</h2>
+        <p class="lead">Swindoll does the body work and the paint on damaged vehicles, and works with insurance companies.</p>
+      </div>
+    </div>
+    <div class="split flip">
+      <figure><img src="img/booth.jpg" width="1100" height="1261" loading="lazy" alt="An empty paint booth with its doors open, gray overspray on the walls"></figure>
+      <div>
+        <h2>Then the lettering goes back on.</h2>
+        <p class="lead">They replace decals and do lettering, so the company name can go back on a repaired door.</p>
+        <p class="say">Welding and detailing, too.</p>
+      </div>
+    </div>
+  </section>
+
+  <svg class="step on-dark" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path class="primer" d="M0 12H900L970 72H1440V101H0Z"/><path class="pin" d="M0 0H900L970 60H1440"/><path class="pin" d="M0 -8H900L970 52H1440"/></svg>
+  <section class="diesel wrap" id="diesel">
+    <h2>Diesel work on these engines.</h2>
+    <ul class="makes">
+      <li>Cummins</li>
+      <li>Paccar</li>
+      <li>Detroit</li>
+      <li>MaxxForce</li>
+    </ul>
+    <div class="split flip">
+      <div>
+        <p class="say">Service and maintenance for commercial fleets, big rigs and equipment.</p>
+        <p class="lead">They also work with fleet maintenance programs.</p>
+      </div>
+      <figure><img src="img/engine.jpg" width="1500" height="844" loading="lazy" alt="Belts, pulleys and hoses on the front of a truck diesel engine"></figure>
+    </div>
+  </section>
+
+  <svg class="step on-dark" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path class="copper" d="M0 12H620L690 72H1440V101H0Z"/><path class="pin" d="M0 24H620L690 84H1440"/><path class="pin" d="M0 31H620L690 91H1440"/></svg>
+  <section class="fetch on-copper wrap">
+    <div class="cols">
+      <div>
+        <h2>Can’t drive it? <br>A flatbed brings it in.</h2>
+        <p class="lead">The wrecker carries it to the shop. They make service calls as well.</p>
+      </div>
+      <div>
+        <p class="say">They fix plant bicycles, too.</p>
+        <p class="lead">Repairs and replacements for the bikes crews ride around a plant.</p>
+      </div>
+    </div>
+  </section>
+
+  <svg class="step on-dark" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path class="primer" d="M0 72H420L490 12H1440V101H0Z"/><path class="pin" d="M0 60H420L490 0H1440"/><path class="pin" d="M0 52H420L490 -8H1440"/></svg>
+  <section class="visit wrap" id="visit">
+    <div class="split">
+      <address class="door on-copper">
+        <h2 class="shade">Swindoll</h2>
+        <p class="say">Paint &amp; Body Shop</p>
+        <p class="say"><a href="https://www.google.com/maps/search/?api=1&amp;query=1603+Shaver+St%2C+Pasadena%2C+TX+77502">1603 Shaver St<br>Pasadena, TX 77502</a></p>
+        <p class="say"><a href="tel:+17134779414">(713) 477-9414</a></p>
+      </address>
+      <div class="reach">
+        <div>
+          <p class="say">Monday to Friday until 5pm. Closed weekends.</p>
+          <p>Listings differ, so call to confirm the opening time.</p>
+        </div>
+        <div>
+          <p class="lead">Email</p>
+          <p class="lead"><a class="mail" href="mailto:swindollpaint@aol.com">swindollpaint@aol.com</a></p>
+        </div>
+        <p class="lead">They have repaired vehicles around Pasadena since the 1970s.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of Swindoll Paint &amp; Body Shop.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul data-credits>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Bakersfield,_(CA)_Truck_Peterbilt_at_Flying_J_Travel_(2).jpg">Bakersfield (CA) truck, Peterbilt at Flying J Travel (2)</a> by Pierre André Leclercq, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, lettering and plate removed</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Rear_End_Tesla_Model_X_Collision_Damage_Repair.jpg">Rear End Tesla Model X Collision Damage Repair</a> by Scientificranking, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Automotive_Paint_Booth.jpg">Automotive Paint Booth</a> by Scientificranking, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Isuzu_6HK1_TCN.jpg">Isuzu 6HK1 TCN</a> by 黒エサ屋さん, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

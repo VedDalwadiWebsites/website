@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pinnacle Sign Company: sign maker, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Pinnacle Sign Company, a family-owned sign maker in Pasadena, Texas, established in 1993. Hard hat decals to monument signs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;900&display=swap">
+<style>
+/* Hallmark · shape: Smallest to largest, the type grows as the signs do · genre: editorial · theme: custom · job: call · idea: "This shop makes a decal for a hard hat and a monument for the front lawn, so the words on the page are set at the size of the job" · vibe: "road sign red, white border, highway lettering"
+ * paper: oklch(98.5% 0.003 27) · accent: none, traffic red is a sign face and the ground of two panels · display: Overpass · body: Overpass · hero: one red sign with a white inset border filling the screen, the last two words as wide as the sign · nav: the name and three links painted on the sign · footer: plain notes and photo credits · imagery: photographs, 3 · signature: the list of signs that grows from decal size to monument size
+ * axes: light/grotesk-heavy/chromatic-red · posture: drenched panels (red is the sign, white is the reflective border) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: R, eleven kinds of sign is a long list; the growing size carries it and the rest of the services moved to one line */
+:root {
+  --color-red: oklch(53% 0.205 27); --color-deep: oklch(42% 0.165 27); --color-white: oklch(98.5% 0.003 27);
+  --color-ink: oklch(20% 0.012 27); --color-grey: oklch(92% 0.006 27);
+  --font-display: "Overpass", "Highway Gothic", ui-sans-serif, sans-serif; --font-body: "Overpass", "Highway Gothic", ui-sans-serif, sans-serif;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1.05rem, 1.5rem);
+  --text-name: clamp(1.25rem, 1.3vw + 0.8rem, 1.875rem); --text-section: clamp(2.375rem, 5vw, 5rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 4.4vw, 64px); --container: 1440px; --mount: clamp(8px, 1.1vw, 16px);
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --measure: calc(min(100cqw, var(--container)) - 2 * var(--gutter));
+  --face: calc(min(100cqw, var(--container)) - 2 * max(var(--gutter), var(--mount) + 28px)); /* text width inside a sign; "monument" is 4.9em */
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--color-red) var(--color-white); }
+body { container-type: inline-size; background: var(--color-white); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-ink); color: var(--color-white); }
+h1, h2, p, ul, ol, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, .sizes { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.03em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1; text-wrap: balance; }
+p { text-wrap: pretty; }
+.wrap { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.keep { white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-white); color: var(--color-ink); font-weight: 700; text-decoration: none; white-space: nowrap; border-radius: 8px; }
+.btn:hover { background: var(--color-grey); }
+.btn:active { background: var(--color-white); color: var(--color-red); }
+.btn:focus-visible { outline-color: var(--color-white); }
+
+.notice { padding: var(--space-xs) var(--space-sm) 0; font-size: var(--text-xs); line-height: 1.35; text-align: center; text-wrap: balance; }
+
+/* a sign face: flat color, a border set in from the edge, round corners */
+.sign { position: relative; margin: var(--mount); border-radius: 28px; background: var(--color-red); color: var(--color-white); padding: var(--space-xl) max(28px, calc(var(--edge) - var(--mount))); }
+.sign::before { content: ""; position: absolute; inset: 9px; border: 6px solid currentColor; border-radius: 20px; pointer-events: none; }
+
+.first { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); min-height: min(68svh, 560px); }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-xl); }
+.name { font-weight: 900; font-size: var(--text-name); letter-spacing: -0.02em; line-height: 1.2; padding-block: var(--space-xs); }
+.top nav { display: flex; gap: var(--space-lg); font-weight: 700; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; }
+h1 { font-size: calc(var(--face) / 4.95); line-height: 0.88; letter-spacing: -0.045em; }
+h1 span { display: block; white-space: nowrap; }
+h1 span + span { margin-left: -0.05em; }
+h1 .small { font-size: 0.36em; line-height: 1.2; letter-spacing: -0.02em; }
+.act { display: grid; gap: var(--space-lg); justify-items: start; padding-top: var(--space-lg); }
+
+.make { padding-block: var(--space-3xl); }
+.make .head { display: grid; gap: var(--space-xl); }
+.make .head img { mix-blend-mode: multiply; width: 78%; max-width: 520px; }
+.sizes { padding-top: var(--space-xl); }
+.sizes li { font-size: max(calc(1rem + var(--i) * 2.5px), calc(var(--measure) * var(--k))); line-height: 1.02; padding-top: 0.28em; }
+
+.know { display: grid; background: var(--color-ink); color: var(--color-white); }
+.know figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.know div { display: grid; align-content: center; gap: var(--space-lg); padding: var(--space-2xl) var(--gutter) var(--space-3xl); }
+
+.also { padding-block: var(--space-3xl); }
+.also p { padding-top: var(--space-lg); max-width: 44ch; }
+
+.hours { display: grid; gap: var(--space-md); padding: 0 var(--mount) var(--space-md); }
+.hours figure img { width: 100%; aspect-ratio: 1000 / 1226; object-fit: cover; border-radius: 28px; }
+.hours .sign { margin: 0; overflow-wrap: break-word; background: var(--color-white); color: var(--color-red); box-shadow: inset 0 0 0 2px var(--color-grey); display: grid; align-content: center; gap: var(--space-xl); padding: var(--space-2xl) 32px; }
+.hours h2 span { display: block; }
+.hours h2 span + span { padding-top: 0.3em; }
+.hours p { color: var(--color-ink); max-width: 36ch; }
+
+.reach { padding-block: var(--space-3xl); }
+.reach h2 { font-size: clamp(2.75rem, 8.4vw, 8.25rem); line-height: 0.95; }
+.ways { display: grid; gap: var(--space-xl); padding-top: var(--space-2xl); }
+.mail { padding-top: var(--space-lg); }
+.ways p + p { margin-top: var(--space-sm); }
+
+footer { padding-block: var(--space-xl); font-size: var(--text-sm); }
+footer .cols { display: grid; gap: var(--space-lg); }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (min-width: 760px) {
+  .first { min-height: clamp(580px, calc(100svh - 62px), 900px); padding-block: var(--space-xl) var(--space-2xl); }
+  h1 { font-size: min(calc(var(--face) / 4.95), 29svh); }
+  .make { position: relative; padding-block: var(--space-4xl); }
+  .make h2 { max-width: 60%; }
+  .make .head img { position: absolute; right: var(--edge); top: var(--space-3xl); width: 36cqw; }
+  .sizes li { white-space: nowrap; }
+  .know { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .know figure { position: relative; min-height: 600px; }
+  .know figure img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+  .know div { padding: var(--space-3xl) var(--edge) var(--space-3xl) var(--space-2xl); }
+  .also { padding-block: var(--space-4xl); }
+  .also h2 { font-size: clamp(4rem, 7.4vw, 7rem); }
+  .hours { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); padding-inline: max(var(--mount), calc((100cqw - var(--container)) / 2)); }
+  .hours figure img { height: 100%; aspect-ratio: auto; }
+  .hours .sign { padding: var(--space-xl); }
+  .hours h2 { font-size: clamp(2.25rem, 6vw, 5.75rem); }
+  .reach { padding-block: var(--space-4xl); }
+  .ways { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
+  footer .cols { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl); }
+}
+@media (min-width: 1000px) {
+  .last { display: grid; }
+  .last > * { grid-area: 1 / 1; }
+  .act { align-self: end; justify-self: end; width: 40%; }
+  .hours .sign { padding: var(--space-2xl); }
+}
+@media (min-width: 1500px) { .hours { padding-inline: var(--edge); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<p class="notice">Unofficial design concept. Not the official website of Pinnacle Sign Company.</p>
+
+<header class="sign first">
+  <div class="top">
+    <p class="name">Pinnacle Sign Company</p>
+    <nav aria-label="On this page">
+      <a href="#signs">Signs</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="last">
+    <h1><span class="small">From hard hats to</span> <span>monument</span> <span>signs.</span></h1>
+    <div class="act">
+      <p class="lead">A family-owned sign maker in Pasadena, Texas, established in 1993.</p>
+      <a class="btn" href="tel:+12819982631">Call (281) 998-2631</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="make wrap" id="signs">
+    <div class="head">
+      <h2>What they make, smallest first.</h2>
+      <img src="img/hard-hat.jpg" width="1100" height="1004" loading="lazy" alt="A plain red hard hat with a blank front panel">
+    </div>
+    <ol class="sizes">
+      <li style="--i:0;--k:.017">Hard hat decals</li>
+      <li style="--i:1;--k:.020">Magnetic signs</li>
+      <li style="--i:2;--k:.024">ADA signs</li>
+      <li style="--i:3;--k:.029">Traffic and parking signs</li>
+      <li style="--i:4;--k:.035">Lobby and reception signs</li>
+      <li style="--i:5;--k:.042">Window and floor graphics</li>
+      <li style="--i:6;--k:.051">Construction and real estate signs</li>
+      <li style="--i:7;--k:.060">Full-color and retractable banners</li>
+      <li style="--i:8;--k:.075">Vehicle graphics and wraps</li>
+      <li style="--i:9;--k:.101">Channel letter signs</li>
+      <li style="--i:10;--k:.121">Monument signs</li>
+    </ol>
+  </section>
+
+  <section class="know">
+    <figure><img src="img/printer.jpg" width="1600" height="1017" loading="lazy" alt="A flatbed printer laying large black numbers onto a sheet of brushed metal"></figure>
+    <div>
+      <h2>Measure it before you call.</h2>
+      <p class="lead">Have the width and height, the place it goes and how many you need.</p>
+    </div>
+  </section>
+
+  <section class="also wrap">
+    <h2>Team apparel and cornhole board wraps, too.</h2>
+    <p class="lead">They also make event, exhibit and trade displays. See their own work on <a href="https://www.facebook.com/pinnaclesigncompany/">Facebook</a>.</p>
+  </section>
+
+  <section class="hours" id="hours">
+    <figure><img src="img/no-parking.jpg" width="1000" height="1226" loading="lazy" alt="A white road sign with a red border that reads No parking either side"></figure>
+    <div class="sign">
+      <h2><span>Open Monday to Friday.</span> <span>Closed Saturday and Sunday.</span></h2>
+      <p class="lead">As for opening and closing times: listings differ, so call to confirm.</p>
+    </div>
+  </section>
+
+  <section class="sign reach" id="contact">
+    <h2>Call for the address.</h2>
+    <div class="ways">
+      <div class="lead">
+        <p>They are in Pasadena, Texas, just southeast of Houston. Public listings show more than one street address, so ask before you drive over.</p>
+      </div>
+      <div class="lead">
+        <a class="btn" href="tel:+12819982631">Call (281) 998-2631</a>
+        <p class="mail"><a href="mailto:pinnaclesignsbiz@gmail.com">pinnaclesignsbiz@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of Pinnacle Sign Company.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul data-credits>
+      <li><a href="https://commons.wikimedia.org/wiki/File:CERN_Hard_Hat_9645.jpg">CERN Hard Hat 9645</a> by Ashley Pomeroy, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped, logo removed</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Large_Format_Printing_of_Black_Numbers_on_a_Brushed_Aluminum_Sheet.jpg">Large Format Printing of Black Numbers on a Brushed Aluminum Sheet</a> by Signage.Professional, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, machine label removed</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:No_parking_either_side_sign_in_Maine.jpg">No parking either side sign in Maine</a> by Khrystinasnell, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cropped</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

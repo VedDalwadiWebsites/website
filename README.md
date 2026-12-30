@@ -1,6 +1,6 @@
 # website
 
-Front page concepts for ten Houston businesses. Open `index.html` to see them all.
+Front page concepts for twenty Houston-area businesses. Open `index.html` to see them all.
 
 - **Unofficial.** The businesses did not ask for or approve these pages. Keep the notice bar and the `noindex` tag until a business says yes.
 - **Check the facts first.** Details came from public listings in December 2026. Confirm phone, hours and services with each business.
@@ -18,3 +18,13 @@ Front page concepts for ten Houston businesses. Open `index.html` to see them al
 | [southwest-auto-upholstery](southwest-auto-upholstery/index.html) | Southwest Auto Upholstery |
 | [bissonnet-clock-and-watch-repair](bissonnet-clock-and-watch-repair/index.html) | Bissonnet Clock and Watch Repair |
 | [texas-auto-trim](texas-auto-trim/index.html) | Texas Auto Trim |
+| [no-name-bar-b-q](no-name-bar-b-q/index.html) | No Name Bar-B-Q |
+| [tepatitlan-bakery](tepatitlan-bakery/index.html) | Tepatitlan Bakery |
+| [arjona-upholstery](arjona-upholstery/index.html) | Arjona Upholstery |
+| [pinnacle-sign-company](pinnacle-sign-company/index.html) | Pinnacle Sign Company |
+| [johnson-glass-and-mirror](johnson-glass-and-mirror/index.html) | Johnson Glass & Mirror |
+| [k-and-j-machine-and-welding](k-and-j-machine-and-welding/index.html) | K & J Machine & Welding |
+| [bay-area-rentals](bay-area-rentals/index.html) | Bay Area Concrete & Rentals |
+| [swindoll-paint-and-body](swindoll-paint-and-body/index.html) | Swindoll Paint & Body Shop |
+| [anas-grooming](anas-grooming/index.html) | Ana’s Grooming Estetica Canina |
+| [ichi-ban-trophy-engraving](ichi-ban-trophy-engraving/index.html) | Ichi-Ban Trophy & Engraving |

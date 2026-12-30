@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tepatitlan Bakery: Mexican bakery, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Tepatitlan Bakery, a Mexican bakery and cake shop at 2622 Spencer Hwy in Pasadena, Texas, open every day from 5am to 10pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@800&family=Figtree:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: One long day, the page runs from before sunrise to after dinner · genre: editorial · theme: custom · job: visit · idea: "The door opens before the sun and closes after dinner, so the page starts in the dark, eats breakfast in daylight and ends in the dark again" · vibe: "steeped hibiscus, baker's racks, heavy Clarendon"
+ * paper: oklch(43% 0.165 14) · accent: none, crimson is the ground · display: Besley · body: Figtree · hero: a baker's rack printed in crimson ink, the headline laid over the lower trays · nav: the name and three links over the rack · footer: plain notes and photo credits · imagery: photographs, 4 · signature: the rack steeped in crimson
+ * axes: dark/slab/chromatic-red · posture: drenched (crimson is the ground, near-black crimson is night, ice is daylight) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, a bakery page could be anyone's; built it on the 5am and 10pm doors instead of on bread in general */
+:root {
+  --color-crimson: oklch(43% 0.165 14); --color-night: oklch(19% 0.06 8); --color-steep: oklch(30% 0.115 12);
+  --color-ice: oklch(95.5% 0.012 345); --color-ink: oklch(22% 0.05 8); --color-mist: oklch(86% 0.03 0);
+  --font-display: "Besley", "Rockwell", ui-serif, serif; --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1.05rem, 1.5rem);
+  --text-name: clamp(1.375rem, 1.6vw + 0.8rem, 2rem);
+  --text-hero: clamp(2.5rem, 6.9vw, 6.25rem); --text-section: clamp(2.375rem, 5.4vw, 5.25rem); --text-line: clamp(2.125rem, 4.6vw, 4.5rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.6vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--color-crimson) var(--color-night); }
+body { container-type: inline-size; background: var(--color-night); color: var(--color-ice); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-ice); color: var(--color-crimson); }
+h1, h2, p, ul, figure, address { margin: 0; padding: 0; }
+ul { list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, .breads { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.025em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { font-size: var(--text-hero); line-height: 1; }
+h2 { font-size: var(--text-section); line-height: 1.02; }
+p { text-wrap: pretty; }
+address { font-style: normal; }
+.wrap { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.keep { white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-ice); color: var(--color-ink); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: var(--color-mist); }
+.btn:active { background: var(--color-ice); color: var(--color-crimson); }
+.btn:focus-visible { outline-color: var(--color-ice); }
+
+.notice { padding: var(--space-xs) var(--space-sm); background: var(--color-night); font-size: var(--text-xs); line-height: 1.35; text-align: center; text-wrap: balance; }
+
+.open { display: grid; min-height: clamp(560px, 88svh, 700px); background: var(--color-crimson); }
+.open > * { grid-area: 1 / 1; min-width: 0; }
+.open picture, .open picture img { width: 100%; height: 100%; min-height: 0; }
+.open picture { position: relative; }
+.open picture img { position: absolute; inset: 0; object-fit: cover; object-position: 50% 0; }
+.over { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-4xl); padding-block: var(--space-sm) var(--space-xl); }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-xl); }
+.name { font: 800 var(--text-name)/1.2 var(--font-display); letter-spacing: -0.015em; padding-block: var(--space-xs); }
+.top nav { display: flex; gap: var(--space-lg); font-weight: 600; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; }
+h1 span { display: block; }
+.act { display: grid; gap: var(--space-lg); justify-items: start; padding-top: var(--space-lg); }
+.act .lead { max-width: 34ch; }
+
+.day { background: var(--color-ice); color: var(--color-ink); }
+.bread { display: grid; }
+.breads { padding-block: var(--space-xl) var(--space-2xl); font-size: var(--text-line); line-height: 1; color: var(--color-crimson); }
+.breads li { padding-block: 0.2em; border-bottom: 2px solid var(--color-crimson); }
+.bread h2 { padding-top: var(--space-2xl); }
+.bread figure img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
+
+.hot { background: var(--color-crimson); }
+.hot figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.hot { display: grid; }
+.hot div { display: grid; gap: var(--space-lg); padding: var(--space-2xl) var(--gutter); order: -1; }
+
+.press { background: var(--color-ice); color: var(--color-ink); padding-block: var(--space-3xl); }
+.press h2 { font-size: var(--text-hero); line-height: 1; }
+.press p { padding-top: var(--space-xl); max-width: 46ch; }
+
+.cake { padding-block: var(--space-3xl) var(--space-xl); }
+.cake .say { display: grid; gap: var(--space-lg); }
+.cake .say p { max-width: 36ch; }
+.cake figure { max-width: 1600px; margin-inline: auto; overflow: clip; }
+.cake figure img { width: 136%; max-width: none; margin-left: -18%; }
+
+.find { background: var(--color-crimson); padding-block: var(--space-3xl); }
+.find h2 { font-size: var(--text-hero); line-height: 1; }
+.find h2 span { display: block; }
+.ways { display: grid; gap: var(--space-xl); padding-top: var(--space-2xl); }
+.ways p + p { margin-top: var(--space-xs); }
+.ways .btn { margin-top: var(--space-md); }
+.mail { overflow-wrap: anywhere; }
+
+footer { padding-block: var(--space-xl); font-size: var(--text-sm); color: var(--color-mist); }
+footer .cols { display: grid; gap: var(--space-lg); }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (min-width: 760px) {
+  .open { min-height: clamp(600px, calc(100svh - 34px), 860px); }
+  .act { grid-template-columns: minmax(0, 1fr) auto; align-items: end; justify-items: stretch; }
+  .act .lead { max-width: 44ch; }
+  .bread { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .bread .list { padding: var(--space-3xl) var(--space-2xl) var(--space-3xl) var(--edge); }
+  .bread h2 { padding-top: 0; }
+  .breads { padding-bottom: 0; }
+  .bread figure { position: relative; }
+  .bread figure img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; object-position: 40% 50%; }
+  .hot { grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); padding-block: var(--space-3xl); }
+  .hot figure img { height: 100%; }
+  .hot div { align-content: center; padding: 0 var(--edge) 0 var(--space-2xl); order: 0; }
+  .press { padding-block: var(--space-4xl); }
+  .cake { padding-block: var(--space-4xl) var(--space-xl); }
+  .cake .say { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-2xl); align-items: end; }
+  .cake figure img { width: 100%; margin-left: 0; }
+  .find { padding-block: var(--space-4xl); }
+  .ways { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  footer .cols { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<p class="notice">Unofficial design concept. Not the official website of Tepatitlan Bakery.</p>
+
+<header class="open">
+  <picture>
+    <source media="(min-width: 760px)" srcset="img/rack-wide.jpg" width="1800" height="1031">
+    <img src="img/rack-tall.jpg" width="900" height="1206" fetchpriority="high" alt="Conchas cooling on the trays of a baker’s rack, printed in crimson">
+  </picture>
+  <div class="over wrap">
+    <div class="top">
+      <p class="name">Tepatitlan Bakery</p>
+      <nav aria-label="On this page">
+        <a href="#bread">Bread</a>
+        <a href="#cakes">Cakes</a>
+        <a href="#find">Hours and address</a>
+      </nav>
+    </div>
+    <div>
+      <h1><span>Conchas before sunrise,</span> <span>cake after dinner.</span></h1>
+      <div class="act">
+        <p class="lead">Mexican bakery on Spencer Highway in Pasadena, open <span class="keep">5am to 10pm</span> daily.</p>
+        <a class="btn" href="tel:+17139473616">Call (713) 947-3616</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="bread day" id="bread">
+    <div class="list wrap">
+      <h2>Sweet bread and rolls</h2>
+      <ul class="breads">
+        <li>Conchas</li>
+        <li>Cuernitos</li>
+        <li>Empanadas</li>
+        <li>Orejas</li>
+        <li>Bolillos</li>
+        <li>Teleras</li>
+      </ul>
+    </div>
+    <figure><img src="img/concha.jpg" width="1500" height="1067" loading="lazy" alt="Close view of a concha, its white sugar crust split into shell-shaped ridges"></figure>
+  </section>
+
+  <section class="hot">
+    <figure><img src="img/tamales.jpg" width="1440" height="810" loading="lazy" alt="A steel pot packed with tamales in corn husks, the lid pushed aside"></figure>
+    <div>
+      <h2>Tamales, tortas and breakfast burritos.</h2>
+      <p class="lead">Coffee, hot chocolate or atole to go with them.</p>
+    </div>
+  </section>
+
+  <section class="press wrap">
+    <h2>Houston Press named it Best Mexican Bakery in 2024.</h2>
+    <p class="lead">It is in the paper’s <a href="https://www.houstonpress.com/restaurants/best-of-houston-2024-best-mexican-bakery-18671822/">Best of Houston 2024</a> list. The bakery has been operating since 2012.</p>
+  </section>
+
+  <section class="cake" id="cakes">
+    <div class="say wrap">
+      <h2>Tres leches, flan and custom cakes.</h2>
+      <p class="lead">Gelatin desserts, too. For a custom cake, call and tell them the date and how many people: <a class="keep" href="tel:+17139473616">(713) 947-3616</a>.</p>
+    </div>
+    <figure><img src="img/tres-leches.jpg" width="1600" height="800" loading="lazy" alt="A glass dish of tres leches cake with white topping and red cherries"></figure>
+  </section>
+
+  <section class="find wrap" id="find">
+    <h2><span>5am to 10pm,</span> <span>Sunday included.</span></h2>
+    <div class="ways">
+      <div>
+        <p class="lead">Same hours all seven days.</p>
+        <a class="btn" href="tel:+17139473616">Call (713) 947-3616</a>
+      </div>
+      <div class="lead">
+        <address><a href="https://www.google.com/maps/search/?api=1&amp;query=2622+Spencer+Hwy%2C+Pasadena%2C+TX+77504">2622 Spencer Hwy, Pasadena, TX 77504</a></address>
+        <p>The Pasadena just southeast of Houston.</p>
+        <p><a class="mail" href="mailto:tepatitlanbakery@gmail.com">tepatitlanbakery@gmail.com</a></p>
+        <p>See their own photos on <a href="https://www.facebook.com/tepatitlanbakery">Facebook</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of Tepatitlan Bakery.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul data-credits>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Conchas_en_Panaderia_en_Banderilla.jpg">Conchas en Panaderia en Banderilla</a> by Koffermejia, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped and recolored</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Concha_(pan_dulce_mexicano)_03.JPG">Concha (pan dulce mexicano) 03</a> by ProtoplasmaKid, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tamales_norte%C3%B1os.jpg">Tamales norteños</a> by NachtBel, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tres_Leches.jpg">Tres Leches</a> by AndonicO, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, cropped, background recolored</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

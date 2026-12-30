@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>No Name Bar-B-Q: barbecue and catering, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for No Name Bar-B-Q, a family owned barbecue restaurant and caterer at 101 S. Pasadena Blvd in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@900&family=Fira+Sans:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Board, everything is laid on one pickle-green cutting board · genre: editorial · theme: custom · job: visit · idea: "A place called No Name needs no slogan, so the name, the food and the closed days are each set as large as they go, on the board the brisket is cut on" · vibe: "pickle green, char black, knife-cut plain words"
+ * paper: oklch(73% 0.135 123) · accent: none, the green is the ground · display: Fira Sans Extra Condensed · body: Fira Sans · hero: the name at full width, brisket lying on the page itself and running off both sides · nav: the address and three links on one line · footer: plain notes and photo credits · imagery: photographs, 3 · signature: the brisket on the green page
+ * axes: mid/grotesk-heavy/chromatic-green · posture: drenched (green is the board, black is the char, pale green is the inside of a pickle) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: E, the brisket was shot on a red board; it was traced and laid on the page green instead */
+:root {
+  --color-board: oklch(73% 0.135 123); --color-flesh: oklch(94% 0.045 121); --color-skin: oklch(33% 0.06 131);
+  --color-char: oklch(18% 0.014 128); --color-char-2: oklch(33% 0.03 128); --color-flesh-2: oklch(84% 0.05 121);
+  --font-display: "Fira Sans Extra Condensed", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1.05rem, 1.5rem);
+  --text-say: clamp(2rem, 3.6vw, 3.5rem); --text-section: clamp(3.25rem, 7.4vw, 7rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.2vw, 48px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  /* one line of 15 letters is 6.75em wide, two lines are 3.42em */
+  --measure: calc(min(100cqw, var(--container)) - 2 * var(--gutter));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--color-char) var(--color-board); }
+body { container-type: inline-size; background: var(--color-board); color: var(--color-char); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-char); color: var(--color-flesh); }
+h1, h2, p, ul, figure, address { margin: 0; padding: 0; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, .say { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.005em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 0.94; text-wrap: balance; }
+.say { font-size: var(--text-say); line-height: 1.06; text-wrap: balance; }
+p { text-wrap: pretty; }
+.wrap { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.on-char { background: var(--color-char); color: var(--color-flesh); }
+.on-skin { background: var(--color-skin); color: var(--color-flesh); }
+.on-flesh { background: var(--color-flesh); }
+
+.notice { padding: var(--space-xs) var(--space-sm); font-size: var(--text-xs); line-height: 1.35; text-align: center; text-wrap: balance; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-lg); padding-block: var(--space-sm) 0; font-size: var(--text-sm); }
+.top a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-lg); }
+h1 { font-size: calc(var(--measure) / 3.44); line-height: 0.86; padding-block: var(--space-xs) var(--space-md); }
+h1 span, .keep { white-space: nowrap; }
+.act { display: grid; gap: var(--space-md); }
+.act .lead { max-width: 30ch; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); }
+.go p { font-weight: 600; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-char); color: var(--color-flesh); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: var(--color-skin); }
+.btn:active { background: var(--color-char-2); }
+.btn:focus-visible { outline-color: var(--color-char); }
+.meat { overflow: clip; padding-top: var(--space-lg); }
+.meat img { width: 170%; max-width: none; margin-left: -50%; }
+
+.days { padding-block: var(--space-2xl); }
+.days h2 { font-size: calc(var(--measure) / 4.1); line-height: 0.92; color: var(--color-board); text-wrap: wrap; }
+.when { display: grid; gap: var(--space-xl); padding-top: var(--space-xl); }
+.when p + p, .when address + p { margin-top: var(--space-sm); }
+address { font-style: normal; }
+
+.food { display: grid; gap: var(--space-xl); padding-top: var(--space-2xl); }
+.food h2 { font-size: calc(var(--measure) / 2.7); line-height: 0.86; padding-inline: var(--edge); }
+.food h2 span { display: block; }
+.food figure img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: 30% 70%; }
+.ways { display: grid; gap: var(--space-xl); padding-block: var(--space-2xl); }
+.check { display: grid; gap: var(--space-sm); max-width: 44ch; }
+
+.sides { display: grid; }
+.sides img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 70% 40%; }
+.sides div { display: grid; align-content: center; gap: var(--space-lg); padding: var(--space-2xl) var(--gutter); }
+
+.cater { padding-block: var(--space-2xl); }
+.mail { display: block; width: fit-content; margin-block: var(--space-lg) var(--space-xl); font: 900 calc(var(--measure) / 13)/1.1 var(--font-display); text-decoration-thickness: 2px; text-underline-offset: 0.12em; }
+.mail:hover { text-decoration-thickness: 4px; }
+.cater .cols { display: grid; gap: var(--space-lg); }
+
+footer { padding-block: var(--space-xl); font-size: var(--text-sm); color: var(--color-flesh-2); }
+footer .cols { display: grid; gap: var(--space-lg); }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+footer ul { list-style: none; }
+
+@media (min-width: 760px) {
+  h1 { font-size: calc(var(--measure) / 6.78); padding-block: 0 var(--space-lg); }
+  .act { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .act .lead { max-width: 44ch; }
+  .meat img { width: 100%; margin-left: 0; }
+  .days, .cater { padding-block: var(--space-3xl); }
+  .days h2 { font-size: calc(var(--measure) / 6.72); }
+  .when { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: var(--space-2xl); }
+  .food { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 var(--space-xl); padding-top: 0; }
+  .food h2 { align-self: center; font-size: calc(var(--measure) / 6.6); padding-right: 0; padding-block: var(--space-2xl); }
+  .food figure img { height: 100%; aspect-ratio: auto; min-height: 480px; }
+  .food figure { position: relative; }
+  .food figure img { position: absolute; inset: 0; }
+  .ways { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--space-3xl); padding-block: var(--space-3xl); align-items: end; }
+  .sides { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); }
+  .sides div { padding: var(--space-3xl) var(--edge) var(--space-3xl) var(--space-2xl); }
+  .cater .cols { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  footer .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3xl); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<p class="notice on-char">Unofficial design concept. Not the official website of No Name Bar-B-Q.</p>
+
+<main>
+  <section>
+    <div class="top wrap">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=101+S.+Pasadena+Blvd%2C+Pasadena%2C+TX+77506">101 S. Pasadena Blvd</a>
+      <nav aria-label="On this page">
+        <a href="#hours">Hours</a>
+        <a href="#food">Food</a>
+        <a href="#catering">Catering</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <h1>No Name <span>Bar-B-Q</span></h1>
+      <div class="act">
+        <p class="lead">Slow-smoked barbecue in Pasadena, Texas. Family owned and operated since 1983.</p>
+        <div class="go">
+          <p>Closed Saturday and Sunday</p>
+          <a class="btn" href="tel:+17134727249">Call (713) 472-7249</a>
+        </div>
+      </div>
+    </div>
+    <div class="meat"><img src="img/brisket.webp" srcset="img/brisket-1100.webp 1100w, img/brisket.webp 1920w" sizes="(min-width: 760px) 100vw, 170vw" width="1920" height="1166" fetchpriority="high" alt="A smoked brisket with a dark crust, half of it cut into thick slices with a pink smoke ring"></div>
+  </section>
+
+  <section class="days on-char wrap" id="hours">
+    <h2>Closed Saturday and Sunday.</h2>
+    <div class="when">
+      <div>
+        <p class="say">Open Monday to Friday, 10am to 7pm.</p>
+        <p>Long drive? Call first: <a href="tel:+17134727249">(713) 472-7249</a>.</p>
+      </div>
+      <div>
+        <address class="say"><a href="https://www.google.com/maps/search/?api=1&amp;query=101+S.+Pasadena+Blvd%2C+Pasadena%2C+TX+77506">101 S. Pasadena Blvd, Pasadena, TX 77506</a></address>
+        <p>The Pasadena just southeast of Houston.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="on-flesh" id="food">
+    <section class="food">
+      <h2><span>Beef,</span> <span>ribs,</span> <span>links,</span> <span>ham.</span></h2>
+      <figure><img src="img/ribs.jpg" width="1500" height="1125" loading="lazy" alt="Racks of smoked pork ribs, dark red and glossy, piled in a steel tray"></figure>
+    </section>
+    <div class="ways wrap">
+      <p class="say">Get a meat plate, up to a <span class="keep">four-meat</span> mix. Get a sandwich, sliced or chopped. Get a <span class="keep">po-boy</span>. Or buy it by the pound.</p>
+      <div class="check">
+        <p><strong>The menu may have changed.</strong> This one comes from an older listing, so call to check what they have today.</p>
+        <p>See their own food on <a href="https://www.facebook.com/p/No-Name-Bar-B-Q-100028020956886/">Facebook</a> and <a href="https://www.instagram.com/no_name_barbeque/">Instagram</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="sides on-skin">
+    <figure><img src="img/cobbler.jpg" width="964" height="660" loading="lazy" alt="Peach cobbler in a round pan with a wedge taken out, peaches showing under the crust"></figure>
+    <div>
+      <h2>Beans, coleslaw and potato salad.</h2>
+      <p class="lead">Stuffed potatoes and fries, too. Peach cobbler after that.</p>
+    </div>
+  </section>
+
+  <section class="cater wrap" id="catering">
+    <h2>Catering has its own email.</h2>
+    <a class="mail" href="mailto:cateringnonamebbq@gmail.com">cateringnonamebbq@gmail.com</a>
+    <div class="cols">
+      <p class="lead">Tell them the date, the place, how many people and which meats.</p>
+      <a class="btn" href="tel:+17134727249">Call (713) 472-7249</a>
+    </div>
+  </section>
+</main>
+
+<footer class="on-char wrap">
+  <div class="cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of No Name Bar-B-Q.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul data-credits>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Smoked_Brisket_with_smoke_ring.jpg">Smoked Brisket with smoke ring</a> by Johnsparks75, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, background removed and color adjusted</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ribs_from_the_pit.jpg">Ribs from the pit</a> by Thogru, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized</li>
+      <li><a href="https://www.flickr.com/photos/21893264@N00/3816408136">Southern Peach Cobbler</a> by Mrs. Gemstone, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>K &amp; J Machine &amp; Welding Inc.: machine shop and welding, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for K &amp; J Machine &amp; Welding Inc., a machine and welding shop at 2208 Catalina Dr in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Semi+Condensed:wght@700&family=Sofia+Sans:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Layout, a dyed plate at the top that ends in a drawing's title block · genre: editorial · theme: custom · job: visit · idea: "A machinist paints steel with indigo layout fluid and scratches lines through it to see where to cut, so the page is dyed plate, bare steel and scribed lines" · vibe: "layout blue, bare steel, scribed lines"
+ * paper: oklch(88% 0.008 262) · accent: oklch(34% 0.13 276) · display: Sofia Sans Semi Condensed · body: Sofia Sans · hero: a plate under a water jet, dyed indigo, with the headline marked out on it between scribed lines · nav: the name and the street address · footer: plain notes and photo credits · imagery: photographs, 4 · signature: the headline on its scribe lines
+ * axes: mid/grotesk-condensed/chromatic-indigo · posture: committed (indigo is the dye, grey is the bare metal) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · dismissed F15 · the 24px gap belongs to the dimensioned drawing, whose parts sit as close as they do on a sheet */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: H, scribed lines could fight the words; they run only at the cap line and the baseline, where a layout puts them */
+:root {
+  --color-dye: oklch(34% 0.13 276); --color-dye-deep: oklch(25% 0.095 276); --color-dye-clear: oklch(25% 0.095 276 / 0);
+  --color-steel: oklch(88% 0.008 262); --color-steel-2: oklch(80% 0.012 262); --color-steel-3: oklch(70% 0.014 262);
+  --color-scribe: oklch(95% 0.008 262); --color-ink: oklch(19% 0.025 274); --color-ink-2: oklch(36% 0.03 272);
+  --font-display: "Sofia Sans Semi Condensed", "DIN Alternate", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Sofia Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.875rem; --text-sm: 1rem; --text-md: 1.1875rem; --text-lead: clamp(1.25rem, 0.5vw + 1.1rem, 1.5625rem);
+  --text-item: clamp(1.5rem, 1vw + 1.15rem, 2.125rem); --text-section: clamp(2.625rem, 4vw + 1rem, 5rem); --text-hero: clamp(3.25rem, 8.6cqw, 8rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.4vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { container-type: inline-size; background: var(--color-steel); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; }
+::selection { background: var(--color-dye); color: var(--color-scribe); }
+h1, h2, h3, p, ul, dl, dd, dt, figure, address { margin: 0; padding: 0; }
+ul { list-style: none; }
+address { font-style: normal; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, h3, .big { font-family: var(--font-display); font-weight: 700; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 0.98; letter-spacing: -0.015em; }
+h3 { font-size: var(--text-item); line-height: 1.1; }
+p { text-wrap: pretty; }
+.wrap { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.38; max-width: 36ch; }
+.notice { padding: var(--space-xs) var(--space-sm); background: var(--color-ink); color: var(--color-scribe); font-size: var(--text-xs); line-height: 1.35; text-align: center; text-wrap: balance; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-lg); min-height: 68px; }
+.name { font: 700 clamp(1.375rem, 0.9vw + 1.1rem, 1.75rem)/1.1 var(--font-display); }
+.top a { padding-block: var(--space-sm); }
+
+.hero { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; min-height: clamp(560px, calc(100svh - 102px), 860px); overflow: clip; background: var(--color-dye-deep); color: var(--color-scribe); }
+.hero img { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; filter: saturate(0.55) contrast(1.12) brightness(0.92); }
+/* the dye: the photo keeps its light and dark, the indigo replaces its hue */
+.hero::before { content: ""; position: absolute; z-index: -2; inset: 0; background: var(--color-dye); mix-blend-mode: color; opacity: 0.8; }
+.hero::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(to top, var(--color-dye-deep) 36%, var(--color-dye-clear) 66%); }
+h1 { position: relative; padding-inline: var(--edge); font-size: var(--text-hero); line-height: 1; letter-spacing: -0.015em; }
+h1 span { display: block; }
+/* scribed at the cap line and the baseline of every row; the two stops follow the face's own metrics */
+h1::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(to bottom, transparent 0 var(--cap), var(--color-steel-3) var(--cap) calc(var(--cap) + 1px), transparent calc(var(--cap) + 1px) var(--base), var(--color-steel-3) var(--base) calc(var(--base) + 1px), transparent calc(var(--base) + 1px) 1em); --cap: 0.155em; --base: 0.805em; }
+h1 span { position: relative; }
+.act { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md) var(--space-xl); padding-block: var(--space-lg) var(--space-xl); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 var(--space-lg); background: var(--color-steel); color: var(--color-ink); font-weight: 600; font-size: 1.25rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-scribe); }
+.btn:active { transform: translateY(1px); }
+
+.work { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.work .txt { padding: var(--space-4xl) var(--space-2xl) var(--space-4xl) var(--edge); }
+.work .lead { margin-top: var(--space-lg); }
+.work ul { margin-top: var(--space-2xl); font: 700 clamp(1.875rem, 3.5cqw, 3.25rem)/1 var(--font-display); letter-spacing: -0.01em; color: var(--color-dye); }
+.work li { padding-block: var(--space-md) var(--space-sm); border-top: 1px solid var(--color-steel-3); }
+.work figure { position: relative; min-height: 640px; }
+.work img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 60%; }
+
+.shop { background: var(--color-ink); color: var(--color-steel); padding-block: var(--space-4xl); }
+.shop .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-xl); }
+.shop img { width: 100%; height: 100%; object-fit: cover; }
+.shop .p1 { grid-column: 1 / 9; grid-row: 1; aspect-ratio: 16 / 10; margin-left: calc(-1 * var(--edge)); }
+.shop .t1 { grid-column: 9 / 13; grid-row: 1; align-self: start; }
+.shop .p2 { grid-column: 6 / 13; grid-row: 2; aspect-ratio: 16 / 9; margin-top: calc(-1 * var(--space-3xl)); border: var(--space-sm) solid var(--color-ink); border-width: var(--space-sm) 0 0 var(--space-sm); }
+.shop .p2 img { object-position: 40% 60%; }
+.shop .t2 { grid-column: 1 / 6; grid-row: 2; align-self: end; }
+.shop h2 { font-size: clamp(2.375rem, 3.9cqw, 3.75rem); }
+.shop p { margin-top: var(--space-md); max-width: 32ch; }
+
+.ready { background: var(--color-dye); color: var(--color-scribe); padding-block: var(--space-4xl); }
+.ready .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); align-items: end; }
+.dwg { display: grid; grid-template-columns: minmax(0, 1fr) 132px clamp(28px, 3.4cqw, 48px) minmax(130px, 0.24fr); gap: var(--space-md) var(--space-lg); margin-top: var(--space-2xl); font: 700 var(--text-item)/1.1 var(--font-display); }
+.plate { position: relative; height: clamp(300px, 31cqw, 440px); border: 2px solid var(--color-scribe); }
+.plate .metal { position: absolute; left: 6%; bottom: 9%; font-size: var(--text-section); line-height: 1; letter-spacing: -0.015em; }
+.hole { position: absolute; right: 12%; top: 14%; width: clamp(92px, 13cqw, 184px); aspect-ratio: 1; border: 2px solid var(--color-scribe); border-radius: 50%; }
+.hole::before, .hole::after { content: ""; position: absolute; background: repeating-linear-gradient(var(--dir), var(--color-steel-3) 0 14px, transparent 14px 19px, var(--color-steel-3) 19px 22px, transparent 22px 27px); }
+.hole::before { --dir: to right; left: -22%; right: -22%; top: calc(50% - 0.5px); height: 1px; }
+.hole::after { --dir: to bottom; top: -22%; bottom: -22%; left: calc(50% - 0.5px); width: 1px; }
+.plate .bore { position: absolute; left: 6%; top: 14%; right: calc(12% + clamp(92px, 13cqw, 184px)); display: flex; align-items: center; gap: var(--space-md); height: clamp(92px, 13cqw, 184px); padding-right: var(--space-lg); }
+.dim { display: flex; align-items: center; justify-content: center; gap: var(--space-md); white-space: nowrap; }
+.dim::before, .dim::after, .bore::after { content: ""; flex: 1; height: 13px; background: linear-gradient(var(--color-scribe), var(--color-scribe)) center / 100% 1px no-repeat; }
+.dim::before { border-left: 2px solid var(--color-scribe); }
+.dim::after { border-right: 2px solid var(--color-scribe); }
+.dim--up { flex-direction: column; white-space: normal; }
+.dim--up::before, .dim--up::after { width: 13px; height: auto; background-size: 1px 100%; border: 0; }
+.dim--up::before { border-top: 2px solid var(--color-scribe); }
+.dim--up::after { border-bottom: 2px solid var(--color-scribe); }
+.side { background: var(--color-steel); }
+.thick { align-self: center; }
+.many { grid-column: 3 / 5; align-self: center; }
+
+.block { padding-block: var(--space-4xl); }
+.block dl { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr); border: 3px solid var(--color-ink); margin: 0; }
+.block dl > div { padding: var(--space-md) var(--space-lg) var(--space-lg); border: 0 solid var(--color-ink); }
+.block dt { font-size: var(--text-sm); color: var(--color-ink-2); }
+.block dd { margin-top: var(--space-xs); }
+.block .big { font-size: var(--text-item); line-height: 1.12; overflow-wrap: anywhere; }
+.block .f-addr { grid-column: 1 / 3; border-width: 0 1px 1px 0; }
+.block .f-addr .big { font-size: var(--text-section); line-height: 1; letter-spacing: -0.015em; }
+.block .f-phone { grid-column: 3; border-width: 0 0 1px; }
+.block .f-phone .big { font-size: clamp(2rem, 3.4cqw, 3.125rem); white-space: nowrap; }
+.block .f-name { border-width: 0 1px 0 0; }
+.block .f-hours { border-width: 0 1px 0 0; }
+.block .f-mail .big { font-size: clamp(1.375rem, 2.1cqw, 1.875rem); }
+.block .f-hours p { margin-top: var(--space-xs); font: 400 var(--text-sm)/1.4 var(--font-body); }
+
+footer { padding-block: var(--space-2xl); background: var(--color-ink); color: var(--color-steel); font-size: var(--text-sm); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-xl) var(--space-2xl); }
+footer p { max-width: 56ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 1000px) {
+  .shop .p2 { margin-top: var(--space-xl); border: 0; }
+  .block .f-hours { border-width: 0; }
+  .block dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .block .f-addr { grid-column: 1 / 3; border-width: 0 0 1px; }
+  .block .f-phone { grid-column: 1; border-width: 0 1px 1px 0; }
+  .block .f-mail { grid-column: 2; grid-row: 2; border-width: 0 0 1px; }
+}
+@media (max-width: 760px) {
+  .top { min-height: 0; padding-block: var(--space-sm) var(--space-xs); }
+  .top a { padding-block: var(--space-xs); }
+  .hero { min-height: 0; padding-top: 52cqw; }
+  .hero img { height: 82cqw; object-position: 38% 100%; }
+  .hero::after { background: linear-gradient(to bottom, var(--color-dye-clear) 26cqw, var(--color-dye-deep) 78cqw); }
+  h1 { font-size: clamp(2.75rem, 15.4cqw, 6.5rem); }
+  .btn { width: 100%; }
+  .work, .ready .head, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .work .txt { padding: var(--space-3xl) var(--edge) var(--space-2xl); }
+  .work ul { margin-top: var(--space-xl); }
+  .work figure { min-height: 112cqw; }
+  .shop { padding-block: 0 var(--space-3xl); }
+  .shop .grid { grid-template-columns: minmax(0, 1fr); }
+  .shop .p1, .shop .p2, .shop .t1, .shop .t2 { grid-column: 1 / -1; grid-row: auto; }
+  .shop .p1, .shop .p2 { margin: 0 calc(-1 * var(--edge)); border: 0; }
+  .shop .t1 { padding-block: var(--space-xl) var(--space-3xl); }
+  .shop .t2 { order: 2; padding-top: var(--space-xl); }
+  .ready { padding-block: var(--space-3xl); }
+  .dwg { grid-template-columns: minmax(0, 1fr) 62px; gap: var(--space-md); }
+  .plate { height: 92cqw; }
+  .plate .bore { font-size: 1.375rem; gap: var(--space-xs); padding-right: var(--space-xs); }
+  .hole { width: 118px; right: 8%; }
+  .plate .bore { right: calc(8% + 118px); height: 118px; }
+  .hole::before { left: -8%; }
+  .dim--up { font-size: 1.25rem; text-align: center; }
+  .side { grid-column: 1; height: 26px; margin-top: var(--space-lg); order: 1; }
+  .thick { grid-column: 1 / -1; order: 2; }
+  .many { grid-column: 1 / -1; order: 3; }
+  .block { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) {
+  .block dl { grid-template-columns: minmax(0, 1fr); }
+  .block dl > div, .block .f-addr, .block .f-phone, .block .f-name, .block .f-hours, .block .f-mail { grid-column: 1; grid-row: auto; border-width: 0 0 1px; padding-inline: var(--space-md); }
+  .block .f-mail { border-bottom-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="notice">Unofficial design concept. Not the official website of K &amp; J Machine &amp; Welding Inc.</p>
+
+<header class="top wrap">
+  <p class="name">K &amp; J Machine &amp; Welding Inc.</p>
+  <a href="#find">2208 Catalina Dr, Pasadena, TX</a>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="img/water-jet.webp" width="1920" height="1280" fetchpriority="high" alt="A water jet nozzle cutting a round hole in a wet steel plate">
+    <h1><span>Machine work, welding</span> <span>and water jet cutting.</span></h1>
+    <div class="act wrap">
+      <p class="lead">A machine and welding shop in Pasadena, Texas, open Monday to Friday.</p>
+      <a class="btn" href="tel:+12819300539">Call (281) 930-0539</a>
+    </div>
+  </section>
+
+  <section class="work">
+    <div class="txt">
+      <h2>All types of machine work.</h2>
+      <p class="lead">That is how the shop lists it. The rest of the list is short:</p>
+      <ul>
+        <li>Fabrication</li>
+        <li>Welding</li>
+        <li>Flow water jet</li>
+        <li>Repairs</li>
+        <li>Maintenance</li>
+      </ul>
+    </div>
+    <figure><img src="img/lathe.webp" width="1400" height="1738" loading="lazy" alt="A lathe turning a steel shaft, with sparks and curled steel chips coming off the cutting tool"></figure>
+  </section>
+
+  <section class="shop wrap">
+    <div class="grid">
+      <figure class="p1"><img src="img/welding.webp" width="1600" height="1065" loading="lazy" alt="A welder in a helmet and gloves working on a steel frame, the arc bright white"></figure>
+      <div class="t1">
+        <h2>Something to weld, or build from scratch.</h2>
+        <p>Say which when you call. Fabrication and welding are both on the list.</p>
+      </div>
+      <figure class="p2"><img src="img/chuck.webp" width="1600" height="900" loading="lazy" alt="A round steel bar held in a lathe chuck, rusty brown at one end and freshly turned at the other"></figure>
+      <div class="t2">
+        <h2>A worn part is a fine place to start.</h2>
+        <p>The shop lists repairs and maintenance. Call before you haul it over.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ready wrap">
+    <div class="head">
+      <h2>Six things to know before you call.</h2>
+      <p class="lead">A rough sketch with these on it will do. If you don’t know one, say so.</p>
+    </div>
+    <div class="dwg">
+      <div class="plate">
+        <p class="bore">How big is the hole?</p>
+        <span class="hole" aria-hidden="true"></span>
+        <p class="metal">What metal?</p>
+      </div>
+      <p class="dim dim--up">How tall?</p>
+      <div class="side" aria-hidden="true"></div>
+      <p class="thick">How thick?</p>
+      <p class="dim">How wide?</p>
+      <p class="many">And how many?</p>
+    </div>
+  </section>
+
+  <section class="block wrap" id="find" aria-label="Address, phone, email and hours">
+    <dl>
+      <div class="f-addr"><dt>Address</dt><dd class="big"><a href="https://www.google.com/maps/search/?api=1&amp;query=2208+Catalina+Dr%2C+Pasadena%2C+TX+77503">2208 Catalina Dr, Pasadena, TX 77503</a></dd></div>
+      <div class="f-phone"><dt>Phone</dt><dd class="big"><a href="tel:+12819300539">(281) 930-0539</a></dd></div>
+      <div class="f-name"><dt>Shop</dt><dd class="big">K &amp; J Machine &amp; Welding Inc.</dd></div>
+      <div class="f-hours"><dt>Open</dt><dd class="big">Monday to Friday<p>Closed Saturday and Sunday. Listings differ on the times, so call to confirm.</p></dd></div>
+      <div class="f-mail"><dt>Email</dt><dd class="big"><a href="mailto:kimmy@kandjmachine.com">kimmy@kandjmachine.com</a></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of K &amp; J Machine &amp; Welding Inc.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul data-credits>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Wasserstrahl_Detailfoto.jpg">Wasserstrahl Detailfoto</a> by STM Stein-Moser GmbH, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, recolored</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ceratizit_Drehen.jpg">Ceratizit Drehen</a> by Ceratizit, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:A_day_in_the_life_of_Maintenance,_49th_MXS_Metals_Tech_150406-F-WB620-006.jpg">A day in the life of Maintenance, 49th MXS Metals Tech</a> by Staff Sgt. Elysia Wray, U.S. Air Force, public domain, resized</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:3_Jaw_Chuck_in_Use.jpg">3 Jaw Chuck in Use</a> by David English, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
