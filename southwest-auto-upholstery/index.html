@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Southwest Auto Upholstery: car seats, headliners and tops, Houston (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Southwest Auto Upholstery, a car upholstery shop at 3131 Lonzo St in Houston.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=recia@700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,600&display=swap">
+<style>
+/* Hallmark · shape: Piped Panels, trim panels laid over leather · genre: editorial · theme: custom · job: visit · idea: "The page is trimmed like the car: every text panel is a cut piece with a piped edge, laid over the leather" · vibe: "oxblood hide, grey cloth, cherry piping, sun"
+ * paper: oklch(90.5% 0.006 255) · accent: oklch(47% 0.17 16) · display: Recia · body: Switzer · hero: full-bleed leather interior, headline on a piped grey panel over its lower left · nav: name and four plain links · footer: notes beside photo credits · imagery: photographs · signature: the piped edge
+ * axes: light/roman-serif/warm · posture: full palette (grey is the paper, oxblood is the seat and phone panels, cherry is only ever piping) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, could be any upholsterer; ordered it by the parts of a car this shop lists, roof first because four of its jobs are up there */
+:root {
+  --color-paper: oklch(90.5% 0.006 255); --color-paper-light: oklch(95.5% 0.004 255);
+  --color-oxblood: oklch(31% 0.1 18); --color-oxblood-deep: oklch(23% 0.065 18); --color-oxblood-lift: oklch(39% 0.125 18);
+  --color-pipe: oklch(47% 0.17 16); --color-ink: oklch(21% 0.025 18); --color-ink-2: oklch(38% 0.02 18); --color-rose: oklch(84% 0.05 15);
+  --font-display: "Recia", "Georgia", ui-serif, serif; --font-body: "Switzer", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.5vw + 0.95rem, 1.375rem);
+  --text-item: clamp(1.625rem, 1vw + 1.1rem, 2.125rem); --text-section: clamp(2.375rem, 3.2vw + 1rem, 4rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 4vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --pipe: 10px; --curve: clamp(56px, 8cqw, 120px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, dl, dd, figure, blockquote { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, dt { font-family: var(--font-display); font-weight: 700; font-synthesis: none; letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1.02; }
+h3, dt { font-size: var(--text-item); line-height: 1.1; letter-spacing: -0.015em; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--color-oxblood); outline-offset: 3px; }
+.dark { background: var(--color-oxblood); color: var(--color-paper-light); }
+.dark :focus-visible { outline-color: var(--color-paper-light); }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 36ch; text-wrap: pretty; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: 4px; background: var(--color-oxblood); color: var(--color-paper-light); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-oxblood-lift); }
+.btn:active { transform: translateY(1px); }
+.dark .btn { background: var(--color-paper-light); color: var(--color-oxblood); }
+.dark .btn:hover { background: var(--color-rose); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-oxblood-deep); color: var(--color-paper-light); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-xl); min-height: 76px; padding-inline: var(--edge); }
+.name { font: 700 clamp(1.5rem, 1.1vw + 1rem, 2rem)/1 var(--font-display); letter-spacing: -0.015em; color: var(--color-oxblood); }
+.bar nav { display: flex; gap: var(--space-xl); font-weight: 600; }
+.bar nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.bar nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+/* a trim panel: one piped edge, one big corner, laid over a photograph */
+.over { display: grid; grid-template-columns: minmax(0, 1fr); }
+.over > figure, .over > .panel { grid-area: 1 / 1; }
+.panel { position: relative; align-self: end; border: 0 solid var(--color-pipe); }
+.panel--left { justify-self: start; padding: var(--space-xl) var(--space-2xl) var(--space-xl) var(--edge); border-width: var(--pipe) var(--pipe) 0 0; border-top-right-radius: var(--curve); }
+.panel--right { justify-self: end; padding: var(--space-2xl) var(--edge) var(--space-3xl) var(--space-2xl); border-width: var(--pipe) 0 0 var(--pipe); border-top-left-radius: var(--curve); }
+
+.hero figure { height: clamp(520px, calc(100svh - 110px), 860px); }
+.hero img { object-position: 50% 22%; }
+.hero .panel { background: var(--color-paper); }
+.hero h1 { font-size: clamp(2.75rem, 5.9cqw, 6rem); line-height: 0.98; color: var(--color-oxblood); }
+.hero h1 br { display: block; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); margin-top: var(--space-lg); }
+.act .lead { flex: 0 1 31rem; max-width: 42ch; }
+
+.roof { padding-block: var(--space-4xl) var(--space-4xl); }
+.roof-top { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); align-items: center; padding-left: var(--edge); }
+.roof-top figure { height: clamp(260px, 32cqw, 520px); overflow: hidden; border: 0 solid var(--color-pipe); border-width: var(--pipe) 0 0 var(--pipe); border-top-left-radius: var(--curve); }
+.roof-top img { object-position: 40% 40%; }
+.roof h2, .design h2, .visit h2 { color: var(--color-oxblood); }
+.roof-top p { margin-top: var(--space-lg); }
+.jobs { display: grid; grid-template-columns: 1.1fr 0.85fr 1.3fr 1fr; gap: var(--space-xl); padding: var(--space-xl) var(--edge) 0; }
+.jobs dd { margin-top: var(--space-sm); max-width: 28ch; text-wrap: pretty; }
+
+.seats figure { height: clamp(480px, 50cqw, 780px); }
+.seats img { object-position: 50% 0; filter: brightness(1.3); }
+.seats .panel { width: min(54cqw, 980px); }
+.seats .lead { margin-top: var(--space-lg); }
+.seats .both { margin-top: var(--space-xl); font: 700 var(--text-item)/1.15 var(--font-display); letter-spacing: -0.015em; max-width: 22ch; }
+
+.design { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; padding: var(--space-4xl) var(--edge) var(--space-4xl) 0; }
+.design figure { height: clamp(480px, 50cqw, 760px); overflow: hidden; border: 0 solid var(--color-pipe); border-width: 0 var(--pipe) var(--pipe) 0; border-bottom-right-radius: var(--curve); }
+.design .lead { margin-top: var(--space-lg); max-width: 40ch; }
+.design h3 { margin-top: var(--space-2xl); color: var(--color-oxblood); }
+.design h3 + p { margin-top: var(--space-sm); max-width: 46ch; text-wrap: pretty; }
+.design img { object-position: 50% 80%; }
+
+.call { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); padding: var(--space-4xl) var(--edge); }
+.call h2 { font-size: var(--text-item); line-height: 1.15; max-width: 14ch; }
+.call .btn { margin-top: var(--space-lg); }
+.script { font: 700 clamp(2rem, 4.5cqw, 4.25rem)/1.2 var(--font-display); letter-spacing: -0.02em; text-wrap: balance; }
+.script span { border-bottom: 4px solid var(--color-pipe); color: var(--color-rose); }
+
+.visit { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-3xl); padding: var(--space-4xl) var(--edge); }
+.visit h2 { font-size: clamp(3rem, 7.8cqw, 6.75rem); line-height: 1; }
+.visit address { margin-top: var(--space-lg); font-style: normal; font-size: var(--text-lead); }
+.visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; text-decoration-color: var(--color-pipe); }
+.visit h2 a:hover { text-decoration-thickness: 6px; }
+.visit .btn { margin-top: var(--space-xl); }
+.hours { width: 100%; border-spacing: 0; font-size: clamp(1.25rem, 0.8vw + 1rem, 1.5rem); line-height: 1.3; }
+.hours caption { padding-bottom: var(--space-md); text-align: left; font: 700 var(--text-item)/1.1 var(--font-display); letter-spacing: -0.015em; color: var(--color-oxblood); }
+.hours th { padding: var(--space-xs) var(--space-lg) var(--space-xs) 0; font-weight: 400; text-align: left; }
+.hours td { padding: var(--space-xs) 0; font-weight: 600; white-space: nowrap; }
+.note { margin-top: var(--space-md); }
+.social { margin-top: var(--space-xl); max-width: 40ch; }
+
+footer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-3xl); padding: var(--space-2xl) var(--edge); background: var(--color-paper-light); color: var(--color-ink-2); font-size: var(--text-sm); }
+footer p { max-width: 56ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 1000px) {
+  .bar { padding-block: var(--space-sm) 0; }
+  .hero h1 { font-size: clamp(3.5rem, 9.4cqw, 5.5rem); }
+  .seats figure { height: 88cqw; }
+  .jobs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .roof-top { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl); }
+  .panel--left { padding-right: var(--space-xl); }
+  .panel--right { padding-left: var(--space-xl); }
+  .seats .panel { width: 66cqw; }
+  .design, .visit, footer { gap: var(--space-2xl); }
+  .call { grid-template-columns: minmax(0, 1fr); }
+  .call h2 { max-width: none; }
+}
+@media (max-width: 700px) {
+  .bar { min-height: 0; }
+  .bar nav { width: 100%; justify-content: space-between; gap: var(--space-sm); }
+  .roof-top, .design, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .over > figure { grid-area: auto; }
+  .over > .panel { grid-area: auto; width: 100%; margin-top: calc(-1 * var(--curve)); }
+  .hero figure { height: clamp(210px, 38svh, 340px); }
+  .hero img { object-position: 45% 40%; }
+  .panel--left { padding: var(--space-lg) var(--gutter) var(--space-lg); }
+  .panel--right { padding: var(--space-xl) var(--gutter) var(--space-3xl); }
+  .hero h1 { font-size: clamp(2.5rem, 12cqw, 5rem); padding-right: var(--space-md); }
+  .hero h1 br { display: none; }
+  .act { margin-top: var(--space-md); }
+  .btn { width: 100%; }
+  .roof { padding-block: var(--space-2xl) var(--space-3xl); }
+  .roof-top figure { height: 62cqw; }
+  .roof-top img { object-position: 30% 50%; }
+  .roof-top { gap: var(--space-xl); }
+  .jobs { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
+  .jobs dd { margin-top: var(--space-xs); max-width: 40ch; }
+  .seats figure { height: 78cqw; }
+  .seats img { object-position: 75% 0; }
+  .design { padding: var(--space-3xl) 0 var(--space-3xl); gap: var(--space-2xl); }
+  .design figure { height: 105cqw; margin-right: var(--space-xl); }
+  .design > div { padding-inline: var(--gutter); }
+  .call, .visit { padding-block: var(--space-3xl); }
+}
+@media (max-width: 360px) { .bar nav { gap: var(--space-xs); font-size: 0.875rem; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Southwest Auto Upholstery.</p>
+
+<header class="bar">
+  <div class="name">Southwest Auto Upholstery</div>
+  <nav aria-label="Page">
+    <a href="#roof">Roof</a>
+    <a href="#seats">Seats</a>
+    <a href="#leather">Leather</a>
+    <a href="#visit">Hours and address</a>
+  </nav>
+</header>
+
+<main>
+<section class="over hero">
+  <figure><img src="img/oxblood-seats.jpg" width="1600" height="1069" fetchpriority="high" alt="Looking down into an open convertible with pleated oxblood leather seats, each edge finished with red piping"></figure>
+  <div class="panel panel--left">
+    <h1>We redo seats,<br> headliners and tops.</h1>
+    <div class="act">
+      <p class="lead">Custom auto upholstery on Lonzo Street in Southwest Houston.</p>
+      <a class="btn" href="tel:+17135054012">Call (713) 505-4012</a>
+    </div>
+  </div>
+</section>
+
+<section class="roof" id="roof">
+  <div class="roof-top">
+    <div>
+      <h2>The roof, inside and out</h2>
+      <p class="lead">Half the jobs on this shop’s list are over your head.</p>
+    </div>
+    <figure><img src="img/cloth-top.jpg" width="1280" height="480" loading="lazy" alt="A raised dark red cloth convertible top, with stitched seams running back to the rear window"></figure>
+  </div>
+  <dl class="jobs">
+    <div><dt>Headliners</dt><dd>The fabric across the inside of the roof. When it sags onto your head, this is the job.</dd></div>
+    <div><dt>Sunroofs</dt><dd>Tell the shop what yours is doing, or has stopped doing.</dd></div>
+    <div><dt>Convertible tops</dt><dd>The folding roof itself, when the cloth has torn, faded or come apart at a seam.</dd></div>
+    <div><dt>Vinyl tops</dt><dd>The grained covering on the outside of a hard roof.</dd></div>
+  </dl>
+</section>
+
+<section class="over seats" id="seats">
+  <figure><img src="img/pleated-bench.jpg" width="1500" height="741" loading="lazy" alt="Sunlight across a dark red pleated leather bench seat in an old car"></figure>
+  <div class="panel panel--right dark">
+    <h2>The seat you sit in every day</h2>
+    <p class="lead">Split seams, worn edges, flat cushions. Say which seat it is and what it’s doing.</p>
+    <p class="both">Foreign and domestic cars, both welcome.</p>
+  </div>
+</section>
+
+<section class="design" id="leather">
+  <figure><img src="img/diamond-stitching.jpg" width="954" height="1300" loading="lazy" alt="Diamond stitching on a dark red leather door panel, with a chrome handle"></figure>
+  <div>
+    <h2>Leather, designed for your car</h2>
+    <p class="lead">Pleats, diamonds, a contrast edge: custom work starts with how you want it to look. Bring a picture of an interior you like and ask what can be done.</p>
+    <h3>A cracked dash?</h3>
+    <p>Dash repair is listed too. Ask about it while you’re on the phone.</p>
+  </div>
+</section>
+
+<section class="call dark">
+  <div>
+    <h2>Not sure how to put it? Say this.</h2>
+    <a class="btn" href="tel:+17135054012">Call (713) 505-4012</a>
+  </div>
+  <blockquote class="script">“I have a <span>year, make and model</span>. The <span>seat, headliner or top</span> is <span>torn, sagging or leaking</span>. Can I bring it in?”</blockquote>
+</section>
+
+<section class="visit" id="visit">
+  <div>
+    <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=3131+Lonzo+St%2C+Houston%2C+TX+77063">3131 Lonzo St</a></h2>
+    <address>Houston, TX 77063</address>
+    <p class="social">The photos here are stand-ins. For the shop’s own work, see its <a href="https://www.instagram.com/southwest_auto_upholstery/">Instagram</a> and <a href="https://www.facebook.com/SouthWestAutoUplholstery">Facebook</a> pages.</p>
+  </div>
+  <div>
+    <table class="hours">
+      <caption>Open six days</caption>
+      <tr><th scope="row">Monday to Friday</th><td>9 to 6</td></tr>
+      <tr><th scope="row">Saturday</th><td>9 to 3</td></tr>
+      <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+    </table>
+    <p class="note">Listings differ, so call to confirm.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Southwest Auto Upholstery.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:1951_Hudson_maroon_convertible_at_2015_Shenandoah_AACA_meet_10.jpg">1951 Hudson maroon convertible at 2015 Shenandoah AACA meet 10</a> by CZmarlin (Christopher Ziemnowicz), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:1951_Hudson_maroon_convertible_Hershey_2012_a.jpg">1951 Hudson maroon convertible Hershey 2012 a</a> by CZmarlin (Christopher Ziemnowicz), <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:1948_Hudson_convertible_Hershey_2012_c.jpg">1948 Hudson convertible Hershey 2012 c</a> by CZmarlin (Christopher Ziemnowicz), <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:1951_Hudson_maroon_convertible_at_2015_Shenandoah_AACA_meet_14.jpg">1951 Hudson maroon convertible at 2015 Shenandoah AACA meet 14</a> by CZmarlin (Christopher Ziemnowicz), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+  </ul>
+</footer>
+</body>
+</html>

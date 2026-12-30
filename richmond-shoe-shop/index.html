@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Richmond Shoe Shop: shoe repair and custom boots, Houston (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Richmond Shoe Shop, a shoe repair and custom boot shop at 1417 Richmond Ave in Houston.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chubbo@700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Pair, two leathers joined by one seam · genre: editorial · theme: custom · job: visit · idea: "Repair and boots are two pieces of leather, and one sentence is sewn across the seam between them" · vibe: "shop machine green, boot coral, waxed thread"
+ * paper: oklch(95.5% 0.012 150) · accent: oklch(76% 0.125 32) · display: Chubbo · body: Hanken Grotesk · hero: two unequal panels, one headline crossing the seam · nav: name on the green piece, links on the coral · footer: plain notes and photo credits · imagery: photographs · signature: the stitched seam
+ * axes: light/roman-slab/warm · posture: full palette (green is the repair side and the visit details, coral is the custom boot side) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a shoe shop could be any shoe shop; built the page from its two trades, its street number and its phone line */
+/* Hallmark · dismissed 25 · the address note is two short lines beside a large address, so it sits at caption width */
+/* Hallmark · dismissed 58 · the headline is eight short words and 38 characters, two per line across two panels */
+:root {
+  --color-green: oklch(35% 0.06 162); --color-green-deep: oklch(29% 0.05 162);
+  --color-coral: oklch(76% 0.125 32); --color-coral-light: oklch(82% 0.1 34);
+  --color-paper: oklch(95.5% 0.012 150); --color-ink: oklch(22% 0.03 165); --color-ink-2: oklch(38% 0.03 165);
+  --color-thread: oklch(94% 0.03 95);
+  --font-display: "Chubbo", "Rockwell", ui-serif, serif; --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-section: clamp(2.375rem, 3.4vw + 1rem, 4.25rem); --text-list: clamp(1.625rem, 3.3cqw, 3.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.5vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --split: minmax(0, 13fr) minmax(0, 11fr);
+  --stitch-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='22'%3E%3Cpath d='M6.4 3.5 3.6 18' stroke='%23000' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E");
+  --stitch-across: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='10'%3E%3Cpath d='M3.5 6.4 18 3.6' stroke='%23000' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { font-family: var(--font-display); font-weight: 700; font-synthesis: none; letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 2px; }
+.on-green { background: var(--color-green); color: var(--color-paper); }
+.on-green :focus-visible { outline-color: var(--color-coral-light); }
+.on-coral { background: var(--color-coral); color: var(--color-ink); }
+.lead { font-size: var(--text-lead); line-height: 1.4; max-width: 34ch; }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-ink); color: var(--color-paper); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+/* the pair: header and hero share the same two pieces */
+.pair { position: relative; display: grid; grid-template-columns: var(--split); }
+.bar { display: contents; }
+.name, .links { grid-row: 1; display: flex; align-items: center; min-height: 76px; }
+.name { padding-left: var(--edge); font: 700 clamp(1.5rem, 1.2vw + 1rem, 2rem)/1 var(--font-display); letter-spacing: -0.015em; }
+.links { gap: var(--space-lg); padding: 0 var(--edge) 0 var(--space-xl); font-weight: 600; }
+.links a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.links a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.hero { display: contents; }
+.hero h1 { grid-row: 2; grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; font-size: clamp(3rem, 7.5cqw, 8rem); line-height: 0.96; text-wrap: nowrap; }
+.hero h1 span { padding-block: var(--space-md) var(--space-lg); }
+.hero h1 br { display: block; }
+.left { padding-left: var(--edge); padding-right: var(--space-xl); }
+.right { padding-left: var(--space-xl); padding-right: var(--edge); }
+.act { grid-row: 3; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-md) var(--space-xl); padding-bottom: var(--space-lg); }
+.act .lead { flex: 1 1 15rem; }
+.shot { grid-row: 4; height: clamp(300px, calc(100svh - 34px - 76px - 15.4cqw - 160px), min(620px, 52cqw)); overflow: hidden; }
+.shot--sole img { object-position: 60% 62%; }
+.shot--boots img { object-position: 50% 68%; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: 6px; background: var(--color-coral); color: var(--color-ink); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-coral-light); }
+.btn:active { transform: translateY(1px); }
+
+/* saddle stitch: one row in each piece, either side of the join */
+.pair::before, .pair::after { content: ""; position: absolute; z-index: 1; inset-block: 0; left: calc(100% * 13 / 24); width: 10px; background: var(--color-thread); -webkit-mask: var(--stitch-down) 0 0 / 10px 22px repeat-y; mask: var(--stitch-down) 0 0 / 10px 22px repeat-y; pointer-events: none; }
+.pair::before { margin-left: calc(-1 * (var(--space-xs) + var(--space-sm))); }
+.pair::after { margin-left: var(--space-xs); background: var(--color-ink); }
+
+.repair { display: grid; grid-template-columns: var(--split); align-items: stretch; }
+.repair-text { padding-block: var(--space-4xl); }
+.repair-text h2 { max-width: 12ch; }
+.kinds { margin-top: var(--space-xl); font: 700 var(--text-list)/1.24 var(--font-display); letter-spacing: -0.015em; color: var(--color-green); }
+.asks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-xl); margin-top: var(--space-2xl); max-width: 42rem; }
+.asks strong { display: block; font-weight: 600; font-size: 1.1875rem; line-height: 1.3; }
+.repair figure { min-height: 480px; position: relative; }
+.repair img { position: absolute; inset: 0; object-position: 30% 50%; }
+
+.boots { display: grid; grid-template-columns: var(--split); position: relative; }
+.boots figure { position: relative; min-height: 600px; }
+.boots img { position: absolute; inset: 0; filter: saturate(0.8); object-position: 48% 50%; }
+.boots-text { padding-block: var(--space-3xl); }
+.boots-text .lead { margin-top: var(--space-lg); }
+.first { margin-top: var(--space-xl); }
+.first p { font-weight: 600; }
+.first ul { margin-top: var(--space-xs); font: 700 clamp(1.375rem, 0.9vw + 1rem, 1.875rem)/1.3 var(--font-display); letter-spacing: -0.01em; }
+.own { margin-top: var(--space-xl); max-width: 44ch; }
+.own a { font-weight: 600; }
+
+.visit { position: relative; }
+.visit::before { content: ""; position: absolute; inset-inline: 0; top: 9px; height: 10px; background: var(--color-thread); -webkit-mask: var(--stitch-across) 0 0 / 22px 10px repeat-x; mask: var(--stitch-across) 0 0 / 22px 10px repeat-x; pointer-events: none; }
+.visit-in { display: grid; grid-template-columns: var(--split); row-gap: var(--space-3xl); padding-block: var(--space-4xl) var(--space-3xl); }
+.hours { margin-top: var(--space-xl); font-size: clamp(1.25rem, 0.8vw + 1rem, 1.625rem); line-height: 1.3; border-spacing: 0; }
+.hours th { padding: var(--space-xs) var(--space-2xl) var(--space-xs) 0; font-weight: 400; text-align: left; }
+.hours td { padding: var(--space-xs) 0; font-weight: 600; }
+.note { margin-top: var(--space-lg); }
+.place { font: 700 var(--text-section)/1.04 var(--font-display); letter-spacing: -0.02em; font-style: normal; }
+.place a { display: block; }
+.place a { text-decoration-thickness: 2px; text-underline-offset: 0.14em; }
+.place + p { margin-top: var(--space-lg); max-width: 36ch; }
+.phone { grid-column: 1 / -1; padding-inline: var(--edge); }
+.phone p { font-size: var(--text-lead); }
+.phone a { display: inline-block; margin-top: var(--space-xs); color: var(--color-coral); font: 700 clamp(2.5rem, 13cqw, 11.75rem)/1 var(--font-display); letter-spacing: -0.025em; white-space: nowrap; text-decoration: none; }
+.phone a:hover { color: var(--color-coral-light); }
+
+footer { padding-block: var(--space-2xl); font-size: var(--text-sm); color: var(--color-ink-2); }
+footer .cols { display: grid; grid-template-columns: var(--split); row-gap: var(--space-lg); }
+footer p + p { margin-top: var(--space-sm); }
+footer p { max-width: 52ch; }
+footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+footer a:hover { text-decoration-thickness: 2px; }
+
+@media (max-width: 1080px) {
+  .links { gap: var(--space-md); padding-left: var(--space-lg); }
+  .left, .right { padding-inline: var(--gutter) var(--space-lg); }
+  .right { padding-inline: var(--space-lg) var(--gutter); }
+  .asks { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 880px) {
+  .links { gap: var(--space-sm); padding-inline: var(--space-lg) var(--space-md); font-size: var(--text-sm); }
+}
+@media (max-width: 700px) {
+  .pair, .repair, .boots, .visit-in, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .name, .links, .hero h1, .hero h1 span, .act, .shot { grid-row: auto; grid-column: 1; }
+  .hero h1 { display: contents; }
+  .name { min-height: 56px; padding-inline: var(--gutter); }
+  .links { min-height: 44px; justify-content: space-between; padding-inline: var(--gutter); background: var(--color-green); color: var(--color-paper); font-size: var(--text-md); }
+  .links :focus-visible { outline-color: var(--color-coral-light); }
+  .name, .links { order: 1; }
+  .kinds { font-size: 1.75rem; }
+  .hero h1 .left { order: 2; font-size: clamp(3.25rem, 17.5cqw, 7rem); padding-top: var(--space-sm); }
+  .act.left { order: 3; } .shot--sole { order: 4; }
+  .hero h1 .right { order: 5; font-size: clamp(3.25rem, 17.5cqw, 7rem); padding-top: var(--space-xl); }
+  .act.right { order: 6; } .shot--boots { order: 7; }
+  .left, .right { padding-inline: var(--gutter); }
+  .shot { height: 70cqw; }
+  .shot--sole { position: relative; }
+  .pair::before, .pair::after { content: none; }
+  .shot--sole::after { content: ""; position: absolute; inset-inline: 0; bottom: 9px; height: 10px; background: var(--color-thread); -webkit-mask: var(--stitch-across) 0 0 / 22px 10px repeat-x; mask: var(--stitch-across) 0 0 / 22px 10px repeat-x; }
+  .btn { width: 100%; justify-content: center; }
+  .repair-text { padding-block: var(--space-3xl) var(--space-2xl); }
+  .repair figure { min-height: 72cqw; }
+  .boots figure { min-height: 88cqw; order: 2; }
+  .boots-text { padding-block: var(--space-2xl) var(--space-3xl); }
+  .visit-in { row-gap: var(--space-2xl); padding-block: var(--space-3xl) var(--space-2xl); }
+  .hours th { padding-right: var(--space-xl); }
+}
+@media (max-width: 370px) { .links { gap: var(--space-xs); font-size: var(--text-sm); letter-spacing: -0.01em; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Richmond Shoe Shop.</p>
+
+<div class="pair">
+  <header class="bar">
+    <div class="name on-green">Richmond Shoe Shop</div>
+    <nav class="links on-coral" aria-label="Page">
+      <a href="#repair">Repair</a>
+      <a href="#boots">Custom boots</a>
+      <a href="#visit">Hours and address</a>
+    </nav>
+  </header>
+  <main class="hero" id="top">
+    <h1><span class="left on-green">We fix<br> your shoes </span><span class="right on-coral">and make<br> your boots.</span></h1>
+    <div class="act left on-green">
+      <p class="lead">Family-owned shoe and boot repair on Richmond Avenue in Houston.</p>
+      <a class="btn" href="tel:+17135283557">Call (713) 528-3557</a>
+    </div>
+    <figure class="shot shot--sole"><img src="img/resoling.jpg" width="1024" height="683" fetchpriority="high" alt="A hand holds a tan leather shoe peeled back from its sole while a heat gun warms the glue"></figure>
+    <div class="act right on-coral">
+      <p class="lead">Custom boots and shoes, made by hand.</p>
+    </div>
+    <figure class="shot shot--boots"><img src="img/blue-boots.jpg" width="1400" height="1049" alt="A hand holding up a pair of blue leather Western ankle boots with curved stitching on the toes"></figure>
+  </main>
+</div>
+
+<section class="repair" id="repair">
+  <div class="repair-text left">
+    <h2>Bring the suitcase, too.</h2>
+    <ul class="kinds">
+      <li>Shoes and boots</li>
+      <li>Handbags and coats</li>
+      <li>Belts and wallets</li>
+      <li>Luggage</li>
+      <li>Things not made of leather</li>
+    </ul>
+    <div class="asks">
+      <p><strong>Need it the same day?</strong> Call and ask before you drive over.</p>
+      <p><strong>Not sure it can be fixed?</strong> Describe it over the phone.</p>
+    </div>
+  </div>
+  <figure><img src="img/finishing-machine.jpg" width="1024" height="683" loading="lazy" alt="A green shoe repair machine with a row of sanding wheels and a brush"></figure>
+</section>
+
+<section class="boots on-coral" id="boots">
+  <figure><img src="img/boot-stitching.jpg" width="1600" height="1208" loading="lazy" alt="Dark brown cowboy boots lying on their side, rows of curved stitching up the shaft"></figure>
+  <div class="boots-text right">
+    <h2>Boots made by hand, to your order.</h2>
+    <p class="lead">This is the shop’s other trade: custom boots and shoes. Call or come in to talk about a pair.</p>
+    <div class="first">
+      <p>Good things to ask first</p>
+      <ul>
+        <li>Which leathers can I pick from?</li>
+        <li>How long does a pair take?</li>
+        <li>What will it cost?</li>
+      </ul>
+    </div>
+    <p class="own">The boots in these photos are stand-ins. For the real thing, see the shop’s <a href="https://www.facebook.com/RichmondShoeShop/">Facebook</a> and <a href="https://www.instagram.com/richmondshoeshop/">Instagram</a> pages.</p>
+  </div>
+</section>
+
+<section class="visit on-green" id="visit">
+  <div class="visit-in">
+    <div class="left">
+      <h2>Open Tuesday to Saturday</h2>
+      <table class="hours">
+        <tr><th scope="row">Tuesday to Friday</th><td>9 to 5</td></tr>
+        <tr><th scope="row">Saturday</th><td>9 to 4:30</td></tr>
+        <tr><th scope="row">Sunday and Monday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Listings differ, so call to confirm.</p>
+    </div>
+    <div class="right">
+      <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=1417+Richmond+Ave+Suite+1417A%2C+Houston%2C+TX+77006">1417 Richmond Ave, Suite 1417A</a></address>
+      <p>Houston, TX 77006, in the Montrose and Museum District area. Ask about curbside pickup when you call.</p>
+    </div>
+    <div class="phone">
+      <p lang="es">Se habla español. Llámenos.</p>
+      <a href="tel:+17135283557">(713) 528-3557</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cols">
+    <div class="left">
+      <p>This page is an unofficial design concept. It is not the official website of Richmond Shoe Shop.</p>
+      <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul class="right">
+      <li><a href="https://www.flickr.com/photos/26344495@N05/49521358848">Cobbler heating the glue while gluing the sole to the shoe</a> by Ivan Radic, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cowboy_stiefel_herren_(1)_04.jpg">Cowboy stiefel herren (1) 04</a> by Martin Vaan, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+      <li><a href="https://www.flickr.com/photos/26344495@N05/49521354468">Professional grinding machine at a repair shop</a> by Ivan Radic, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cowboy_stiefel_Damen_(6)_08.jpg">Cowboy stiefel Damen (6) 08</a> by Martin Vaan, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

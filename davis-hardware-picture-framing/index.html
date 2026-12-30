@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Davis Hardware &amp; Picture Framing: custom frames in the Houston Heights (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Davis Hardware &amp; Picture Framing, a custom frame and art shop at 1028 Studewood St in the Houston Heights.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Hang, everything on the page is hung on one wall · genre: editorial · theme: custom · job: visit · idea: "The page is a plum gallery wall, the headline is printed on the mat, and the visitor changes the mat color" · vibe: "aubergine wall, pale mat board, bluebonnets"
+ * paper: oklch(28% 0.075 340) · accent: oklch(86% 0.04 318) · display: Clash Grotesk · body: Albert Sans · hero: one large mat with two openings and the headline on its wide bottom margin · nav: name and two links on the wall · footer: plain notes and photo credits · imagery: paintings and photographs · signature: the mat picker
+ * axes: dark/grotesk/cool · posture: full palette (plum is the wall, one pale mat color is every surface hung on it) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: H, two paintings could outshout the headline; gave the headline the full width of the mat's bottom margin */
+/* Hallmark · dismissed 58 · fourteen short words, because the shop's name says hardware and the page must say it sells none */
+/* Hallmark · dismissed F15 · the wide gap divides text columns, the narrow ones are mat margins and the spacing between hung frames */
+/* Hallmark · waive 26b · the only controls are links and four radios that are never disabled · nothing on the page can be unavailable */
+:root {
+  --color-wall: oklch(28% 0.075 340); --color-frame: oklch(17% 0.035 340); --color-on-wall: oklch(94% 0.015 330); --color-ink: oklch(22% 0.055 340);
+  --color-sage: oklch(87% 0.035 155); --color-lilac: oklch(86% 0.04 318); --color-sky: oklch(87% 0.035 235); --color-chalk: oklch(95% 0.006 330);
+  --color-mat: var(--color-lilac);
+  --font-display: "Clash Grotesk", "Franklin Gothic Medium", ui-sans-serif, sans-serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-section: clamp(2.375rem, 3.6vw + 1rem, 4.5rem); --text-piece: clamp(1.75rem, 1.6vw + 1rem, 2.75rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --space-mat-s: clamp(16px, 1.6cqw, 24px); --space-mat-m: clamp(16px, 2.4cqw, 32px); --space-mat-l: clamp(16px, 3cqw, 44px); --space-mat-xl: clamp(16px, 4cqw, 60px);
+  --container: 1360px; --edge: max(clamp(16px, 4cqw, 64px), calc((100cqw - var(--container)) / 2));
+  --frame: clamp(8px, 1cqw, 14px);
+}
+:root:has(#mat-sage:checked) { --color-mat: var(--color-sage); }
+:root:has(#mat-sky:checked) { --color-mat: var(--color-sky); }
+:root:has(#mat-chalk:checked) { --color-mat: var(--color-chalk); }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-wall); color: var(--color-on-wall); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, figure, address, fieldset, legend { margin: 0; padding: 0; border: 0; font-style: normal; min-width: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font: 500 var(--text-section)/1.02 var(--font-display); font-synthesis: none; letter-spacing: -0.02em; overflow-wrap: break-word; text-wrap: balance; }
+h3 { font-size: var(--text-piece); line-height: 1.08; letter-spacing: -0.012em; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--color-on-wall); outline-offset: 3px; }
+.mat :focus-visible { outline-color: var(--color-ink); }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.concept { padding: var(--space-xs) var(--space-md); background: var(--color-frame); color: var(--color-on-wall); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+.mat { border: var(--frame) solid var(--color-frame); background: var(--color-mat); color: var(--color-ink); }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-lg); min-height: 60px; padding-inline: var(--edge); }
+.name { font: 500 1.375rem/1.15 var(--font-display); }
+.links { display: flex; gap: var(--space-lg); }
+.links a { padding-block: var(--space-sm); white-space: nowrap; }
+
+/* the hero is one mat with two openings; the art is never cropped */
+.hang { padding: 0 var(--edge) var(--space-md); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-xl); padding: var(--space-mat-m) var(--space-mat-l); max-width: calc((100svh - 300px) * 2.66); margin-inline: auto; min-width: min(100%, 1040px); }
+.openings { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1206fr) minmax(0, 1279fr); gap: var(--space-mat-m); }
+.hero h1 { grid-column: 1 / -1; margin-top: var(--space-mat-s); font-size: clamp(2.75rem, 6.1cqw, 5.375rem); line-height: 1; letter-spacing: -0.028em; }
+.hero .lead { margin-top: var(--space-md); max-width: 40ch; align-self: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; align-self: center; min-height: 52px; margin-top: var(--space-md); padding: 0 var(--space-lg); background: var(--color-wall); color: var(--color-on-wall); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-frame); }
+.btn:active { transform: translateY(1px); }
+
+.under { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-lg) var(--space-2xl); align-items: center; padding: var(--space-md) var(--edge) 0; }
+.picker legend { float: left; margin-right: var(--space-lg); padding-block: var(--space-sm); font-weight: 600; }
+.picker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-md); }
+.picker label { display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 44px; cursor: pointer; }
+.picker input { appearance: none; -webkit-appearance: none; flex: none; width: 34px; height: 34px; margin: 0; border: 5px solid var(--color-frame); background: var(--swatch); cursor: pointer; }
+.picker input:checked { outline: 2px solid var(--color-on-wall); outline-offset: 2px; }
+.picker input:focus-visible { outline: 3px solid var(--color-on-wall); outline-offset: 5px; }
+.credit { font-size: var(--text-sm); max-width: 74ch; justify-self: end; }
+
+.story { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); padding: var(--space-4xl) var(--edge); }
+.story h2 { grid-column: 1 / -1; font-size: clamp(2.5rem, 7cqw, 6.75rem); line-height: 0.98; letter-spacing: -0.028em; }
+.story .lead { grid-column: 2; max-width: 38ch; }
+
+/* salon hang: every piece a different size, one shared wall */
+.salon { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-xl); padding-inline: var(--edge); align-items: start; }
+.salon > div { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-xl); align-content: start; }
+.salon > :first-child { grid-column: 1 / 8; }
+.salon > :last-child { grid-column: 8 / 13; }
+.piece-custom { grid-column: 1 / -1; padding: var(--space-mat-l); }
+.piece-custom h2 { margin-top: var(--space-lg); }
+.piece-custom p { margin-top: var(--space-sm); max-width: 44ch; }
+.piece-choices { grid-column: 1 / -1; }
+.piece-choices figure { padding: var(--space-mat-s) var(--space-mat-s) 0; }
+.piece-choices h3 { padding: var(--space-md) var(--space-mat-s) var(--space-lg); }
+.piece-ready { grid-column: 1 / 8; background: none; color: var(--color-on-wall); border-width: calc(var(--frame) * 1.8); padding: var(--space-xl) var(--space-lg); }
+.piece-art { grid-column: 3 / -1; padding: var(--space-xl); }
+.piece-art p { margin-top: var(--space-sm); }
+.piece-gifts { grid-column: 8 / -1; padding: var(--space-md); display: grid; align-items: end; }
+
+.visit { padding: var(--space-4xl) var(--edge) var(--space-3xl); }
+.visit > .mat { padding: var(--space-mat-xl); }
+.window { padding: var(--space-mat-xl); background: var(--color-wall); color: var(--color-on-wall); }
+.window :focus-visible { outline-color: var(--color-on-wall); }
+.hours { width: 100%; margin-top: var(--space-xl); border-collapse: collapse; font: 500 clamp(1.25rem, 3.4cqw, 3rem)/1.1 var(--font-display); letter-spacing: -0.012em; }
+.hours th { padding: var(--space-xs) var(--space-md) var(--space-xs) 0; font-weight: 500; text-align: left; }
+.hours td { padding: var(--space-xs) 0; text-align: right; white-space: nowrap; }
+.note { margin-top: var(--space-lg); }
+.reach { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-2xl); margin-top: var(--space-xl); }
+.reach address, .reach .tel { font: 500 var(--text-piece)/1.12 var(--font-display); letter-spacing: -0.012em; }
+.reach .tel { white-space: nowrap; }
+.reach p, .reach ul { margin-top: var(--space-sm); }
+.reach ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); }
+.reach li a { display: inline-block; padding-block: var(--space-xs); }
+
+footer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); padding: var(--space-2xl) var(--edge); background: var(--color-frame); color: var(--color-on-wall); font-size: var(--text-sm); }
+footer p { max-width: 54ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 1000px) {
+  .hero { min-width: 0; max-width: none; }
+  .under { grid-template-columns: minmax(0, 1fr); }
+  .credit { justify-self: start; }
+  .salon, .salon > div { gap: var(--space-lg); }
+  .piece-ready, .piece-gifts { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .top { display: block; padding-block: var(--space-sm) 0; }
+  .hero { display: flex; flex-direction: column; }
+  .openings { display: contents; }
+  .openings figure + figure { order: 1; margin-top: var(--space-lg); }
+  .hero h1 { font-size: 10cqw; }
+  .hero .lead { margin-top: var(--space-sm); align-self: flex-start; }
+  .btn { align-self: stretch; min-height: 56px; }
+  .story, .reach, footer { grid-template-columns: minmax(0, 1fr); }
+  .story { padding-block: var(--space-3xl); }
+  .story .lead { grid-column: 1; }
+  .salon > :first-child, .salon > :last-child { grid-column: 1 / -1; }
+  .piece-art { padding: var(--space-xl) var(--space-lg); }
+  .piece-ready { grid-column: 1 / 9; }
+  .piece-gifts { grid-column: 9 / -1; }
+  .visit { padding-block: var(--space-3xl) var(--space-2xl); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Davis Hardware &amp; Picture Framing.</p>
+
+<header class="top">
+  <div class="name">Davis Hardware &amp; Picture Framing</div>
+  <nav class="links" aria-label="Page">
+    <a href="#framing">Framing and art</a>
+    <a href="#visit">Hours</a>
+  </nav>
+</header>
+
+<main>
+<div class="hang">
+  <section class="hero mat">
+    <div class="openings">
+      <figure><img src="img/cloudy-day-bluebonnets.jpg" width="1200" height="995" fetchpriority="high" alt="Painting of a misty Texas field covered in bluebonnets, with a few low trees under a pale sky"></figure>
+      <figure><img src="img/misty-morning-bluebonnets.jpg" width="1200" height="938" alt="Painting of a path curving through deep blue bluebonnets beside dark green trees"></figure>
+    </div>
+    <h1>Davis Hardware frames pictures.</h1>
+    <p class="lead">A custom frame and art shop in the Heights. It no longer sells hardware.</p>
+    <a class="btn" href="tel:+17138644574">Call (713) 864-4574</a>
+  </section>
+</div>
+<div class="under">
+  <fieldset class="picker">
+    <legend>Change the mat</legend>
+    <label><input type="radio" name="mat" id="mat-lilac" style="--swatch:var(--color-lilac)" checked>Lilac</label>
+    <label><input type="radio" name="mat" id="mat-sage" style="--swatch:var(--color-sage)">Sage</label>
+    <label><input type="radio" name="mat" id="mat-sky" style="--swatch:var(--color-sky)">Sky</label>
+    <label><input type="radio" name="mat" id="mat-chalk" style="--swatch:var(--color-chalk)">Chalk</label>
+  </fieldset>
+  <p class="credit">Julian Onderdonk, “A Cloudy Day, Bluebonnets” (1918) and “Bluebonnets in the Misty Morning” (1917). Public domain paintings shown as examples, not for sale here. Mat colors are a sketch, not shop stock.</p>
+</div>
+
+<section class="story">
+  <h2>The name is from 1956.<br> The hardware is gone.</h2>
+  <p class="lead">Davis opened as a hardware store. It is still family owned, and now it is a full-time art and frame shop on Studewood Street.</p>
+</section>
+
+<section class="salon" id="framing" aria-label="Framing and art">
+<div>
+  <div class="mat piece-custom">
+    <figure><img src="img/walnut-corner.jpg" width="1280" height="853" loading="lazy" alt="Close view of a dark stained walnut frame corner beside a second length of brown walnut"></figure>
+    <h2>Custom framing</h2>
+    <p class="lead">Bring the picture with you, or call first if it is large or fragile.</p>
+  </div>
+  <div class="mat piece-art">
+    <h3>Original art</h3>
+    <p class="lead">Including hand-painted and glass pieces.</p>
+  </div>
+</div>
+<div>
+  <div class="mat piece-choices">
+    <figure><img src="img/frame-corners.jpg" width="850" height="740" loading="lazy" alt="Rows of V-shaped frame corner samples in wood, black, white, silver and painted finishes"></figure>
+    <h3>Thousands of frame choices</h3>
+  </div>
+  <div class="mat piece-ready"><h3>Ready-made frames</h3></div>
+  <div class="mat piece-gifts"><h3>Gifts</h3></div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="mat">
+    <div class="window">
+      <h2>Open Tuesday to Saturday</h2>
+      <table class="hours">
+        <tr><th scope="row">Tuesday to Friday</th><td>10 to 5</td></tr>
+        <tr><th scope="row">Saturday</th><td>9 to 1</td></tr>
+        <tr><th scope="row">Sunday and Monday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Listings differ, so call to confirm.</p>
+    </div>
+    <div class="reach">
+      <div>
+        <address><a href="https://www.google.com/maps/search/?api=1&amp;query=1028+Studewood+St%2C+Houston%2C+TX+77008">1028 Studewood St,<br> Houston, TX&nbsp;77008</a></address>
+        <p>In the Houston Heights.</p>
+      </div>
+      <div>
+        <a class="tel" href="tel:+17138644574">(713) 864-4574</a>
+        <ul>
+          <li><a href="mailto:info@davishardware.com">info@davishardware.com</a></li>
+          <li><a href="https://www.facebook.com/Davishardwareandpictureframing/">Facebook</a></li>
+          <li><a href="https://www.instagram.com/davishardware/">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Davis Hardware &amp; Picture Framing.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Julian_Onderdonk_-_A_Cloudy_Day,_Bluebonnets,_1918_(Amon_Carter_Museum).jpg">A Cloudy Day, Bluebonnets</a> by Julian Onderdonk, 1918, <a href="https://creativecommons.org/publicdomain/mark/1.0/">public domain</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Julian_Onderdonk_-_Bluebonnets_in_the_Misty_Morning_(1917).jpg">Bluebonnets in the Misty Morning</a> by Julian Onderdonk, 1917, <a href="https://creativecommons.org/publicdomain/mark/1.0/">public domain</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Picture_Frame_Profile_Chevrons_In_Walnut.jpg">Picture Frame Profile Chevrons In Walnut</a> by Art Graphics, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Frame_styles_at_Alacrity_Frame_(34945184885).jpg">Frame styles at Alacrity Frame</a> by Henry Bellagnome, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped</li>
+  </ul>
+</footer>
+</body>
+</html>

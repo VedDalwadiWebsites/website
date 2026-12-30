@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>J.R.’s Taqueria: breakfast tacos and lunch on Lockwood Drive, Houston (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for J.R.’s Taqueria, a breakfast and lunch taqueria at 1410 Lockwood Dr in Houston.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..850&display=swap">
+<style>
+/* Hallmark · shape: The Short Day, a working day drawn to scale · genre: editorial · theme: custom · job: visit · idea: "The day is drawn to scale: food fills it until 1:30, and after that there is only blue" · vibe: "red plate, blue table, early lunch"
+ * paper: oklch(92% 0.04 235) · accent: oklch(46% 0.175 28) · display: Archivo expanded · body: Archivo · hero: one-line headline over a day strip that the photograph fills up to 1:30 · nav: name left, three links right · footer: plain notes and photo credits · imagery: photographs · signature: the day strip
+ * axes: light/grotesk-heavy/warm · posture: full palette (chile red is the open part of the day and the menu, sky blue is everything else) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: R, the menu wanted photos of every dish; kept one plate and set the dishes in type */
+:root {
+  --color-sky: oklch(92% 0.04 235); --color-sky-light: oklch(96.5% 0.018 235); --color-sky-deep: oklch(84% 0.07 235);
+  --color-chile: oklch(46% 0.175 28); --color-chile-deep: oklch(38% 0.145 28);
+  --color-ink: oklch(24% 0.05 262); --color-ink-2: oklch(38% 0.05 258);
+  --font-display: "Archivo", "Arial Black", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(2.125rem, 4.6cqw, 4.25rem); --text-dish: clamp(1.75rem, 5.2cqw, 4.75rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --gutter: clamp(20px, 3.4vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --open: 65%; /* 7 AM to 1:30 PM on an axis that runs 7 AM to 5 PM: 6.5 of 10 hours */
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-sky); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, ol, dl, dt, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, .name, .dishes dt, .place { font-family: var(--font-display); font-weight: 800; font-stretch: 125%; font-synthesis: none; letter-spacing: -0.03em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1.02; text-wrap: balance; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+::selection { background: var(--color-chile); color: var(--color-sky-light); }
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-ink); color: var(--color-sky-light); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); padding: var(--space-md) var(--edge); }
+.name { color: var(--color-chile); font-size: clamp(1.5rem, 1.1vw + 1rem, 2rem); line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+.bar ul { display: flex; gap: var(--space-xl); font-weight: 600; }
+.bar li a { display: block; padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.bar li a:hover { text-decoration-color: currentColor; }
+
+.hero { padding: var(--space-md) var(--edge) var(--space-3xl); }
+h1 { color: var(--color-chile); font-size: min(10.1cqw, 9rem); line-height: 1; letter-spacing: -0.045em; white-space: nowrap; margin-left: -0.05em; }
+h1 br { display: none; }
+.day { display: grid; grid-template-columns: var(--open) minmax(0, 1fr); margin-top: var(--space-lg); }
+.day figure { height: clamp(260px, calc(100svh - 34px - 76px - 10.1cqw - 190px), 480px); }
+.day img { object-position: 50% 46%; }
+.facts { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); padding-left: var(--space-xl); }
+.facts .lead { font-size: var(--text-lead); line-height: 1.35; max-width: 26ch; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-chile); color: var(--color-sky-light); font-weight: 700; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-chile-deep); }
+.btn:active { transform: translateY(1px); }
+.scale { grid-column: 1 / -1; display: grid; grid-template-columns: var(--open) minmax(0, 1fr); }
+.scale b { padding: var(--space-sm) var(--space-md); font-weight: 700; font-size: var(--text-md); line-height: 1.2; }
+.scale .on { background: var(--color-chile); color: var(--color-sky-light); }
+.scale .off { padding-left: var(--space-xl); background: var(--color-sky-deep); }
+.hours-axis { grid-column: 1 / -1; position: relative; height: 34px; font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
+.hours-axis li { position: absolute; top: 0; left: calc(var(--h) * 10%); padding: var(--space-xs) 0 0 var(--space-xs); border-left: 2px solid var(--color-ink); line-height: 1.4; white-space: nowrap; }
+.hours-axis .end { left: auto; right: 0; padding: var(--space-xs) var(--space-xs) 0 0; border: 0; border-right: 2px solid var(--color-ink); }
+.hours-axis .stop { color: var(--color-chile); border-color: var(--color-chile); font-weight: 700; }
+
+.menu { position: relative; background: var(--color-chile); color: var(--color-sky-light); padding: var(--space-4xl) var(--edge); }
+.menu :focus-visible, .concept :focus-visible { outline-color: var(--color-sky-light); }
+.menu h2 { max-width: 11ch; }
+.menu .intro { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.4; max-width: 34ch; }
+.plate { position: absolute; top: calc(-1 * var(--space-2xl)); right: var(--edge); width: min(36cqw, 520px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; }
+.dishes { margin-top: var(--space-3xl); display: grid; gap: var(--space-md); }
+.dishes div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-lg); }
+.dishes dt { font-size: var(--text-dish); line-height: 1.08; }
+.dishes dd { font-size: var(--text-lead); line-height: 1.4; }
+
+.tortillas { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: var(--color-sky-light); }
+.tortillas > div { padding: var(--space-4xl) var(--space-2xl) var(--space-4xl) var(--edge); }
+.tortillas h2 { color: var(--color-chile); }
+.tortillas p { margin-top: var(--space-lg); max-width: 34ch; font-size: var(--text-lead); line-height: 1.4; }
+.tortillas figure { min-height: 560px; position: relative; }
+.tortillas img { position: absolute; inset: 0; object-position: 60% 40%; }
+
+.visit { padding: var(--space-4xl) var(--edge); }
+.week { width: 100%; margin-top: var(--space-xl); table-layout: fixed; border-collapse: separate; border-spacing: 4px 0; margin-inline: -4px; width: calc(100% + 8px); }
+.week th { padding: 0 0 var(--space-xs); text-align: left; font-weight: 600; }
+.week td { height: 168px; padding: var(--space-md); vertical-align: bottom; background: var(--color-chile); color: var(--color-sky-light); font-weight: 700; font-size: clamp(1rem, 1.7cqw, 1.5rem); line-height: 1.15; }
+.week td.shut { background: var(--color-sky-deep); color: var(--color-ink); }
+.week abbr { text-decoration: none; }
+.week .short { display: none; }
+.note { margin-top: var(--space-md); }
+.find { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--space-xl) var(--space-2xl); align-items: start; margin-top: var(--space-3xl); }
+.place { font-style: normal; font-size: var(--text-section); line-height: 1.06; color: var(--color-chile); }
+.place a { text-underline-offset: 0.14em; text-decoration-thickness: 3px; }
+.place a:hover, .find li a:hover, footer a:hover { text-decoration-thickness: 4px; }
+.place span { display: block; }
+.find ul { display: grid; gap: var(--space-sm); max-width: 38ch; }
+.find .btn { margin-top: var(--space-lg); }
+
+footer { background: var(--color-ink); color: var(--color-sky); padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-2xl); }
+footer :focus-visible { outline-color: var(--color-sky-light); }
+footer p { max-width: 56ch; } footer p + p, footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 900px) {
+  .bar ul { gap: var(--space-lg); }
+  .day { grid-template-columns: var(--open) minmax(0, 1fr); }
+  .day .facts { grid-column: 1 / -1; padding: 0 0 var(--space-lg); order: -1; }
+  .facts .lead { max-width: 40ch; }
+  .day figure { height: 46cqw; }
+  .scale .off { padding-left: var(--space-md); }
+  .tortillas { grid-template-columns: minmax(0, 1fr); }
+  .tortillas > div { padding: var(--space-3xl) var(--edge) var(--space-xl); }
+  .tortillas figure { min-height: 62cqw; }
+  .find { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .bar { flex-wrap: wrap; gap: 0; padding-block: var(--space-sm) var(--space-xs); }
+  .bar nav, .bar ul { width: 100%; justify-content: space-between; }
+  .name { font-size: 1.625rem; }
+  .hero { padding-top: var(--space-sm); padding-bottom: var(--space-2xl); }
+  h1 { font-size: 17.6cqw; line-height: 0.98; } h1 br { display: block; }
+  .facts { gap: var(--space-md); }
+  .btn { width: 100%; justify-content: center; }
+  .day figure { height: 58cqw; }
+  .hours-axis .opt { display: none; }
+  .menu { padding-block: var(--space-2xl) var(--space-3xl); }
+  .plate { position: static; width: 78cqw; margin: 0 0 var(--space-xl); }
+  .dishes { margin-top: var(--space-2xl); gap: var(--space-lg); }
+  .dishes dt { font-size: 8.8cqw; }
+  .place { font-size: 7.8cqw; }
+  .dishes dd { width: 100%; }
+  .tortillas figure { min-height: 76cqw; }
+  .visit { padding-block: var(--space-3xl); }
+  .week { border-spacing: 2px 0; }
+  .week .long { display: none; } .week .short { display: inline; }
+  .week th { font-size: var(--text-sm); }
+  .week td { height: 120px; padding: var(--space-xs) 4px; font-size: 0.9375rem; }
+  .week td.shut { font-size: 0.8125rem; padding-inline: 1px; text-align: center; }
+  footer { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 370px) { .bar ul { gap: var(--space-sm); font-size: var(--text-sm); } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of J.R.’s Taqueria.</p>
+<header class="bar">
+  <div class="name">J.R.’s Taqueria</div>
+  <nav aria-label="Page"><ul>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#tortillas">Tortillas</a></li>
+    <li><a href="#visit">Hours and address</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="hero">
+  <h1>Be here<br> by 1:30.</h1>
+  <div class="day">
+    <figure><img src="img/egg-tomato-tacos.jpg" width="1600" height="843" fetchpriority="high" alt="Two tacos of scrambled egg and tomato on corn tortillas, on a red plate over a blue tablecloth"></figure>
+    <div class="facts">
+      <p class="lead">Breakfast tacos and lunch plates on Lockwood Drive, Monday to Saturday from 7.</p>
+      <a class="btn" href="tel:+17136726358">Call (713) 672-6358</a>
+      <p>Listings differ, so call to confirm.</p>
+    </div>
+    <div class="scale">
+      <b class="on">Open</b><b class="off">Closed</b>
+      <ol class="hours-axis" aria-label="A day drawn to scale: open from 7 AM to 1:30 PM, closed after that">
+        <li style="--h:0">7 am</li><li class="opt" style="--h:2">9</li><li style="--h:4">11</li><li class="stop" style="--h:6.5">1:30</li><li class="opt" style="--h:8">3</li><li class="end">5 pm</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <figure class="plate"><img src="img/breakfast-taco-plate.jpg" width="660" height="661" loading="lazy" alt="A flour tortilla on a white plate with scrambled egg, sausage and dark red salsa"></figure>
+  <h2>Breakfast tacos, made to order.</h2>
+  <p class="intro">Then there is the rest of the kitchen. Call to ask what’s ready today, or to order takeout.</p>
+  <dl class="dishes">
+    <div><dt>Beef fajita tacos</dt><dd>grilled beef, in strips</dd></div>
+    <div><dt lang="es">Carne guisada</dt><dd>beef stewed in gravy</dd></div>
+    <div><dt lang="es">Asado de puerco</dt><dd>pork in red chile sauce</dd></div>
+    <div><dt lang="es">Picadillo</dt><dd>seasoned ground beef</dd></div>
+    <div><dt lang="es">Tortas</dt><dd>sandwiches on Mexican rolls</dd></div>
+    <div><dt lang="es">Menudo</dt><dd>beef tripe soup</dd></div>
+    <div><dt>Lunch plates</dt><dd>with rice, beans and salad</dd></div>
+  </dl>
+</section>
+
+<section class="tortillas" id="tortillas">
+  <div>
+    <h2>Flour or corn?<br> Both are homemade.</h2>
+    <p><span lang="es">De harina o de maíz.</span> Say which one when you order your tacos.</p>
+  </div>
+  <figure><img src="img/flour-tortillas-griddle.jpg" width="1600" height="919" loading="lazy" alt="Flour tortillas browning on a wide steel griddle with a metal spatula in front"></figure>
+</section>
+
+<section class="visit" id="visit">
+  <h2>Six short days a week.</h2>
+  <table class="week">
+    <thead><tr>
+      <th scope="col"><span class="long">Monday</span><span class="short">Mon</span></th><th scope="col"><span class="long">Tuesday</span><span class="short">Tue</span></th><th scope="col"><span class="long">Wednesday</span><span class="short">Wed</span></th><th scope="col"><span class="long">Thursday</span><span class="short">Thu</span></th><th scope="col"><span class="long">Friday</span><span class="short">Fri</span></th><th scope="col"><span class="long">Saturday</span><span class="short">Sat</span></th><th scope="col"><span class="long">Sunday</span><span class="short">Sun</span></th>
+    </tr></thead>
+    <tbody><tr><td>7 to 1:30</td><td>7 to 1:30</td><td>7 to 1:30</td><td>7 to 1:30</td><td>7 to 1:30</td><td>7 to 1:30</td><td class="shut">Closed</td></tr></tbody>
+  </table>
+  <p class="note">7 in the morning to 1:30 in the afternoon. Listings differ, so call to confirm.</p>
+  <div class="find">
+    <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=1410+Lockwood+Dr%2C+Houston%2C+TX+77020">1410 Lockwood Dr</a><span>Houston, TX 77020</span></address>
+    <div>
+      <ul>
+        <li>The place is small and so is the lot. When it’s full, street parking is free.</li>
+        <li>Listed with outdoor seating and wheelchair access.</li>
+        <li>J.R.’s is on <a href="https://www.facebook.com/JRs-Taqueria-2039104642873657">Facebook</a>.</li>
+      </ul>
+      <a class="btn" href="tel:+17136726358">Call (713) 672-6358</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of J.R.’s Taqueria.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:EggTomatoTacoDF.JPG">EggTomatoTacoDF</a> by Thelmadatter, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:BreakfastTaco.jpg">BreakfastTaco</a> by Paxsimius, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped to the plate</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Proceso_tortilla_de_harina_gordita.jpg">Proceso tortilla de harina gordita</a> by WendyAvilesR, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, cropped and resized</li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panaderia Lucero: pan dulce in Northside Village, Houston (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Panaderia Lucero, a neighborhood pan dulce bakery at 1117 Collingsworth St in Houston.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=recia@700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Translation, bread names read as pictures · genre: editorial · theme: custom · job: visit · idea: "Mexican sweet breads are named for what they look like, so the page puts each bread beside its word" · vibe: "pink sugar crust, dark chocolate, six in the morning"
+ * paper: oklch(82% 0.085 5) · accent: oklch(28% 0.055 40) · display: Recia · body: Albert Sans · hero: a two-line headline with the breads lying in the line of type · nav: name left, links right · footer: plain notes and photo credits · imagery: photographs, two cut from their backgrounds · signature: the breads set inside the sentence
+ * axes: mid/roman-serif/chromatic-brown · posture: full palette (concha pink is the counter, chocolate is the case and the type) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: E, two cut-out photographs have to sit on flat pink without a halo; feathered the masks and kept the crumbs */
+:root {
+  --color-pink: oklch(82% 0.085 5); --color-pink-light: oklch(89% 0.052 5); --color-sugar: oklch(96.5% 0.014 5);
+  --color-chocolate: oklch(28% 0.055 40); --color-chocolate-2: oklch(38% 0.065 40); --color-cocoa: oklch(22% 0.045 40);
+  --font-display: "Recia", "Rockwell", ui-serif, serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(2.5rem, 5cqw, 4.75rem); --text-bread: clamp(3rem, 7cqw, 6.75rem); --text-hours: clamp(1.5rem, 2.4cqw, 2.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.4vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-pink); color: var(--color-chocolate); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, .name, .place { font-family: var(--font-display); font-weight: 700; font-synthesis: none; font-variant-numeric: lining-nums; letter-spacing: -0.025em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1; text-wrap: balance; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--color-chocolate); outline-offset: 3px; border-radius: 3px; }
+::selection { background: var(--color-chocolate); color: var(--color-pink-light); }
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-cocoa); color: var(--color-sugar); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); padding: var(--space-md) var(--edge); }
+.name { font-size: clamp(1.5rem, 1.1vw + 1rem, 2rem); line-height: 1; letter-spacing: -0.015em; white-space: nowrap; }
+.bar ul { display: flex; gap: var(--space-xl); font-weight: 600; }
+.bar li a { display: block; padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.bar li a:hover { text-decoration-color: currentColor; }
+
+.hero { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--space-2xl); align-items: end; padding: var(--space-md) var(--edge) var(--space-2xl); font-size: min(9.1cqw, 8.05rem); }
+h1 { display: contents; font-size: 1em; }
+.row { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; font-size: 1em; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; }
+.row img { flex: none; }
+.row .shell { width: 2.05em; margin-inline: -0.02em; }
+.row .horn { width: 2.35em; }
+.last { grid-column: 1; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; margin-top: -0.1em; }
+.facts { grid-column: 2; font-size: var(--text-md); padding-bottom: var(--space-xs); display: grid; gap: var(--space-md); justify-items: start; }
+.facts p { font-size: var(--text-lead); line-height: 1.35; max-width: 32ch; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: 4px; background: var(--color-chocolate); color: var(--color-sugar); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-chocolate-2); }
+.btn:active { transform: translateY(1px); }
+
+.breads { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); background: var(--color-chocolate); color: var(--color-pink-light); }
+.breads :focus-visible { outline-color: var(--color-pink-light); }
+.breads figure { position: relative; min-height: 640px; }
+.breads img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.breads > div { padding: var(--space-3xl) var(--edge) var(--space-3xl) var(--space-2xl); }
+.breads h2 { font-size: var(--text-hours); line-height: 1.2; letter-spacing: -0.01em; }
+.breads ul { margin-top: var(--space-xl); display: grid; gap: var(--space-xl); }
+.breads h3 { font-size: var(--text-bread); line-height: 0.95; color: var(--color-pink); text-wrap: balance; }
+.breads li p { margin-top: var(--space-md); font-size: var(--text-lead); line-height: 1.4; max-width: 38ch; }
+
+.visit { position: relative; overflow: clip; padding: var(--space-4xl) var(--edge) var(--space-4xl); }
+.visit h2 { max-width: 12ch; }
+.visit .big { position: absolute; width: min(56cqw, 900px); right: max(-14cqw, -240px); top: 50%; transform: translateY(-50%); }
+.visit-in { position: relative; max-width: 660px; }
+.hours { margin-top: var(--space-xl); border-spacing: 0; font-size: var(--text-hours); line-height: 1.25; }
+.hours th { padding: var(--space-xs) var(--space-2xl) var(--space-xs) 0; text-align: left; font-weight: 400; }
+.hours td { padding: var(--space-xs) 0; font-weight: 600; white-space: nowrap; }
+.note { margin-top: var(--space-md); }
+
+.find { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-2xl); align-items: end; padding: var(--space-3xl) var(--edge); background: var(--color-sugar); }
+.place { font-style: normal; font-size: var(--text-section); line-height: 1.04; }
+.place a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.place a:hover, footer a:hover { text-decoration-thickness: 4px; }
+.place span { display: block; }
+.find p { max-width: 36ch; font-size: var(--text-lead); line-height: 1.4; }
+.find .btn { margin-top: var(--space-lg); }
+
+footer { background: var(--color-cocoa); color: var(--color-pink-light); padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-2xl); }
+footer :focus-visible { outline-color: var(--color-pink-light); }
+footer p { max-width: 56ch; } footer p + p, footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 900px) {
+  .bar ul { gap: var(--space-lg); }
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .last { margin-top: 0; }
+  .facts { grid-column: 1; padding-top: var(--space-lg); }
+  .breads { grid-template-columns: minmax(0, 1fr); }
+  .breads figure { min-height: 92cqw; }
+  .breads > div { padding: var(--space-2xl) var(--edge) var(--space-3xl); }
+  .visit .big { width: 62cqw; right: -26cqw; }
+  .find { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .bar { flex-wrap: wrap; gap: 0; padding-block: var(--space-sm) 0; }
+  .bar nav, .bar ul { width: 100%; justify-content: space-between; }
+  .name { font-size: 1.625rem; }
+  .hero { font-size: 17cqw; padding-top: var(--space-xs); padding-bottom: var(--space-xl); }
+  .row { flex-wrap: wrap; justify-content: flex-start; column-gap: 0.18em; }
+  .row .shell { width: 1.95em; } .row .horn { width: 2.05em; order: 3; } .row .w2 { order: 4; }
+  .btn { width: 100%; justify-content: center; }
+  .breads h3 { font-size: 15.5cqw; }
+  .visit { display: flex; flex-direction: column; padding-block: var(--space-3xl) 0; }
+  .visit .big { position: static; order: 1; transform: none; width: 112cqw; max-width: none; margin: var(--space-xl) 0 -30cqw 4cqw; }
+  .place { font-size: 8.8cqw; }
+  .hours { font-size: 1.3125rem; }
+  .hours th { padding-right: var(--space-lg); }
+  .find { padding-block: var(--space-2xl) var(--space-3xl); }
+  footer { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Panaderia Lucero.</p>
+<header class="bar">
+  <div class="name">Panaderia Lucero</div>
+  <nav aria-label="Page"><ul>
+    <li><a href="#breads">The breads</a></li>
+    <li><a href="#hours">Hours</a></li>
+    <li><a href="#address">Address</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="hero">
+  <h1>
+    <span class="row"><span>Shells,</span> <img class="shell" src="img/concha.webp" width="1500" height="1224" fetchpriority="high" alt="(a concha with a white sugar crust)"> <img class="horn" src="img/cuerno.webp" width="1000" height="599" alt="(a glazed brown cuerno)"> <span class="w2">horns</span></span>
+    <span class="last">and turtles.</span>
+  </h1>
+  <div class="facts">
+    <p>Pan dulce, Mexican sweet bread, from a small bakery in Northside Village. Doors open at 6, Monday to Saturday.</p>
+    <a class="btn" href="tel:+17135470061">Call (713) 547-0061</a>
+  </div>
+</section>
+
+<section class="breads" id="breads">
+  <figure><img src="img/conchas-tray.jpg" width="1400" height="1363" loading="lazy" alt="Pink, tan and brown conchas piled on a metal baking tray"></figure>
+  <div>
+    <h2>The breads are named for what they look like.</h2>
+    <ul>
+      <li><h3 lang="es">Concha</h3><p>Shell. A round, soft bun. The sugar crust is scored like a seashell.</p></li>
+      <li><h3 lang="es">Cuerno</h3><p>Horn. Rolled and bent into a curve, with a point at each end.</p></li>
+      <li><h3 lang="es">Tortuga</h3><p>Turtle. A round bread made to look like one.</p></li>
+      <li><h3 lang="es">Empanada de cajeta</h3><p>This one is named for how it’s made: wrapped in dough. Inside is cajeta, a milk caramel.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="visit" id="hours">
+  <img class="big" src="img/concha.webp" width="1500" height="1224" loading="lazy" alt="">
+  <div class="visit-in">
+    <h2>Bread for breakfast, from 6.</h2>
+    <table class="hours">
+      <tr><th scope="row">Monday to Friday</th><td>6 am to 7 pm</td></tr>
+      <tr><th scope="row">Saturday</th><td>6 am to 5 pm</td></tr>
+      <tr><th scope="row">Sunday</th><td>Call first</td></tr>
+    </table>
+    <p class="note">Listings differ, so call to confirm.</p>
+  </div>
+</section>
+
+<section class="find" id="address">
+  <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=1117+Collingsworth+St%2C+Houston%2C+TX+77009">1117 Collingsworth St</a><span>Houston, TX 77009</span></address>
+  <div>
+    <p>It’s a take-out bakery. Cards, contactless and Apple Pay are accepted.</p>
+    <a class="btn" href="tel:+17135470061">Call (713) 547-0061</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Panaderia Lucero.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Concha_(pan).jpg">Concha (pan)</a> by Koffermejia, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, background removed (the cut-out is shared under the same license)</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Cuerno_(pan_dulce_mexicano)_-_4.jpg">Cuerno (pan dulce mexicano) - 4</a> by ProtoplasmaKid, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, background removed</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Conchas_en_la_panaderia.jpg">Conchas en la panaderia</a> by Koffermejia, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, cropped and resized</li>
+  </ul>
+</footer>
+</body>
+</html>

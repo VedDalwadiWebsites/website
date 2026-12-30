@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Texas Auto Trim: leather, wraps, tint, sound and truck work, Houston (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Texas Auto Trim, an auto trim, upholstery and accessories shop at 6025 Bissonnet St in Houston.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+/* Hallmark · shape: Job Finder, a lookup from complaint to job, then the whole list by part of the vehicle · genre: modern-minimal · theme: custom · job: visit · idea: "A driver knows what is wrong but not what the job is called, so the page starts with the complaint" · vibe: "white paint, black rubber, one blue truck"
+ * paper: oklch(98.5% 0.003 262) · accent: oklch(49% 0.22 262) · display: Archivo expanded · body: Archivo · hero: headline across the full width, then a photo and a blue block set flush · nav: a black strip of the five departments that stays in view · footer: notes beside photo credits · imagery: photographs, grey except for blue · signature: the complaint list
+ * axes: light/grotesk-heavy/cool · posture: full palette (white is the paper, black is electronics and the strip, blue is paint work, links and the call block) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: R, twenty jobs is a lot to print; gave each one line and let the complaint list do the sorting */
+:root {
+  --color-paper: oklch(98.5% 0.003 262); --color-ink: oklch(17% 0.012 262); --color-ink-2: oklch(41% 0.015 262); --color-mist: oklch(93% 0.006 262);
+  --color-blue: oklch(49% 0.22 262); --color-blue-deep: oklch(40% 0.19 262); --color-sky: oklch(78% 0.11 258); --color-line: oklch(82% 0.01 262);
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-item: clamp(1.375rem, 0.8vw + 1rem, 1.875rem); --text-section: clamp(2.125rem, 3.4vw + 0.75rem, 4rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --gutter: clamp(20px, 3.5vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --strip: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--strip) + 16px); }
+body { margin: 0; container-type: inline-size; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, dl, dt, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, dt, .name, .place { font-family: var(--font-display); font-weight: 800; font-stretch: 125%; font-synthesis: none; letter-spacing: -0.035em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1; }
+h3, dt { font-size: var(--text-item); line-height: 1.1; letter-spacing: -0.025em; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--color-blue); outline-offset: 3px; }
+.blue, .black { color: var(--color-paper); }
+.blue { background: var(--color-blue); }
+.black { background: var(--color-ink); }
+.blue :focus-visible, .black :focus-visible, .strip :focus-visible { outline-color: var(--color-paper); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-blue); color: var(--color-paper); font-weight: 700; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-blue-deep); }
+.btn:active { transform: translateY(1px); }
+.blue .btn { background: var(--color-paper); color: var(--color-ink); }
+.blue .btn:hover { background: var(--color-mist); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-mist); color: var(--color-ink); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 64px; padding-inline: var(--edge); }
+.name { font-size: clamp(1.25rem, 0.8vw + 1rem, 1.625rem); line-height: 1; color: var(--color-blue); white-space: nowrap; }
+.top a { padding-block: var(--space-sm); font-weight: 600; white-space: nowrap; }
+.hero h1 { padding: var(--space-md) var(--edge) var(--space-xl); font-size: clamp(2.375rem, 7.6cqw, 7.1rem); line-height: 0.96; letter-spacing: -0.045em; }
+.hero h1 br { display: block; }
+.flush { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
+.flush figure { height: clamp(320px, calc(100svh - 212px - min(14.6cqw, 14rem)), 660px); }
+.flush img { object-position: 50% 40%; }
+.block { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-lg); padding: var(--space-xl) var(--edge) var(--space-xl) var(--space-xl); }
+.block p { font-size: var(--text-lead); line-height: 1.35; font-weight: 500; max-width: 24ch; text-wrap: pretty; }
+.block .btn { align-self: start; }
+
+.strip { position: sticky; top: 0; z-index: 2; background: var(--color-ink); color: var(--color-paper); }
+.strip ul { display: flex; justify-content: space-between; gap: var(--space-lg); padding-inline: var(--edge); overflow-x: auto; scrollbar-width: none; }
+.strip a { display: flex; align-items: center; height: var(--strip); font-weight: 600; white-space: nowrap; text-decoration-color: transparent; }
+.strip a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.strip a:focus-visible { outline-offset: -4px; }
+
+.find { padding: var(--space-4xl) var(--edge) var(--space-4xl); }
+.find h2 { max-width: 20ch; }
+.find ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--space-xl); margin-top: var(--space-2xl); }
+.find li a { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-md); height: 100%; min-height: 148px; padding: var(--space-md) 0 var(--space-lg); border-top: 3px solid var(--color-ink); text-decoration: none; }
+.find b { font-weight: 700; font-stretch: 112%; font-size: var(--text-item); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+.find span { color: var(--color-blue); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.find li a:hover { border-top-color: var(--color-blue); }
+.find li a:hover span { text-decoration-thickness: 3px; }
+
+.jobs > div { padding-top: var(--space-md); }
+.jobs dd { margin-top: var(--space-xs); max-width: 38ch; text-wrap: pretty; }
+.in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.in figure { min-height: 640px; position: relative; }
+.in img { position: absolute; inset: 0; }
+.in-text { padding: var(--space-3xl) var(--edge) var(--space-3xl) var(--space-2xl); background: var(--color-mist); }
+.in-text .jobs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); margin-top: var(--space-lg); }
+.in-text h2:not(:first-child) { margin-top: var(--space-3xl); }
+
+.paint { padding: var(--space-4xl) var(--edge); }
+.paint h2 { font-size: clamp(2.75rem, 9.4cqw, 9.5rem); line-height: 0.92; letter-spacing: -0.05em; }
+.paint .jobs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-2xl) var(--space-xl); margin-top: var(--space-2xl); }
+.paint .jobs > div { grid-column: span 2; padding: 0; }
+.paint .jobs > div:nth-child(-n+2) { grid-column: span 3; }
+.paint .jobs > div:nth-child(-n+2) dt { font-size: clamp(1.75rem, 2.7cqw, 2.75rem); }
+
+.elec figure { height: clamp(220px, 34cqw, 560px); }
+.elec img { object-position: 50% 45%; }
+.elec-text { padding: var(--space-xl) var(--edge) var(--space-4xl); }
+.elec .jobs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-xl); margin-top: var(--space-xl); }
+.elec dt { color: var(--color-sky); font-size: clamp(1.375rem, 1.75cqw, 1.625rem); }
+.truck { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); padding: var(--space-4xl) var(--edge); }
+.truck .jobs { display: grid; gap: var(--space-xl); }
+.truck .jobs > div { padding: 0; }
+.truck dt { font-size: clamp(1.75rem, 3.6cqw, 3.25rem); line-height: 1; letter-spacing: -0.035em; }
+
+.visit { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); padding: var(--space-xl) var(--edge) var(--space-3xl); align-items: end; }
+.place { font-style: normal; font-size: clamp(2.375rem, 5.6cqw, 5.5rem); line-height: 1; }
+.place a { text-decoration-color: var(--color-blue); text-decoration-thickness: 4px; text-underline-offset: 0.14em; }
+.place a:hover { text-decoration-thickness: 8px; }
+.visit p { max-width: 42ch; }
+.visit p + p { margin-top: var(--space-md); }
+.visit .btn { margin-top: var(--space-lg); }
+.week { display: grid; grid-template-columns: 5fr 1fr 1fr; gap: 4px; padding: 0 var(--edge) var(--space-4xl); }
+.week div { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); padding: var(--space-lg); background: var(--color-mist); }
+.week div:first-child { background: var(--color-blue); color: var(--color-paper); }
+.week dt { font: 600 var(--text-lead)/1.2 var(--font-body); font-stretch: 100%; letter-spacing: 0; }
+.week dd { font-weight: 600; font-size: var(--text-lead); line-height: 1; }
+.week div:first-child dd { font: 800 clamp(2rem, 6.4cqw, 6.5rem)/0.95 var(--font-display); font-stretch: 125%; letter-spacing: -0.045em; white-space: nowrap; }
+
+footer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-2xl); padding: var(--space-2xl) var(--edge); border-top: 1px solid var(--color-line); color: var(--color-ink-2); font-size: var(--text-sm); }
+footer p { max-width: 56ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 1000px) {
+  .flush { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .block { padding: var(--space-lg); }
+  .find ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .in-text { padding-left: var(--space-xl); }
+  .in { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+  .elec .jobs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .flush, .in, .truck, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .top { min-height: 56px; gap: var(--space-md); }
+  .name { font-size: 1.125rem; }
+  .top a { font-size: var(--text-sm); }
+  .hero h1 { padding: var(--space-xs) var(--gutter) var(--space-lg); font-size: clamp(2.125rem, 11cqw, 4.5rem); }
+  .hero h1 br { display: none; }
+  .flush figure { height: 62cqw; }
+  .block { order: -1; gap: var(--space-md); padding: var(--space-lg) var(--gutter); }
+  .block p { max-width: 32ch; }
+  .btn, .block .btn { width: 100%; align-self: stretch; }
+  .strip ul { justify-content: start; }
+  .find { padding-block: var(--space-2xl) var(--space-3xl); }
+  .find ul { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-xl); }
+  .find li a { min-height: 0; gap: var(--space-xs); padding: var(--space-sm) 0 var(--space-md); }
+  .in figure { min-height: 76cqw; }
+  .in-text { padding: var(--space-2xl) var(--gutter) var(--space-3xl); }
+  .in-text .jobs { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+  .in-text h2:not(:first-child) { margin-top: var(--space-2xl); }
+  .paint { padding-block: var(--space-3xl); }
+  .paint .jobs { gap: var(--space-lg); margin-top: var(--space-xl); }
+  .paint .jobs > div, .paint .jobs > div:nth-child(-n+2) { grid-column: 1 / -1; }
+  .elec figure { height: 52cqw; }
+  .elec img { object-position: 0 45%; }
+  .elec-text { padding: var(--space-lg) var(--gutter) var(--space-3xl); }
+  .elec .jobs { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); margin-top: var(--space-lg); }
+  .truck { gap: var(--space-xl); padding: var(--space-3xl) var(--gutter); }
+  .truck .jobs { gap: var(--space-lg); }
+  .visit { padding-block: var(--space-md) var(--space-2xl); gap: var(--space-xl); }
+  .week { grid-template-columns: 1fr 1fr; padding-bottom: var(--space-3xl); }
+  .week div { padding: var(--space-md); gap: var(--space-md); }
+  .week div:first-child { grid-column: 1 / -1; }
+  .week div:first-child dd { font-size: 9.6cqw; }
+}
+@media (max-width: 350px) { .name { font-size: 1rem; } .top a { font-size: 0.875rem; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Texas Auto Trim.</p>
+
+<header class="top">
+  <div class="name">Texas Auto Trim</div>
+  <a href="#visit">Hours and address</a>
+</header>
+
+<section class="hero" aria-label="Introduction">
+  <h1>Leather, wraps, tint,<br> sound and lift kits.</h1>
+  <div class="flush">
+    <figure><img src="img/blue-truck.jpg" width="1600" height="900" fetchpriority="high" alt="A bright blue lifted pickup truck on large off-road tires, parked beside a brick building"></figure>
+    <div class="block blue">
+      <p>An auto trim and accessories shop on Bissonnet Street in Houston.</p>
+      <a class="btn" href="tel:+17136615557">Call (713) 661-5557</a>
+    </div>
+  </div>
+</section>
+
+<nav class="strip" aria-label="Jobs by part of the vehicle">
+  <ul>
+    <li><a href="#find">What’s wrong?</a></li>
+    <li><a href="#interior">Interior</a></li>
+    <li><a href="#roof">Roof</a></li>
+    <li><a href="#paint">Paint and glass</a></li>
+    <li><a href="#electronics">Electronics</a></li>
+    <li><a href="#trucks">Wheels and trucks</a></li>
+  </ul>
+</nav>
+
+<main>
+<section class="find" id="find">
+  <h2>What’s wrong with it, or what’s missing?</h2>
+  <ul>
+    <li><a href="#interior"><b>The headliner is hanging down</b><span>Headliners</span></a></li>
+    <li><a href="#interior"><b>The seats are torn or worn out</b><span>Custom upholstery</span></a></li>
+    <li><a href="#interior"><b>It has cloth and I want leather</b><span>Leather interiors</span></a></li>
+    <li><a href="#roof"><b>Water gets in when it rains</b><span>Sunroof and leak repair</span></a></li>
+    <li><a href="#roof"><b>The soft top has had it</b><span>Convertible tops</span></a></li>
+    <li><a href="#paint"><b>It bakes in the parking lot</b><span>Window tint</span></a></li>
+    <li><a href="#paint"><b>The paint has gone dull</b><span>Paint correction</span></a></li>
+    <li><a href="#paint"><b>Gravel keeps chipping the hood</b><span>Paint protection film</span></a></li>
+    <li><a href="#paint"><b>I’m tired of the color</b><span>Vehicle wraps</span></a></li>
+    <li><a href="#electronics"><b>I can’t see what’s behind me</b><span>Backup cameras</span></a></li>
+    <li><a href="#electronics"><b>The stereo sounds thin</b><span>Mobile audio</span></a></li>
+    <li><a href="#trucks"><b>My truck sits too low</b><span>Suspension lifts</span></a></li>
+  </ul>
+</section>
+
+<section class="in">
+  <figure><img src="img/black-leather.jpg" width="980" height="960" loading="lazy" alt="Black leather bucket seats with rows of white stitching, seen through an open door"></figure>
+  <div class="in-text">
+    <h2 id="interior">Interior</h2>
+    <dl class="jobs">
+      <div><dt>Custom upholstery</dt><dd>The shop has its own upholstery department.</dd></div>
+      <div><dt>Leather interiors</dt><dd>Katzkin leather, in place of what’s there now.</dd></div>
+      <div><dt>Headliners</dt><dd>The fabric across the inside of the roof.</dd></div>
+    </dl>
+    <h2 id="roof">Roof</h2>
+    <dl class="jobs">
+      <div><dt>Convertible tops</dt><dd>For the roof that folds.</dd></div>
+      <div><dt>Vinyl tops</dt><dd>For the covered roof that doesn’t.</dd></div>
+      <div><dt>Sunroofs</dt><dd>Ask what fits your vehicle.</dd></div>
+      <div><dt>Leak repair</dt><dd>Say where the water shows up first.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="paint blue" id="paint">
+  <h2>Paint and glass</h2>
+  <dl class="jobs">
+    <div><dt>Vehicle wraps</dt><dd>Vinyl over the paint, for a new color or finish.</dd></div>
+    <div><dt>Paint protection film</dt><dd>A clear layer that takes the chips and scratches first.</dd></div>
+    <div><dt>Paint correction</dt><dd>Machine polishing for swirls and haze.</dd></div>
+    <div><dt>Ceramic coating</dt><dd>A hard, slick coat that water runs off.</dd></div>
+    <div><dt>Window tint</dt><dd>Film on the glass to cut heat and glare.</dd></div>
+  </dl>
+</section>
+
+<section class="elec black" id="electronics">
+  <figure><img src="img/car-stereo.jpg" width="1600" height="643" loading="lazy" alt="A car stereo in the dark, its volume knob and buttons lit blue"></figure>
+  <div class="elec-text">
+    <h2>Electronics</h2>
+    <dl class="jobs">
+      <div><dt>Audio and video</dt><dd>A new head unit, speakers or a screen.</dd></div>
+      <div><dt>Navigation</dt><dd>Maps in the dash, off your phone.</dd></div>
+      <div><dt>Backup cameras</dt><dd>See the curb before you find it.</dd></div>
+      <div><dt>Remote start</dt><dd>Get the air going before you get in.</dd></div>
+      <div><dt>Alarms</dt><dd>Ask what works with your key.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="truck" id="trucks">
+    <h2>Wheels and trucks</h2>
+    <dl class="jobs">
+      <div><dt>Wheels and tires</dt><dd>Have your current tire size ready.</dd></div>
+      <div><dt>Suspension lifts</dt><dd>Say how high, and what tire you want under it.</dd></div>
+      <div><dt>Truck accessories</dt><dd>Call with the year, make, model and bed length.</dd></div>
+    </dl>
+</section>
+
+<section id="visit" aria-label="Hours and address">
+  <div class="visit">
+    <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=6025+Bissonnet+St%2C+Houston%2C+TX+77081">6025 Bissonnet St</a></address>
+    <div>
+      <p>Houston, TX 77081, near Gulfton.</p>
+      <p>For photos of the shop’s own work, see its <a href="https://www.facebook.com/txautotrim/">Facebook</a> and <a href="https://www.instagram.com/texasautotrim/">Instagram</a> pages.</p>
+      <a class="btn" href="tel:+17136615557">Call (713) 661-5557</a>
+    </div>
+  </div>
+  <dl class="week">
+    <div><dt>Monday to Friday</dt><dd>8:30 to 5:30</dd></div>
+    <div><dt>Saturday</dt><dd>Closed</dd></div>
+    <div><dt>Sunday</dt><dd>Closed</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Texas Auto Trim.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Lifted_Dodge_Ram_(5058729376).jpg">Lifted Dodge Ram (5058729376)</a> by Michael Gil, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped, background turned grey, license plate covered</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:2007_Maserati_Gran_Turismo_-_Flickr_-_The_Car_Spy_(11).jpg">2007 Maserati Gran Turismo (11)</a> by The Car Spy, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped, turned grey</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:1din_car_headunit.jpg">1din car headunit</a> by Sobinsiril, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cropped, partly turned grey</li>
+  </ul>
+</footer>
+</body>
+</html>

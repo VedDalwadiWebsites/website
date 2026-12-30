@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bissonnet Clock and Watch Repair: clock house calls in Houston (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Bissonnet Clock and Watch Repair, a clock and watch repair shop at 6419 Bissonnet St in Houston that makes house calls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Libre+Caslon+Condensed:wght@600&display=swap">
+<style>
+/* Hallmark · shape: The Tall Case, one clock standing the height of two sections · genre: editorial · theme: custom · job: visit · idea: "The clock is too tall for the screen, as it is too tall for your car, so the shop comes to it" · vibe: "blued steel, white enamel, black numerals"
+ * paper: oklch(97.5% 0.005 240) · accent: oklch(33% 0.1 258) · display: Libre Caslon Condensed · body: Golos Text · hero: text on blued steel beside a clock that runs past the fold · nav: name and two links over the text · footer: plain notes and photo credits · imagery: photographs · signature: the full-height clock
+ * axes: light/roman-serif/cool · posture: full palette (blued steel is the house-call side, enamel is the shop side) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: E, the clock spans two grid rows; fixed its proportions so it is never cropped */
+:root {
+  --color-steel: oklch(33% 0.1 258); --color-steel-line: oklch(70% 0.07 250); --color-steel-soft: oklch(89% 0.03 250);
+  --color-enamel: oklch(97.5% 0.005 240); --color-tint: oklch(91% 0.022 245); --color-ink: oklch(17% 0.015 260); --color-ink-2: oklch(38% 0.025 258);
+  --font-display: "Libre Caslon Condensed", "Times New Roman", ui-serif, serif; --font-body: "Golos Text", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-section: clamp(2.5rem, 3.6vw + 1rem, 4.5rem); --text-list: clamp(2rem, 2.2vw + 1rem, 3.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --container: 1320px; --edge: max(clamp(20px, 4cqw, 64px), calc((100cqw - var(--container)) / 2));
+  --clock: clamp(330px, 34cqw, 460px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-enamel); color: var(--color-ink); font: 400 var(--text-md)/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, figure, address { margin: 0; padding: 0; font-style: normal; }
+ul { list-style: none; }
+h1, h2 { font: 600 var(--text-section)/1 var(--font-display); font-synthesis: none; letter-spacing: -0.012em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--color-steel); outline-offset: 3px; }
+.steel { background: var(--color-steel); color: var(--color-enamel); }
+.steel :focus-visible { outline-color: var(--color-enamel); }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 36ch; }
+.concept { padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-enamel); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+/* the clock stands across the blue row and the white row */
+.case { display: grid; grid-template-columns: minmax(0, 1fr) var(--clock); column-gap: var(--space-2xl); padding-inline: var(--edge); position: relative; }
+.case::before { content: ""; grid-area: 1 / 1 / 2 / 3; margin-inline: calc(-1 * var(--edge)); background: var(--color-steel); }
+.hero { grid-area: 1 / 1; display: flex; flex-direction: column; min-height: min(calc(100svh - 36px), 800px); padding-bottom: var(--space-2xl); position: relative; background: none; }
+.clock { grid-area: 1 / 2 / 3 / 3; position: relative; aspect-ratio: 930 / 2700; align-self: start; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-lg); min-height: 80px; }
+.name { font: 600 clamp(1.5rem, 1vw + 1rem, 1.875rem)/1.1 var(--font-display); }
+.links { display: flex; gap: var(--space-lg); }
+.links a { padding-block: var(--space-sm); white-space: nowrap; }
+.hero h1 { margin-top: auto; font-size: clamp(4rem, 8.8cqw, 7.5rem); line-height: 0.93; letter-spacing: -0.02em; }
+.hero .lead { margin-top: var(--space-lg); }
+.btn { display: inline-flex; align-items: center; justify-content: center; align-self: flex-start; min-height: 52px; margin-top: var(--space-lg); padding: 0 var(--space-lg); background: var(--color-enamel); color: var(--color-ink); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-steel-soft); }
+.btn:active { transform: translateY(1px); }
+
+.clocks { grid-area: 2 / 1; padding-block: var(--space-2xl) 0; }
+.clocks ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xs) var(--space-xl); margin-top: var(--space-xl); font: 600 var(--text-list)/1.1 var(--font-display); color: var(--color-steel); }
+.clocks .lead { margin-top: var(--space-xl); }
+
+/* house calls: town names set where they sit on the map */
+.calls { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; padding: var(--space-3xl) var(--edge); }
+.calls .lead { margin-top: var(--space-lg); }
+.calls .lead + .lead { margin-top: var(--space-md); }
+.map { position: relative; width: 100%; max-width: 660px; aspect-ratio: 1 / 0.98; justify-self: end; }
+.map svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.map line { stroke: var(--color-steel-line); stroke-width: 0.45; stroke-linecap: round; }
+.map circle { fill: var(--color-enamel); }
+.map li { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -130%); font-weight: 600; font-size: clamp(0.875rem, 2.6cqw, 1.1875rem); line-height: 1.1; white-space: nowrap; }
+.map .l { transform: translate(calc(-100% - 9px), -50%); }
+.map .r { transform: translate(9px, -50%); }
+.map .b { transform: translate(-50%, 45%); }
+.map .end { transform: translate(-82%, 45%); }
+.map .start { transform: translate(-12%, 45%); }
+.map .shop, .map .far { font: 600 clamp(1.375rem, 3cqw, 2.5rem)/1 var(--font-display); }
+.map .shop { transform: translate(-4%, -118%); }
+.map .a { transform: translate(-96%, -135%); }
+.map .up { transform: translate(12px, -82%); }
+
+.carry { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--space-2xl); align-items: start; padding: var(--space-4xl) var(--edge); }
+.carry h2 { max-width: 11ch; }
+.carry .cuckoo { grid-area: 1 / 2 / 4 / 3; align-self: end; mix-blend-mode: multiply; filter: brightness(1.07); }
+.watch { margin-top: var(--space-2xl); }
+.brands { margin-top: var(--space-xl); }
+.brands p { max-width: 54ch; }
+.brands .lead { max-width: 44ch; }
+.brands p + p { margin-top: var(--space-md); }
+
+.visit { background: var(--color-tint); padding: var(--space-3xl) var(--edge); }
+.hours { width: 100%; margin-top: var(--space-xl); border-collapse: collapse; font: 600 clamp(1.625rem, 5.4cqw, 5rem)/1 var(--font-display); letter-spacing: -0.012em; }
+.hours th { padding: var(--space-sm) var(--space-md) var(--space-sm) 0; font-weight: 600; text-align: left; }
+.hours td { padding: var(--space-sm) 0; text-align: right; white-space: nowrap; }
+.find { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-2xl); margin-top: var(--space-2xl); align-items: start; }
+.find address, .find .tel { font: 600 clamp(1.75rem, 2vw + 1rem, 2.75rem)/1.1 var(--font-display); }
+.find .tel { white-space: nowrap; }
+.find p { margin-top: var(--space-sm); }
+
+footer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); color: var(--color-ink-2); }
+footer p { max-width: 54ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 860px) {
+  .case { column-gap: var(--space-lg); --clock: 34cqw; }
+  .top { min-height: 64px; padding-top: var(--space-md); }
+  .clock { grid-area: 1 / 2; align-self: end; }
+  .hero h1 { font-size: 10.6cqw; }
+  .clocks { grid-area: 2 / 1 / 3 / 3; padding-block: var(--space-2xl); }
+  .links { gap: var(--space-md); }
+  .clocks ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .calls, .carry, .find, footer { grid-template-columns: minmax(0, 1fr); }
+  .calls { padding-block: var(--space-2xl); gap: var(--space-xl); }
+  .map { justify-self: center; }
+  .carry { padding-block: var(--space-3xl); row-gap: 0; }
+  .carry .cuckoo { grid-area: auto; order: 1; max-width: 420px; margin: var(--space-xl) auto 0; }
+  .watch { order: 2; } .brands { order: 3; }
+}
+@media (max-width: 560px) {
+  .case { padding-right: 0; column-gap: var(--space-md); --clock: 36cqw; }
+  .case::before { margin-inline: calc(-1 * var(--edge)) 0; }
+  .hero { min-height: 0; padding-bottom: var(--space-2xl); }
+  .top { display: block; }
+  .links { margin-top: var(--space-xs); }
+  .hero h1 { margin-top: var(--space-md); font-size: 11.7cqw; }
+  .hero .lead { margin-top: var(--space-md); }
+  .btn { min-height: 56px; padding-inline: var(--space-md); font-size: 1.125rem; z-index: 1; }
+  .clocks { padding-right: var(--edge); }
+  .clocks ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-md); font-size: clamp(1.625rem, 8.4cqw, 2rem); }
+  .visit { padding-block: var(--space-2xl); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Bissonnet Clock and Watch Repair.</p>
+
+<main>
+<div class="case">
+  <section class="hero steel">
+    <header class="top">
+      <div class="name">Bissonnet Clock and Watch Repair</div>
+      <nav class="links" aria-label="Page">
+        <a href="#calls">House calls</a>
+        <a href="#visit">Hours</a>
+      </nav>
+    </header>
+    <h1>We come<br> to your<br> grandfather<br> clock.</h1>
+    <p class="lead">Clock and watch repair in southwest Houston since 1983.</p>
+    <a class="btn" href="tel:+17132718003">Call (713) 271-8003</a>
+  </section>
+  <figure class="clock"><img src="img/tall-clock.jpg" width="900" height="2613" fetchpriority="high" alt="A tall wooden pendulum clock with a white enamel dial and gilt trim, standing against a steel blue wall"></figure>
+  <section class="clocks">
+    <h2>Clocks we repair</h2>
+    <ul>
+      <li>Grandfather</li>
+      <li>Mantel</li>
+      <li>Wall</li>
+      <li>Cuckoo</li>
+      <li>Atmos</li>
+      <li>Anniversary</li>
+      <li>Electric</li>
+      <li>Quartz</li>
+      <li>Time clocks</li>
+    </ul>
+  </section>
+</div>
+
+<section class="calls steel" id="calls">
+  <div>
+    <h2>House calls reach past Houston.</h2>
+    <p class="lead">A grandfather clock is hard to load in a car. Call, say where you live, and ask for a visit.</p>
+    <p class="lead">The shop goes as far as Galveston, College Station and Victoria.</p>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 100 98" aria-hidden="true">
+      <line x1="70" y1="49" x2="96" y2="74"/><line x1="70" y1="49" x2="24" y2="4"/><line x1="70" y1="49" x2="4" y2="90"/>
+      <circle cx="70" cy="49" r="1.5"/><circle cx="58.7" cy="56.3" r=".8"/><circle cx="50.4" cy="47.6" r=".8"/><circle cx="73.4" cy="59.6" r=".8"/><circle cx="86.9" cy="50" r=".8"/><circle cx="59" cy="31.5" r=".8"/><circle cx="74.8" cy="36.8" r=".8"/><circle cx="96" cy="74" r=".8"/><circle cx="24" cy="4" r=".8"/><circle cx="4" cy="90" r=".8"/>
+    </svg>
+    <ul aria-label="Towns the shop lists for house calls">
+      <li class="shop" style="--x:70%;--y:50%">Houston</li>
+      <li class="a" style="--x:58.7%;--y:57.4%">Sugar Land</li>
+      <li class="l" style="--x:50.4%;--y:48.6%">Katy</li>
+      <li class="b" style="--x:73.4%;--y:60.8%">Pearland</li>
+      <li class="b" style="--x:86.9%;--y:51%">Baytown</li>
+      <li class="r" style="--x:59%;--y:32.1%">Tomball</li>
+      <li class="r" style="--x:74.8%;--y:37.5%">Humble</li>
+      <li class="far end" style="--x:96%;--y:75.5%">Galveston</li>
+      <li class="far up" style="--x:25%;--y:4.1%">College Station</li>
+      <li class="far start" style="--x:4%;--y:91.8%">Victoria</li>
+    </ul>
+  </div>
+</section>
+
+<section class="carry">
+  <h2>If you can carry it, bring it in.</h2>
+  <figure class="cuckoo"><img src="img/cuckoo-clock.jpg" width="900" height="1350" loading="lazy" alt="A carved wooden cuckoo clock covered in oak leaves, with a bird on top and two pine cone weights"></figure>
+  <figure class="watch"><img src="img/watch-movement.jpg" width="1280" height="853" loading="lazy" alt="A hand holding tweezers beside an open watch movement in a small steel holder"></figure>
+  <div class="brands">
+    <p class="lead">Watches it works on include Rolex, Omega, TAG Heuer, Hamilton, Longines, Concord, Piaget, Movado, Seiko, Patek Philippe and Elgin.</p>
+    <p>The shop is not affiliated with these brands. If yours is not listed, call and ask.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <h2>Open six days on Bissonnet Street</h2>
+  <table class="hours">
+    <tr><th scope="row">Monday to Friday</th><td>9:30 to 5:30</td></tr>
+    <tr><th scope="row">Saturday</th><td>10 to 2</td></tr>
+    <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+  </table>
+  <div class="find">
+    <div>
+      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=6419+Bissonnet+St+Suite+100%2C+Houston%2C+TX+77074">6419 Bissonnet St, Suite 100,<br> Houston, TX&nbsp;77074</a></address>
+      <p>Southwest Houston, near Hillcroft.</p>
+    </div>
+    <div>
+      <a class="tel" href="tel:+17132718003">(713) 271-8003</a>
+      <p>Major credit cards accepted.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Bissonnet Clock and Watch Repair.</p>
+    <p>Business details came from public listings in December 2026. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Grandfather_clock_(5976983088).jpg">Grandfather clock</a> by Thomas Quine, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Cuckoo_clock,_Black_Forest,_ca._1900.jpg">Cuckoo clock, Black Forest, ca. 1900</a> by Deutsches Uhrenmuseum, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Fertigung_Bruno_S%C3%B6hnle_03.jpg">Fertigung Bruno Söhnle 03</a> by Bruno Söhnle GmbH, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+  </ul>
+</footer>
+</body>
+</html>
