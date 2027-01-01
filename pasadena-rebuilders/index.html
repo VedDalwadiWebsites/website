@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pasadena Rebuilders: alternators and starters rebuilt, Pasadena TX (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Pasadena Rebuilders, an alternator and starter rebuilding shop at 505 Shaw Ave in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans:wdth,wght@75..125,400..900&display=swap">
+<style>
+/* Hallmark · shape: one stator to turn, one cable, one call · genre: editorial · theme: custom · job: call · idea: "A stator goes from burnt black to bright copper one coil at a time, and the visitor turns it" · vibe: "wound copper, blue-black housing"
+ * paper: oklch(19.5% 0.03 258) · accent: oklch(72% 0.11 48) · display: Encode Sans 900 wide · body: Encode Sans · hero: a stator half burnt and half fresh, a slider swaps its 18 coils, the headline is filled with wound wire · nav: name and one address link · footer: plain notes and photo credits · imagery: photographs toned to copper and blue-black · signature: the coil-by-coil stator
+ * axes: dark/grotesk-heavy/warm · posture: copper is the material, always as wound or stranded wire in photographs · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: H, the wire-filled headline competes with the stator; kept the stator half dark and the headline on three short lines */
+/* the headline fill is a photograph of a wire spool, one copper hue: it is wound in the shop's own material */
+:root {
+  --color-paper: oklch(19.5% 0.03 258); --color-paper-2: oklch(25% 0.035 258); --color-ink: oklch(95% 0.01 250); --color-ink-2: oklch(80% 0.022 255);
+  --color-copper: oklch(74% 0.105 47); --color-copper-light: oklch(85% 0.075 50); --color-copper-deep: oklch(64% 0.115 44);
+  --color-bar: oklch(13% 0.025 258); --color-shade: oklch(19.5% 0.03 258 / 0.86);
+  --metal: linear-gradient(178deg, var(--color-copper-light), var(--color-copper) 46%, var(--color-copper-deep) 54%, var(--color-copper));
+  --font-display: "Encode Sans", "Arial Black", ui-sans-serif, sans-serif; --font-body: "Encode Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-section: clamp(2.125rem, 3.5vw + 0.9rem, 4.25rem); --text-list: clamp(1.375rem, 1.5vw + 0.9rem, 2.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --mask: #000;
+  --gutter: clamp(20px, 4vw, 64px); --container: 1360px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; background: var(--color-paper); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { font-family: var(--font-display); font-weight: 900; font-synthesis: none; letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1.07; text-wrap: balance; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-copper-light); outline-offset: 4px; border-radius: 2px; }
+.wrap { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-bar); color: var(--color-ink); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 68px; }
+.name { font: 800 clamp(1.1875rem, 0.8vw + 0.95rem, 1.625rem)/1.1 var(--font-display); letter-spacing: -0.01em; }
+.top a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; white-space: nowrap; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--space-lg) var(--space-2xl); padding-block: var(--space-sm) var(--space-3xl); }
+.stator { container-type: inline-size; justify-self: end; width: min(100%, 680px, calc(100svh - 210px)); }
+.turn { position: relative; aspect-ratio: 1; --swap: 9; }
+.turn img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.turn img + img { --edge: calc(var(--swap) * 20deg); -webkit-mask: conic-gradient(from 7deg, var(--mask) var(--edge), transparent 0); mask: conic-gradient(from 7deg, var(--mask) var(--edge), transparent 0); }
+.slide { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-md); max-width: 440px; margin: var(--space-sm) auto 0; font-weight: 600; }
+.slide input { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; background: transparent; cursor: grab; }
+.slide input::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--color-paper-2), var(--color-copper)); }
+.slide input::-moz-range-track { height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--color-paper-2), var(--color-copper)); }
+.slide input::-webkit-slider-thumb { -webkit-appearance: none; width: 32px; height: 32px; margin-top: calc(-1 * var(--space-sm)); border: 0; border-radius: 50%; background: var(--metal); }
+.slide input::-moz-range-thumb { width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--metal); }
+.hero h1 { font-size: clamp(2.75rem, 6.7vw, 6.25rem); line-height: 1.02; letter-spacing: -0.03em; color: var(--color-copper); }
+.hero h1 span { display: block; padding-bottom: 0.1em; margin-bottom: -0.1em; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .hero h1 { background: url("img/wire-wound.webp") 50% 50% / cover; -webkit-background-clip: text; background-clip: text; color: transparent; }
+}
+.hero .lead { margin-top: var(--space-lg); max-width: 32ch; font-size: var(--text-lead); line-height: 1.45; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: 6px; background: var(--metal); color: var(--color-paper); font-weight: 700; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; }
+.hero .btn { margin-top: var(--space-lg); }
+.btn:hover { background: var(--color-copper-light); }
+.btn:active { transform: translateY(1px); }
+
+/* high output: one heavy copper cable across the page */
+.amps { background: var(--color-paper-2); padding-block: var(--space-3xl); }
+.amps h2 { font-size: clamp(2.375rem, 6vw, 6rem); line-height: 1.04; }
+.amps img { width: 100%; height: clamp(120px, 20vw, 340px); object-fit: cover; margin-bottom: var(--space-2xl); }
+
+/* jobs */
+.jobs { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); align-items: center; gap: var(--space-2xl) clamp(32px, 6vw, 104px); padding-block: var(--space-4xl); }
+.jobs ul { margin-top: var(--space-xl); font: 700 var(--text-list)/1.25 var(--font-display); letter-spacing: -0.01em; }
+.jobs li + li { margin-top: var(--space-md); }
+.jobs figure img { width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; object-position: 56% 50%; border-radius: 4px; }
+
+.quote { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: var(--space-xl) clamp(32px, 6vw, 104px); padding-block: var(--space-md) var(--space-4xl); }
+.quote .lead { margin-top: var(--space-lg); max-width: 34ch; font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); }
+.quote li { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 46ch; }
+.quote li + li { margin-top: var(--space-lg); }
+.quote strong { display: block; color: var(--color-ink); font: 700 var(--text-list)/1.25 var(--font-display); letter-spacing: -0.01em; }
+
+.visit { background: var(--color-paper-2); }
+.visit .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: var(--space-2xl) clamp(32px, 6vw, 104px); padding-block: var(--space-4xl); }
+.hours { margin-top: var(--space-xl); border-collapse: collapse; font-size: clamp(1.1875rem, 0.7vw + 1rem, 1.5rem); line-height: 1.3; }
+.hours th { padding: var(--space-xs) var(--space-xl) var(--space-xs) 0; font-weight: 400; text-align: left; }
+.hours td { padding: var(--space-xs) 0; font-weight: 700; white-space: nowrap; }
+.note { margin-top: var(--space-md); color: var(--color-ink-2); }
+.reach { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
+.reach address { font: 900 var(--text-section)/1.02 var(--font-display); letter-spacing: -0.02em; }
+.reach address a { text-decoration-thickness: 3px; text-underline-offset: 0.14em; }
+.reach p { font-size: var(--text-lead); max-width: 40ch; }
+.reach p a { display: inline-block; padding-block: var(--space-xs); }
+
+footer { padding-block: var(--space-2xl); font-size: var(--text-sm); color: var(--color-ink-2); }
+footer .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: var(--space-lg) clamp(32px, 6vw, 104px); }
+footer p + p, footer li + li { margin-top: var(--space-sm); }
+footer p, footer li { max-width: 62ch; }
+footer a { text-decoration-thickness: 1px; }
+footer a:hover { text-decoration-thickness: 2px; }
+
+@media (max-width: 760px) {
+  .top { min-height: 60px; }
+  .hero, .jobs, .quote, .visit .wrap, footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: var(--space-xs) var(--space-2xl); gap: var(--space-xl); }
+  .hero h1 { font-size: clamp(2.5rem, 13.2vw, 5.5rem); }
+  .hero .lead { margin-top: var(--space-md); }
+  .hero .btn, .reach .btn { align-self: stretch; width: 100%; }
+  .stator { justify-self: center; width: min(100%, 520px); }
+  .amps { padding-block: var(--space-2xl); }
+  .amps img { margin-bottom: var(--space-xl); }
+  .jobs, .visit .wrap { padding-block: var(--space-3xl); }
+  .quote { padding-block: 0 var(--space-3xl); }
+  .hours th { padding-right: var(--space-lg); }
+}
+@media (prefers-reduced-motion: reduce) { .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Pasadena Rebuilders.</p>
+
+<header class="top wrap">
+  <p class="name">Pasadena Rebuilders</p>
+  <a href="#visit">505 Shaw Ave</a>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div>
+    <h1><span>Alternators</span> <span>and starters</span> <span>rebuilt.</span></h1>
+    <p class="lead">A rebuilding shop on Shaw Avenue in Pasadena, Texas.</p>
+    <a class="btn" href="tel:+17134776900">Call (713) 477-6900</a>
+  </div>
+  <div class="stator">
+    <div class="turn" id="turn">
+      <img src="img/stator-burnt.webp" width="1000" height="1000" fetchpriority="high" alt="The wire-wound ring inside an alternator, its 18 coils burnt black">
+      <img src="img/stator-fresh.webp" width="1000" height="1000" fetchpriority="high" alt="The same kind of ring with 18 bright copper coils">
+    </div>
+    <label class="slide"><span>Burnt</span><input type="range" min="0" max="18" value="9" aria-label="Coils swapped from burnt to fresh" id="swap"><span>Fresh</span></label>
+  </div>
+</section>
+
+<section class="amps">
+  <img src="img/copper-cable.webp" width="2400" height="348" loading="lazy" alt="A thick twist of bare copper strands running the full width of the page">
+  <div class="wrap"><h2>High-output alternators, 400 amps</h2></div>
+</section>
+
+<section class="jobs wrap">
+  <div>
+    <h2>Bring the part that won’t charge or won’t crank</h2>
+    <ul>
+      <li>Alternators rebuilt</li>
+      <li>Starters rebuilt</li>
+      <li>Pulleys changed</li>
+      <li>Automotive and industrial units</li>
+    </ul>
+  </div>
+  <figure><img src="img/alternator-bench.webp" width="1600" height="1067" loading="lazy" alt="A used car alternator with a grooved pulley on the corner of a wooden bench"></figure>
+</section>
+
+<section class="quote wrap">
+  <div>
+    <h2>They quote by phone</h2>
+    <p class="lead">A few details make that call quicker.</p>
+  </div>
+  <ul>
+    <li><strong>What it came off</strong> Year, make and engine, or the machine it runs.</li>
+    <li><strong>The numbers on the case</strong> Read out whatever is stamped or printed on the unit.</li>
+    <li><strong>What it’s doing</strong> Not charging, not cranking, or making a noise.</li>
+  </ul>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Open Monday to Saturday</h2>
+      <table class="hours">
+        <tr><th scope="row">Monday to Friday</th><td>9 to 4:30</td></tr>
+        <tr><th scope="row">Saturday</th><td>9 to 3</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Listings differ, so call to confirm.</p>
+    </div>
+    <div class="reach">
+      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=505+Shaw+Ave%2C+Pasadena%2C+TX+77506">505 Shaw Ave</a></address>
+      <p>Pasadena, TX 77506. Also listed as Rebuilt Alternators and Starters.</p>
+      <a class="btn" href="tel:+17134776900">Call (713) 477-6900</a>
+      <p>Or email <a href="mailto:pasrebuild505@gmail.com">pasrebuild505@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of Pasadena Rebuilders.</p>
+      <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul>
+      <li><a href="https://www.flickr.com/photos/28285551@N03/18115913725/">Burnt out stator</a> by Andrew Napier, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped, turned and colored</li>
+      <li><a href="https://www.flickr.com/photos/28285551@N03/18089632306/">New stator</a> by Andrew Napier, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped and colored</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Kupferlackdraht_rolle.jpg">Kupferlackdraht rolle</a> by wdwd, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and colored</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Enamelled_litz_copper_wire.JPG">Enamelled litz copper wire</a> by Alisdojo, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cut out and straightened</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Car_alternator_on_a_workbench_surrounded_by_various_auto_parts_in_a_garage_setting.jpg">Car alternator on a workbench</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized and toned</li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.getElementById('swap').addEventListener('input', e => document.getElementById('turn').style.setProperty('--swap', e.target.value));
+</script>
+</body>
+</html>

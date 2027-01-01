@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Murphy’s Vacuum and Sewing Center: vacuum and sewing machine repair, Pasadena TX (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Murphy’s Vacuum and Sewing Center, a vacuum and sewing machine repair shop at 2521 Strawberry Rd in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600&family=Reddit+Sans:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Roll Call, makes paired across the word or · genre: editorial · theme: custom · job: visit · idea: "You know your machine by the name on its badge, so the page calls the names out in pairs, a sewing machine on the left and a vacuum on the right" · vibe: "heather mauve, aubergine enamel, 1958 nameplate"
+ * paper: oklch(77% 0.032 325) · accent: oklch(25% 0.085 338) · display: League Spartan · body: Reddit Sans · hero: four pairs of makes centred on or, a photograph at each side · nav: shop name left, two text links right · footer: notes beside photo credits · imagery: photographs · signature: the paired names
+ * axes: mid/geometric-sans/chromatic-plum · posture: full palette (heather ground, aubergine bands) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: P, a list of makes can read as a logo wall; set it as one sentence that ends in an instruction */
+/* Hallmark · dismissed 58 · the headline is four pairs of makes read as one sentence, and it is the picture of the page */
+/* Hallmark · dismissed 25 · three short statements set at display size, one sentence each, not running prose */
+:root {
+  --color-heather: oklch(77% 0.032 325); --color-mist: oklch(90% 0.018 325);
+  --color-aubergine: oklch(25% 0.085 338); --color-aubergine-2: oklch(34% 0.1 338);
+  --font-display: "League Spartan", "Century Gothic", ui-sans-serif, sans-serif; --font-body: "Reddit Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(2.5rem, 4.4vw + 0.75rem, 4.75rem); --text-item: clamp(1.625rem, 1.6vw + 1rem, 2.625rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.5vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-heather); color: var(--color-aubergine); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, .name, .says, .stock, .phone { font-family: var(--font-display); font-weight: 600; font-synthesis: none; letter-spacing: -0.035em; }
+h1, h2 { overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 0.98; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-aubergine); outline-offset: 3px; }
+.dark { background: var(--color-aubergine); color: var(--color-mist); }
+.dark :focus-visible { outline-color: var(--color-mist); }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+
+.concept { padding: var(--space-xs) var(--gutter); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 72px; padding-inline: var(--edge); }
+.name { font-size: clamp(1.375rem, 1vw + 1rem, 1.75rem); line-height: 1.05; letter-spacing: -0.025em; }
+.links { display: flex; gap: var(--space-lg); font-weight: 600; white-space: nowrap; }
+.links a { padding-block: var(--space-sm); }
+
+/* roll call: every pair hangs on the same "or" */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr) minmax(0, 1fr); height: clamp(560px, calc(100svh - 110px), 780px); }
+.hero figure { min-height: 0; }
+.call { container-type: inline-size; display: flex; flex-direction: column; justify-content: center; gap: var(--space-xl); padding-inline: var(--space-lg); }
+.call h1 { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); column-gap: 0.24em; font-size: clamp(2.25rem, 12.4cqw, 7rem); line-height: 1; white-space: nowrap; }
+.call h1 .l { text-align: right; }
+.call h1 .end { grid-column: 1 / -1; text-align: center; }
+.act { display: flex; align-items: center; justify-content: center; gap: var(--space-lg) var(--space-xl); }
+.act .lead { max-width: 25ch; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-aubergine); color: var(--color-mist); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-aubergine-2); }
+.btn:active { transform: translateY(1px); }
+
+.says { padding: var(--space-3xl) var(--edge); font-size: clamp(2.25rem, 6.1cqw, 6rem); line-height: 1.02; }
+.says p { max-width: 19ch; text-wrap: balance; }
+.says p + p { margin-top: 0.5em; }
+.nb { white-space: nowrap; }
+.says p:nth-child(2) { margin-left: auto; }
+
+.more { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.more-text { padding: var(--space-4xl) var(--space-2xl) var(--space-4xl) var(--edge); }
+.more .lead { max-width: 36ch; margin-top: var(--space-xl); }
+.more figure { min-height: 560px; position: relative; }
+.more img { position: absolute; inset: 0; }
+
+.shelf { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: var(--color-mist); }
+.shelf figure { position: relative; min-height: 600px; }
+.shelf img { position: absolute; inset: 0; }
+.shelf-text { padding: var(--space-3xl) var(--edge) var(--space-3xl) var(--space-2xl); }
+.stock { margin-top: var(--space-xl); font-size: var(--text-item); line-height: 1.1; letter-spacing: -0.03em; }
+.stock li { padding-block: 0.42em 0.3em; border-top: 2px solid var(--color-aubergine); }
+
+.visit { padding: var(--space-4xl) var(--edge) var(--space-3xl); }
+.visit-in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl) var(--space-2xl); align-items: start; }
+.place { font-style: normal; margin-top: var(--space-xl); }
+.place a { font-size: var(--text-lead); font-weight: 600; }
+.place p { margin-top: var(--space-xs); }
+.hours { width: 100%; border-collapse: collapse; font-size: var(--text-lead); line-height: 1.3; }
+.hours th, .hours td { padding-block: var(--space-md); border-bottom: 2px solid var(--color-aubergine-2); text-align: left; font-weight: 400; }
+.hours td { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pay { margin-top: var(--space-lg); max-width: 40ch; }
+.reach { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-md) var(--space-2xl); margin-top: var(--space-3xl); }
+.phone { font-size: clamp(2.75rem, 8.4cqw, 7.5rem); line-height: 1; white-space: nowrap; text-decoration: none; }
+.phone:hover { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 0.12em; }
+.mail { font-size: var(--text-lead); font-weight: 600; overflow-wrap: anywhere; }
+
+footer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); }
+footer p { max-width: 52ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 1000px) {
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); height: auto; }
+  .call { order: -1; grid-column: 1 / -1; padding: var(--space-lg) var(--gutter) var(--space-xl); }
+  .hero figure { height: 62cqw; max-height: 520px; }
+}
+@media (max-width: 760px) {
+  .bar { min-height: 64px; padding-block: var(--space-xs); }
+  .links a:first-child { display: none; }
+  .call { gap: var(--space-lg); }
+  .call h1 { font-size: 11.4cqw; }
+  .act { flex-direction: column; align-items: stretch; gap: var(--space-md); text-align: center; }
+  .act .lead { max-width: none; text-wrap: balance; }
+  .btn { justify-content: center; }
+  .says { padding-block: var(--space-3xl); font-size: 11cqw; }
+  .more, .shelf, .visit-in, footer { grid-template-columns: minmax(0, 1fr); }
+  .more-text, .shelf-text { padding: var(--space-3xl) var(--gutter) var(--space-2xl); }
+  .more figure, .shelf figure { min-height: 84cqw; }
+  .shelf figure { order: 1; }
+  .visit { padding-block: var(--space-3xl) var(--space-2xl); }
+  .reach { margin-top: var(--space-2xl); }
+  .phone { font-size: 14.4cqw; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept dark">Unofficial design concept. Not the official website of Murphy’s Vacuum and Sewing Center.</p>
+<header class="bar">
+  <div class="name">Murphy’s Vacuum and Sewing Center</div>
+  <nav class="links" aria-label="Page">
+    <a href="#shelf">For sale</a>
+    <a href="#visit">Hours</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <figure><img src="img/sewing.jpg" width="900" height="1200" fetchpriority="high" alt="A threaded sewing machine needle and steel presser foot above the needle plate"></figure>
+    <div class="call">
+      <h1>
+        <span class="l">Singer</span> <span>or</span> <span>Hoover,</span>
+        <span class="l">Brother</span> <span>or</span> <span>Bissell,</span>
+        <span class="l">Juki</span> <span>or</span> <span>Dyson,</span>
+        <span class="l">Pfaff</span> <span>or</span> <span>Kirby,</span>
+        <span class="end">bring it in.</span>
+      </h1>
+      <div class="act">
+        <p class="lead">Sewing machine and vacuum repair in Pasadena, Texas.</p>
+        <a class="btn" href="tel:+17139443431">Call (713) 944-3431</a>
+      </div>
+    </div>
+    <figure><img src="img/hose.jpg" width="830" height="1108" alt="Loops of ribbed gray vacuum hose"></figure>
+  </div>
+
+  <section class="says dark" aria-label="How a repair works">
+    <p>The estimate is free.</p>
+    <p>Nothing gets repaired until you say yes.</p>
+    <p>Sewing machine repairs carry a <span class="nb">1-year</span> warranty.</p>
+  </section>
+
+  <section class="more">
+    <div class="more-text">
+      <h2>Different name on yours?</h2>
+      <p class="lead">Viking and Kenmore sewing machines come in too, and so do Miele, Eureka and Shark vacuums. Murphy’s repairs all makes of both.</p>
+      <p class="lead">The shop handles sergers and central vacuums too. Call if you are not sure about yours.</p>
+    </div>
+    <figure><img src="img/needles.jpg" width="960" height="960" loading="lazy" alt="Six sewing machine needle tips, magnified, in a row against black"></figure>
+  </section>
+
+  <section class="shelf" id="shelf">
+    <figure><img src="img/motor-brush.jpg" width="960" height="640" loading="lazy" alt="Fingers holding a carbon brush and its spring beside an open vacuum cleaner motor"></figure>
+    <div class="shelf-text">
+      <h2>Also for sale</h2>
+      <ul class="stock">
+        <li>New and rebuilt machines</li>
+        <li>Vacuum parts</li>
+        <li>Filters, HEPA included</li>
+        <li>Air purifiers</li>
+        <li>Shampooers and supplies</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit dark" id="visit">
+    <div class="visit-in">
+      <div>
+        <h2>On Strawberry Road, Monday to Saturday</h2>
+        <address class="place">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=2521+Strawberry+Rd%2C+Pasadena%2C+TX">2521 Strawberry Rd, Pasadena, TX</a>
+          <p>Between Fresa and Belshire. Locally owned, established in 1958.</p>
+        </address>
+      </div>
+      <div>
+        <table class="hours">
+          <tr><th scope="row">Monday to Friday</th><td>9 to 5:30</td></tr>
+          <tr><th scope="row">Saturday</th><td>9 to 3</td></tr>
+          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+        </table>
+        <p class="pay">Pay by Visa, Mastercard, American Express, Discover or check.</p>
+      </div>
+    </div>
+    <div class="reach">
+      <a class="phone" href="tel:+17139443431">(713) 944-3431</a>
+      <a class="mail" href="mailto:murphysvacuum@peoplepc.com">murphysvacuum@peoplepc.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Murphy’s Vacuum and Sewing Center.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business. Makes are named only to say what the shop repairs.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Sewingmachine04.jpg">Sewingmachine04</a> by Daniel Schwen, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Central_vacuum_cleaner_hose.jpg">Central vacuum cleaner hose</a> by Chico1996, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Macro_sewing_machine_needles.jpg">Macro sewing machine needles</a> by gina pina, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Electric_motor_brushes_vacuum.jpg">Electric motor brushes vacuum</a> by Dvortygirl, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and resized</li>
+  </ul>
+</footer>
+</body>
+</html>

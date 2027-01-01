@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BIG Mike’s Cycles: motorcycle repair, paint and restoration, Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for BIG Mike’s Cycles, a motorcycle repair, paint and restoration shop at 6143 Sycamore Ave in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Teko:wght@700&display=swap">
+<style>
+/* Hallmark · shape: The Build, a bike put together down the page · genre: editorial · theme: custom · job: visit · idea: "The headline is the bike: two real wheels on the ground, the words sitting between them, and no color anywhere until the paint section" · vibe: "flat olive, black rubber, bare metal"
+ * paper: oklch(47.5% 0.066 117) · accent: none, the paint photograph is the only color · display: Teko · body: Barlow · hero: headline over two wheels with the call button where the engine goes · nav: name on the left, one link to hours · footer: notes beside photo credits · imagery: black and white photographs, then one in color · signature: the two wheels
+ * axes: mid/display-condensed/neutral · posture: drenched (olive is the ground, black is the road) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S4 R4 V5 · weakest: S, any bike shop has wheels; tied the order of the page to this shop's own list, repair, restoration, then custom paint */
+:root {
+  --color-olive: oklch(47.5% 0.066 117); --color-black: oklch(19% 0.012 115); --color-white: oklch(95.5% 0.011 115);
+  --color-white-2: oklch(84% 0.02 115); --color-ink-2: oklch(36% 0.03 115);
+  --font-display: "Teko", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-item: clamp(2rem, 1.6vw + 1.2rem, 3rem); --text-section: clamp(3.25rem, 6.4cqw, 6.5rem); --text-huge: min(calc((100cqw - 2 * var(--gutter)) / 6.85), 12rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.2vw, 56px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-olive); color: var(--color-white); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, .name { font-family: var(--font-display); font-weight: 700; font-synthesis: none; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+/* Teko sits low in its line box, so tight leading still clears */
+h2 { font-size: var(--text-section); line-height: 0.86; }
+h3 { font-size: var(--text-item); line-height: 0.95; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-white); outline-offset: 3px; }
+.light :focus-visible { outline-color: var(--color-black); }
+.wrap { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.4; max-width: 36ch; text-wrap: pretty; }
+.black { background: var(--color-black); }
+.light { background: var(--color-white); color: var(--color-black); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-black); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 64px; }
+.name { padding-top: var(--space-xs); font-size: clamp(1.875rem, 1.4vw + 1.3rem, 2.5rem); line-height: 1; white-space: nowrap; }
+header a { padding-block: var(--space-sm); font-weight: 600; white-space: nowrap; }
+
+/* the bike: words on top, button where the engine goes, both wheels on the road */
+.bike { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 3fr); align-items: end; }
+h1 { grid-column: 1 / -1; font-size: min(11.45cqw, 10.15rem); line-height: 0.8; text-wrap: nowrap; text-align: center; padding-top: 0.14em; }
+h1 .m { display: none; }
+.engine { align-self: center; display: grid; justify-items: center; gap: var(--space-lg); padding-inline: var(--space-lg); text-align: center; }
+.engine .lead { max-width: 25ch; text-wrap: balance; }
+.road { height: clamp(20px, 3cqw, 40px); background: var(--color-black); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-white); color: var(--color-black); font-weight: 600; font-size: 1.25rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-white-2); }
+.btn:active { transform: translateY(1px); }
+
+.brands { padding-block: var(--space-3xl) var(--space-4xl); }
+.brands h2 { font-size: var(--text-huge); line-height: 0.79; }
+.brands h2 span { display: block; }
+.brands h2 span:nth-child(2) { text-align: center; }
+.brands h2 span:nth-child(3) { text-align: right; }
+.brands p { margin-top: var(--space-xl); max-width: 40ch; }
+
+.repair { display: grid; grid-template-columns: minmax(0, 15fr) minmax(0, 9fr); }
+.repair img { height: 100%; min-height: 640px; object-fit: cover; object-position: 36% 50%; }
+.repair div { align-self: end; padding: var(--space-4xl) var(--edge) var(--space-3xl) var(--space-2xl); }
+.repair .lead { margin-top: var(--space-lg); }
+.tell { margin-top: var(--space-xl); font: 700 var(--text-item)/1 var(--font-display); }
+.tell li { padding-top: var(--space-sm); }
+
+.old h2 { padding-block: var(--space-4xl) var(--space-lg); font-size: min(calc((100cqw - 2 * var(--gutter)) / 9.9), 8.25rem); }
+.old img { mix-blend-mode: multiply; filter: brightness(1.5); aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 8%; }
+.old figure { max-width: 1920px; margin-inline: auto; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); padding-block: var(--space-2xl) var(--space-4xl); }
+.two p { margin-top: var(--space-xs); }
+
+.paint { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 15fr); align-items: end; }
+.paint div { padding: var(--space-3xl) var(--space-2xl) var(--space-3xl) var(--edge); }
+.paint .lead { margin-top: var(--space-lg); }
+.paint img { height: 100%; max-height: 860px; object-fit: cover; }
+
+.parts { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: var(--space-lg) var(--space-2xl); padding-block: var(--space-3xl); }
+
+.visit { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-2xl); padding-block: var(--space-4xl); }
+address { font-style: normal; }
+.place { display: block; font: 700 min(var(--text-section), 5.75rem)/0.9 var(--font-display); text-decoration-thickness: 3px; text-underline-offset: 0.06em; }
+.reach { margin-top: var(--space-xl); display: grid; justify-items: start; gap: var(--space-xs); font-size: var(--text-lead); }
+.reach a { padding-block: var(--space-xs); overflow-wrap: anywhere; }
+.hours { width: 100%; border-collapse: collapse; font-size: var(--text-lead); }
+.hours caption { padding-bottom: var(--space-md); font: 700 var(--text-item)/1 var(--font-display); text-align: left; }
+.hours th, .hours td { padding-block: var(--space-sm); border-top: 2px solid var(--color-white); text-align: left; font-weight: 400; }
+.hours td { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.note { margin-top: var(--space-md); }
+
+footer { padding-block: var(--space-2xl); font-size: var(--text-sm); color: var(--color-white-2); }
+.cols { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-xl) var(--space-2xl); }
+footer p { max-width: 52ch; }
+footer p + p { margin-top: var(--space-sm); }
+footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+footer a:hover { text-decoration-thickness: 2px; }
+
+@media (max-width: 860px) {
+  h1 { font-size: calc((100cqw - 2 * var(--gutter)) / 5.16); line-height: 0.8; text-align: left; }
+  h1 .m { display: inline; } h1 .d { display: none; }
+  .bike { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 9cqw; }
+  .engine { grid-column: 1 / -1; grid-row: 2; justify-items: start; gap: var(--space-md); padding: var(--space-sm) 0 var(--space-xl); text-align: left; }
+  .engine .lead { max-width: 34ch; }
+  .brands { padding-block: var(--space-2xl) var(--space-3xl); }
+  .repair, .paint, .parts, .visit, .cols { grid-template-columns: minmax(0, 1fr); }
+  .repair img { min-height: 0; height: 96cqw; }
+  .repair div, .paint div { padding: var(--space-2xl) var(--edge) var(--space-3xl); }
+  .old h2 { padding-block: var(--space-3xl) var(--space-lg); font-size: calc((100cqw - 2 * var(--gutter)) / 6.2); }
+  .old img { aspect-ratio: 5 / 4; }
+  .two { padding-block: var(--space-xl) var(--space-3xl); }
+  .paint img { height: 84cqw; }
+  .paint div { padding-bottom: var(--space-xl); }
+  .parts { padding-block: var(--space-2xl); }
+  .visit { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) {
+  .btn { width: 100%; }
+  .engine { justify-items: stretch; }
+  .two { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of BIG Mike’s Cycles.</p>
+<header class="wrap">
+  <div class="name">BIG Mike’s Cycles</div>
+  <nav aria-label="Page"><a href="#visit">Hours</a></nav>
+</header>
+
+<main>
+  <div class="bike wrap">
+    <h1>We fix, paint <br class="m">and <br class="d">restore <br class="m">motorcycles.</h1>
+    <img src="img/rear-wheel.webp" width="900" height="900" fetchpriority="high" alt="A five-spoke rear motorcycle wheel with its brake disc, seen square from the side">
+    <div class="engine">
+      <p class="lead">A motorcycle shop on Sycamore Avenue in Pasadena, Texas.</p>
+      <a class="btn" href="tel:+18323280567">Call (832) 328-0567</a>
+    </div>
+    <img src="img/front-wheel.webp" width="900" height="900" fetchpriority="high" alt="A wire-spoked front motorcycle wheel with a chrome fork and a drum brake, seen square from the side">
+  </div>
+  <div class="road"></div>
+
+  <section class="black brands">
+    <div class="wrap">
+      <h2><span>Harley-Davidson, </span><span>Yamaha, </span><span>Kawasaki.</span></h2>
+      <p class="lead">The shop works on other major brands too. If yours isn’t one of these three, call and ask.</p>
+    </div>
+  </section>
+
+  <section class="light repair">
+    <img src="img/engine.webp" width="1600" height="903" loading="lazy" alt="Close view of an old custom motorcycle: worn bare-metal tank, engine, coil-spring fork and headlight">
+    <div>
+      <h2>What’s it doing wrong?</h2>
+      <p class="lead">Repair and service start with a phone call. Have three things ready.</p>
+      <ul class="tell">
+        <li>The make and model</li>
+        <li>The year</li>
+        <li>When the trouble started</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="old">
+    <h2 class="wrap">Keep it original, or don’t.</h2>
+    <figure><img src="img/bobber.webp" width="1600" height="875" loading="lazy" alt="A stripped-down vintage motorcycle with a faded tank and wire wheels, parked beside an old car"></figure>
+    <div class="two wrap">
+      <div><h3>Restoration</h3><p class="lead">For the old bike you want back the way it was.</p></div>
+      <div><h3>Customizing</h3><p class="lead">For the bike you want to look like nobody else’s.</p></div>
+    </div>
+  </section>
+
+  <section class="black paint">
+    <div>
+      <h2>Then pick a color.</h2>
+      <p class="lead">Custom painting is done here too. Bring a picture of what you have in mind.</p>
+    </div>
+    <img src="img/paint.webp" width="1240" height="809" loading="lazy" alt="A low custom motorcycle with a swirling blue, green and violet paint job under show lights">
+  </section>
+
+  <section class="light"><div class="parts wrap">
+    <h2>Parts and accessories, too.</h2>
+    <p class="lead">Call and ask about the part before you ride over.</p>
+  </div></section>
+
+  <section class="visit wrap" id="visit">
+    <address>
+      <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=6143+Sycamore+Ave+Ste+170%2C+Pasadena%2C+TX+77503">6143 Sycamore Ave, <br>Suite 170, <br>Pasadena, TX 77503</a>
+      <div class="reach">
+        <a href="tel:+18323280567">(832) 328-0567</a>
+        <a href="mailto:mike_sones@yahoo.com">mike_sones@yahoo.com</a>
+        <a href="https://www.facebook.com/bigmikesmcaccessories">BIG Mike’s on Facebook</a>
+      </div>
+    </address>
+    <div>
+      <table class="hours">
+        <caption>Hours</caption>
+        <tr><th scope="row">Monday</th><td>Call first</td></tr>
+        <tr><th scope="row">Tuesday to Friday</th><td>10 to 6</td></tr>
+        <tr><th scope="row">Saturday</th><td>9 to 3</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Listings differ, so call to confirm.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="black">
+  <div class="wrap cols">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of BIG Mike’s Cycles.</p>
+      <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:BMW_C_Evolution_Antrieb_rechts_2014-05-25.jpg">BMW C Evolution Antrieb rechts 2014-05-25</a> by Bergfalke2, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, wheel cut out, black and white</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sanglas_400_S-O_1976_-_Break_%22In_Board%22.JPG">Sanglas 400 S-O 1976 - Break “In Board”</a> by Peprovira, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, wheel cut out and retouched, black and white</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:DSC_9347_Close-up_of_a_vintage_custom_motorcycle_showing_the_exposed_engine_coil_springs_headlight_and_weathered_metal_components.jpg">Close-up of a vintage custom motorcycle (DSC 9347)</a> by PattayaPatrol, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, black and white</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:DSC_9311_Rustic_vintage_bobber_motorcycle_with_exposed_engine_and_springer_front_end_parked_beside_a_classic_car_-_raw_weathered_charm_and_timeless_style.jpg">Rustic vintage bobber motorcycle (DSC 9311)</a> by PattayaPatrol, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, tinted</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:DFC_4857_Custom_cruiser_under_the_lights_-_a_striking_low-slung_motorcycle_with_chrome_wheels_and_a_vivid_futuristic_paint_job_on_display_in_Ban_Nong_Hin_Chon_Buri.jpg">Custom cruiser under the lights (DFC 4857)</a> by PattayaPatrol, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, background signs darkened</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

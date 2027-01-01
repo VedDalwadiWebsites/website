@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Juliettas Reception Hall: party hall rental in Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Juliettas Reception Hall, a party hall for 150 guests or fewer at 918 W Southmore Ave in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;700&family=Rozha+One&display=swap">
+<style>
+/* Hallmark · shape: The Round Table, the hall seen from straight above · genre: editorial · theme: custom · job: book · idea: "What you rent is a room of round tables, so the page opens on one: a fuchsia tablecloth, plates, and the Saturday written in the middle" · vibe: "fuchsia tablecloth, dark room, full plates"
+ * paper: oklch(19% 0.04 165) · accent: oklch(66% 0.26 342) · display: Rozha One · body: Onest · hero: one huge round table with the headline in the middle and photographs as plates · nav: wordmark left, two text links right · footer: plain notes beside the photo credits · imagery: photographs, round and one wide · signature: the table
+ * axes: dark/high-contrast-serif/chromatic-pink · posture: committed (fuchsia is the tablecloth and the contact section, deep green is the room) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V5 · weakest: S, an event hall page could be any hall; built it on this hall's own Saturday hours, guest limit, deposit and open dates */
+:root {
+  --color-fuchsia: oklch(66% 0.26 342); --color-room: oklch(19% 0.04 165); --color-room-2: oklch(30% 0.055 165);
+  --color-pale: oklch(95% 0.025 345); --color-pale-2: oklch(84% 0.05 345); --color-rule: oklch(80% 0.05 345);
+  --font-display: "Rozha One", "Bodoni 72", ui-serif, serif; --font-body: "Onest", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-display: clamp(3.25rem, 8.9cqw, 7.5rem); --text-section: clamp(2.875rem, 6cqw, 5.75rem); --text-item: clamp(1.5rem, 2.2cqw, 2rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --space-step: clamp(40px, 5cqw, 72px); --space-col: clamp(40px, 6cqw, 112px); --space-section: clamp(96px, 11cqw, 168px);
+  --gutter: clamp(20px, 3.6cqw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-room); color: var(--color-pale); font: 400 var(--text-md)/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+.page { container-type: inline-size; overflow-x: clip; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, .wordmark { font-family: var(--font-display); font-weight: 400; font-synthesis: none; }
+h1, h2 { overflow-wrap: break-word; min-width: 0; text-wrap: balance; letter-spacing: -0.015em; }
+h2 { font-size: var(--text-section); line-height: 1; }
+h3 { font-size: var(--text-item); line-height: 1.15; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--color-pale); outline-offset: 3px; }
+.on-fuchsia :focus-visible, .on-pale :focus-visible { outline-color: var(--color-room); }
+::selection { background: var(--color-pale); color: var(--color-room); }
+.lead { font-size: var(--text-lead); line-height: 1.4; text-wrap: balance; }
+.on-fuchsia { background: var(--color-fuchsia); color: var(--color-room); }
+.on-pale { background: var(--color-pale); color: var(--color-room); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-pale); color: var(--color-room); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+/* the table */
+.hero { position: relative; }
+.bar { position: absolute; inset: 0 0 auto; z-index: 2; display: flex; align-items: start; justify-content: space-between; padding: var(--space-lg) var(--edge); }
+.wordmark { font-size: 1.625rem; line-height: 1.05; }
+.bar nav { display: grid; justify-items: end; gap: var(--space-xs); }
+.bar nav a { white-space: nowrap; }
+.table { position: relative; width: min(96cqw, 1240px); aspect-ratio: 1; margin: 0 auto; top: var(--space-xl); border-radius: 50%; text-align: center; }
+.hero { padding-bottom: calc(var(--space-4xl) + var(--space-xl)); }
+.setting { padding-top: 12.5%; }
+h1 { font-size: var(--text-display); line-height: 0.98; }
+.setting .lead { margin: var(--space-lg) auto; max-width: 30ch; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-xl); background: var(--color-room); color: var(--color-pale); font-weight: 700; font-size: 1.125rem; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: var(--color-room-2); }
+.btn:active { transform: translateY(1px); }
+.plate { position: absolute; aspect-ratio: 1; border-radius: 50%; background: var(--color-pale); padding: 1.3%; }
+.plate img { border-radius: 50%; }
+.p-cake { width: 23%; left: 3.5%; top: 44%; }
+.p-roses { width: 21%; right: 4%; top: 42%; }
+.p-candles { width: 20%; left: 20%; top: 71%; }
+.p-gown { width: 34%; left: 45%; top: 60%; }
+
+/* terms */
+.terms { padding: var(--space-section) var(--edge); }
+.terms h2 { font-size: clamp(3rem, 8cqw, 7.75rem); line-height: 0.98; max-width: 14ch; }
+.ask { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-xl) var(--space-lg); margin-top: var(--space-step); }
+.ask div { border-top: 2px solid var(--color-room); padding-top: var(--space-md); }
+.ask div:nth-child(1) { grid-column: 1 / span 7; }
+.ask div:nth-child(2) { grid-column: 8 / span 5; }
+.ask p { text-wrap: pretty; margin-top: var(--space-sm); max-width: 38ch; color: var(--color-room-2); }
+
+/* parties */
+.parties figure { height: clamp(300px, 46cqw, 680px); }
+.parties figure img { object-position: 40% 60%; }
+.parties-text { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-col); align-items: end; padding: var(--space-step) var(--edge) var(--space-section); }
+
+/* dates */
+.dates { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-2xl) var(--space-col); align-items: center; padding: 0 var(--edge) var(--space-section); }
+.dates h2 { font-size: clamp(2.75rem, 5cqw, 4.75rem); }
+.dates .lead { margin-top: var(--space-lg); max-width: 30ch; }
+.days { display: flex; }
+.days li { flex: 1 1 0; aspect-ratio: 1; border-radius: 50%; display: grid; place-content: center; justify-items: center; }
+.days li + li { margin-left: -4%; }
+.days li + li.on-pale { z-index: 1; }
+.days b { font: 400 clamp(5.5rem, 13cqw, 12rem)/0.8 var(--font-display); letter-spacing: -0.03em; }
+.days span { font-size: var(--text-lead); margin-top: var(--space-md); }
+
+/* contact */
+.visit { padding: var(--space-section) var(--edge); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl) var(--space-col); align-items: end; }
+.visit dl { display: grid; gap: var(--space-lg); font-size: var(--text-lead); line-height: 1.4; }
+.visit dt { font-size: var(--text-md); }
+.visit dd { font-weight: 700; overflow-wrap: break-word; }
+.visit dd small { display: block; font-size: var(--text-sm); font-weight: 400; margin-bottom: var(--space-xs); }
+
+footer { padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); color: var(--color-pale-2); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-xl) var(--space-col); }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 860px) {
+  .bar { position: static; padding-block: var(--space-md); }
+  .bar nav { display: none; }
+  .table { top: 0; width: 190cqw; margin-left: -45cqw; }
+  .hero { padding-bottom: var(--space-3xl); }
+  .setting { padding: 7.5% 47cqw 0; }
+  h1 { font-size: clamp(2.5rem, 13cqw, 7rem); }
+  .setting .lead { margin-block: var(--space-md) var(--space-lg); }
+  .p-cake { width: 22%; left: 26%; top: 52%; }
+  .p-roses { width: 22%; right: 26%; top: 49%; }
+  .p-gown { width: 25%; left: 37.5%; top: 72.5%; }
+  .p-candles { display: none; }
+  .ask, .parties-text, .dates, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .ask div:nth-child(n) { grid-column: auto; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Juliettas Reception Hall.</p>
+<div class="page">
+<main>
+<section class="hero">
+  <header class="bar">
+    <div class="wordmark">Juliettas Reception Hall</div>
+    <nav aria-label="Page">
+      <a href="#contact">Phone and address</a>
+    </nav>
+  </header>
+  <div class="table on-fuchsia">
+    <div class="setting">
+      <h1>Your Saturday,<br> 11 AM to 2 AM.</h1>
+      <p class="lead">A party hall in Pasadena,&nbsp;Texas, for 150 guests or fewer.</p>
+      <a class="btn" href="tel:+18325817074">Call (832) 581-7074</a>
+    </div>
+    <figure class="plate p-cake"><img src="img/rose-cake.jpg" width="640" height="640" alt="Two-tier white cake ringed with pink sugar roses"></figure>
+    <figure class="plate p-roses"><img src="img/roses.jpg" width="640" height="640" alt="Pink and cream roses packed close together"></figure>
+    <figure class="plate p-candles"><img src="img/birthday-candles.jpg" width="560" height="560" alt="Pink candles and sprinkles on a frosted birthday cake"></figure>
+    <figure class="plate p-gown"><img src="img/pink-gown.jpg" width="840" height="840" alt="The full tulle skirt of a pink and fuchsia ball gown"></figure>
+  </div>
+</section>
+
+<section class="terms on-pale">
+  <h2>Fifteen hours, 150 guests, $200 deposit.</h2>
+  <div class="ask">
+    <div><h3>Ask about the packages</h3><p>The hall rents in packages. Have your date and guest count ready, and ask what each one includes.</p></div>
+    <div><h3>Confirm the terms</h3><p>The Saturday hours and the deposit come from the hall’s December 2026 posts.</p></div>
+  </div>
+</section>
+
+<section class="parties">
+  <figure><img src="img/graduation-caps.jpg" width="1600" height="820" loading="lazy" alt="Hundreds of graduation caps in the air under a white tent, seen from the back of the crowd"></figure>
+  <div class="parties-text">
+    <h2>Quinceañeras and graduation parties.</h2>
+    <p class="lead">Planning something else? If it’s 150 people or fewer, call and ask.</p>
+  </div>
+</section>
+
+<section class="visit on-fuchsia" id="contact">
+  <h2>On West Southmore, in Suite 160.</h2>
+  <dl>
+    <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=918+W+Southmore+Ave+Suite+160+Pasadena+TX+77502">918 W Southmore Ave, Suite 160, Pasadena, TX&nbsp;77502</a></dd></div>
+    <div><dt>Listings show two numbers</dt>
+      <dd><a href="tel:+18325817074">(832) 581-7074</a><small>On recent booking posts. Try this one first.</small></dd>
+      <dd><a href="tel:+18324577708">(832) 457-7708</a><small>On the hall’s Facebook intro.</small></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:Juliettasrh@yahoo.com">Juliettasrh@yahoo.com</a></dd></div>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Juliettas Reception Hall.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul data-credits>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Pink_rose_birthday_cake_(5919553257).jpg">Pink rose birthday cake</a> by Rexness, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped; this crop is shared under the same license</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Bouquet_de_roses_roses.jpg">Bouquet de roses roses</a> by Jebulon, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped; this crop is shared under the same license</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Free_Pretty_Princess_Pink_Happy_Birthday_Cake_Colors_Creative_Commons_(3726611457).jpg">Free Pretty Princess Pink Happy Birthday Cake Colors</a> by Pink Sherbet Photography, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Quincea%C3%B1eras_in_Texas.jpg">Quinceañeras in Texas</a> by D.C.Atty, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Square_academic_cap_(graduation_hats).JPG">Square academic cap (graduation hats)</a> by AKS.9955, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized, with a school’s name painted out; this version is shared under the same license</li>
+  </ul>
+</footer>
+</div>
+</body>
+</html>

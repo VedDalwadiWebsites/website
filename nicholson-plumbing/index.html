@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nicholson Plumbing LLC: commercial, industrial and residential plumbing, Pasadena TX (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Nicholson Plumbing LLC, a commercial, industrial and residential plumbing company at 1720 Preston Ave in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@600;800&family=Pathway+Extreme:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Run, one white pipe bending down a primer purple page · genre: editorial · theme: custom · job: hire · idea: "The page is a single run of white PVC on primer purple, and the services sit in it in the order the water meets them" · vibe: "primer purple, clean white pipe, fat elbows"
+ * paper: oklch(98.5% 0.004 305) · accent: oklch(47% 0.25 305) · display: Alumni Sans · body: Pathway Extreme · hero: a full white run carrying the headline, its elbow at the right edge · nav: name and one link on the purple · footer: notes beside photo credits on deep purple · imagery: photographs · signature: the white pipe and its five bends
+ * axes: light/condensed-heavy/chromatic-purple · posture: full palette (purple is the ground, white is the pipe) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: H, a winding layout can lose the reader; each bend holds one stage of the water and one heading */
+/* Hallmark · dismissed 40 · no ink text sits on the purple body: every section on purple sets pipe white text, 7.45:1 */
+/* Hallmark · answered F4 · the call bar button is the phone version of the hero call button, on deep purple, and the two never show together */
+:root {
+  --color-primer: oklch(47% 0.25 305); --color-deep: oklch(27% 0.14 303); --color-lilac: oklch(86% 0.07 308);
+  --color-pipe: oklch(98.5% 0.004 305); --color-ink: oklch(20% 0.06 303); --color-ink-2: oklch(40% 0.05 303);
+  --font-display: "Alumni Sans", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Pathway Extreme", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-section: clamp(3rem, 4.6vw + 1rem, 5.5rem); --text-item: clamp(1.75rem, 1.4vw + 1.1rem, 2.5rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 128px;
+  --gutter: clamp(20px, 4.4vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --bend: clamp(72px, 13vw, 200px); --crook: clamp(28px, 4.4vw, 64px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-primer); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, .name, .list { font-family: var(--font-display); font-synthesis: none; }
+h1, h2, .name { font-weight: 800; }
+h1, h2 { overflow-wrap: break-word; min-width: 0; text-wrap: balance; letter-spacing: -0.015em; }
+h2 { font-size: var(--text-section); line-height: 0.9; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-primer); outline-offset: 3px; }
+.bar :focus-visible, .visit :focus-visible, footer :focus-visible { outline-color: var(--color-pipe); }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 36ch; }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-deep); color: var(--color-pipe); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 80px; padding-inline: var(--edge); color: var(--color-pipe); }
+.name { font-size: clamp(1.75rem, 1vw + 1.4rem, 2.25rem); line-height: 1; }
+.bar a { padding-block: var(--space-sm); font-weight: 600; white-space: nowrap; }
+
+/* the run: white rows, purple cut-outs, big radius outside each bend and a small one inside */
+.flat { background: var(--color-pipe); }
+.out { margin-right: var(--edge); border-radius: 0 var(--bend) 0 0; padding: var(--space-2xl) var(--space-xl) var(--space-2xl) var(--edge); }
+.out h1 { white-space: nowrap; font-size: clamp(3.75rem, 13.6cqw, 12.5rem); line-height: 0.84; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-lg) var(--space-2xl); margin-top: var(--space-xl); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-primer); color: var(--color-pipe); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-deep); }
+.btn:active { transform: translateY(1px); }
+
+.down { display: grid; background: var(--color-pipe); }
+.down--right { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-right: var(--edge); }
+.down--left { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-left: var(--edge); }
+.cut { background: var(--color-primer); min-height: 620px; position: relative; }
+.down--right .cut { border-radius: 0 var(--crook) var(--crook) 0; padding: var(--gutter) var(--gutter) var(--gutter) 0; }
+.down--left .cut { border-radius: var(--crook) 0 0 var(--crook); padding: var(--gutter) 0 var(--gutter) var(--gutter); }
+.cut div { position: relative; height: 100%; }
+.cut img { position: absolute; inset: 0; }
+.stage { padding: var(--space-3xl) var(--space-2xl); align-self: center; }
+.list { margin-top: var(--space-xl); font-weight: 600; font-size: var(--text-item); line-height: 1; }
+.list li + li { margin-top: var(--space-lg); }
+.list small { display: block; margin-top: var(--space-xs); font: 400 var(--text-md)/1.45 var(--font-body); color: var(--color-ink-2); max-width: 40ch; }
+
+.back { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-inline: var(--edge); border-radius: var(--bend) 0 var(--bend) 0; overflow: hidden; }
+.back figure, .off figure { position: relative; min-height: 460px; }
+.back img, .off img { position: absolute; inset: 0; }
+.off { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-left: var(--edge); border-radius: 0 0 0 var(--bend); overflow: hidden; }
+.stage .lead { margin-top: var(--space-lg); }
+
+.visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-2xl) var(--space-3xl); padding: var(--space-4xl) var(--edge); color: var(--color-pipe); }
+.visit .lead + .lead { margin-top: var(--space-md); }
+.visit h2 + .lead { margin-top: var(--space-lg); }
+.hours { margin-top: var(--space-xl); font-size: var(--text-lead); line-height: 1.3; border-spacing: 0; }
+.hours th { padding: var(--space-xs) var(--space-2xl) var(--space-xs) 0; font-weight: 400; text-align: left; }
+.hours td { padding-block: var(--space-xs); font-weight: 600; font-variant-numeric: tabular-nums; }
+.hours + p { margin-top: var(--space-md); }
+.reach { margin-top: var(--space-xl); font-style: normal; font-size: var(--text-lead); line-height: 1.45; font-weight: 600; }
+.reach a { display: block; width: fit-content; padding-block: var(--space-xs); overflow-wrap: anywhere; }
+
+footer { background: var(--color-deep); color: var(--color-pipe); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-lg) var(--space-3xl); padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); }
+footer p { max-width: 52ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+.callbar { display: none; }
+
+@media (max-width: 760px) {
+  .bar { min-height: 60px; }
+  .out { padding: var(--space-xl) var(--space-lg) var(--space-xl) var(--gutter); }
+  .out h1 { font-size: 19cqw; white-space: normal; } .out h1 br { display: none; }
+  .act { margin-top: var(--space-lg); }
+  .act .btn { display: none; }
+  .down--right { grid-template-columns: minmax(0, 30fr) minmax(0, 70fr); }
+  .down--left { grid-template-columns: minmax(0, 70fr) minmax(0, 30fr); }
+  .cut { min-height: 0; }
+  .down--right .cut { padding-right: var(--space-md); } .down--left .cut { padding-left: var(--space-md); }
+  .stage { padding: var(--space-2xl) var(--space-lg); }
+  .back, .off { grid-template-columns: minmax(0, 1fr); }
+  .down--right .cut img { object-position: 89% 50%; } .down--left .cut img { object-position: 74% 50%; }
+  .back figure, .off figure { min-height: 62cqw; }
+  .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .visit { padding-block: var(--space-3xl) var(--space-2xl); }
+  .hours th { padding-right: var(--space-xl); }
+  /* the call button stays under the thumb the whole way down */
+  .callbar { display: block; position: sticky; bottom: 0; z-index: 1; padding: var(--space-sm) var(--gutter); background: var(--color-deep); }
+  .callbar .btn { width: 100%; background: var(--color-pipe); color: var(--color-ink); }
+  .callbar .btn:hover { background: var(--color-lilac); }
+  .callbar :focus-visible { outline-color: var(--color-lilac); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Nicholson Plumbing LLC.</p>
+<header class="bar">
+  <div class="name">Nicholson Plumbing LLC</div>
+  <nav aria-label="Page"><a href="#visit">Hours</a></nav>
+</header>
+
+<main>
+  <div class="out flat">
+    <h1>Industrial plumbers <br>who also do houses.</h1>
+    <div class="act">
+      <a class="btn" href="tel:+17139620752">Call (713) 962-0752</a>
+      <p class="lead">Commercial, industrial and residential plumbing from Pasadena, Texas.</p>
+    </div>
+  </div>
+
+  <section class="down down--right">
+    <div class="cut"><div><img src="img/primed-valves.jpg" width="1160" height="1400" alt="A white PVC ball valve and a brass check valve, each with one end painted in purple primer"></div></div>
+    <div class="stage">
+      <h2>Where the water comes in</h2>
+      <ul class="list">
+        <li>Backflow testing and installation</li>
+        <li>Water softeners</li>
+        <li>CorGal water storage tanks <small>Nicholson is an authorized dealer.</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="back flat">
+    <div class="stage">
+      <h2>Where it gets hot</h2>
+      <ul class="list">
+        <li>Tank water heaters</li>
+        <li>Tankless water heaters</li>
+      </ul>
+    </div>
+    <figure><img src="img/torch.jpg" width="1500" height="1000" loading="lazy" alt="A torch flame wrapping blue and violet around a copper pipe joint"></figure>
+  </section>
+
+  <section class="down down--left">
+    <div class="stage">
+      <h2>How it gets around</h2>
+      <ul class="list">
+        <li>PEX re-pipe</li>
+        <li>New construction</li>
+        <li>Retrofit</li>
+        <li>Design build</li>
+      </ul>
+    </div>
+    <div class="cut"><div><img src="img/pex-connectors.jpg" width="673" height="735" loading="lazy" alt="Brass push-fit connectors for PEX pipe, seen end on"></div></div>
+  </section>
+
+  <section class="off flat">
+    <div class="stage">
+      <h2>How it leaves</h2>
+      <ul class="list">
+        <li>Lift stations <small>The pumps that raise wastewater when the drain can’t run downhill.</small></li>
+      </ul>
+    </div>
+    <figure><img src="img/primer-drying.jpg" width="1400" height="800" loading="lazy" alt="Purple primer drying on the end of a white PVC fitting threaded into brass"></figure>
+  </section>
+
+  <section class="visit" id="visit">
+    <div>
+      <h2>A Master Plumber’s family company</h2>
+      <p class="lead">The founder has worked in the Houston area since 1979 and started the company in 2011.</p>
+      <p class="lead">Master Plumber License #39978. Member of the Pasadena Chamber of Commerce.</p>
+    </div>
+    <div>
+      <h2>Weekdays from 8</h2>
+      <table class="hours">
+        <tr><th scope="row">Monday to Thursday</th><td>8 to 5</td></tr>
+        <tr><th scope="row">Friday</th><td>8 to 3</td></tr>
+        <tr><th scope="row">Saturday and Sunday</th><td>Closed</td></tr>
+      </table>
+      <p>Call to confirm before you drive over.</p>
+      <address class="reach">
+        <a href="tel:+17139620752">(713) 962-0752</a>
+        <a href="mailto:bryan@nicholsonplumbingtx.com">bryan@nicholsonplumbingtx.com</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=1720+Preston+Ave+Suite+B%2C+Pasadena%2C+TX+77503">1720 Preston Ave, Suite B, Pasadena, TX 77503</a>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Nicholson Plumbing LLC.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Water_Ram_Repair_PVC_Cement.jpg">Water Ram Repair PVC Cement</a> by Jshin722, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Propane_torch_soldering_copper_pipe.jpg">Propane torch soldering copper pipe</a> by neffk, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:PEX_compression_connectors.jpg">PEX compression connectors</a> by Tomwsulcer, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Water_Ram_Repair_Primer_Drying.jpg">Water Ram Repair Primer Drying</a> by Jshin722, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped and resized</li>
+  </ul>
+</footer>
+<div class="callbar"><a class="btn" href="tel:+17139620752">Call (713) 962-0752</a></div>
+</body>
+</html>

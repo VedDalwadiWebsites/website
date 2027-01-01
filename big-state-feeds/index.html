@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Big State Feeds: feed and hay in Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Big State Feeds, a feed store at 2421 Preston Ave in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans:wdth,wght@75..125,400..900&display=swap">
+<style>
+/* Hallmark · shape: The Pallet, the stock list laid out as one layer of sacks · genre: editorial · theme: custom · job: visit · idea: "Everything the store sells is one layer of a pallet: two sacks long, three across, hay underneath, and a goat looking over the edge at it" · vibe: "one blue ink on white sacking, molasses brown"
+ * paper: oklch(99% 0.003 240) · accent: oklch(47% 0.1 250) · display: Encode Sans, wide and black · body: Encode Sans · hero: two full-width lines over a striped sack band with a goat at the edge · nav: name and two links · footer: plain notes and photo credits · imagery: photographs printed in one blue ink · signature: the goat over the edge of the pallet
+ * axes: light/grotesk-heavy/chromatic-blue · posture: one blue ink on white, brown under the stock · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: H, six goods of equal rank; the sack sizes and prints tell them apart */
+:root {
+  --color-white: oklch(99% 0.003 240); --color-blue: oklch(47% 0.1 250); --color-blue-deep: oklch(38% 0.09 252);
+  --color-blue-pale: oklch(91% 0.03 245); --color-brown: oklch(28% 0.035 48); --color-brown-2: oklch(40% 0.03 48);
+  --font-display: "Encode Sans", "Arial Black", sans-serif; --font-body: "Encode Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(2rem, 3.4vw + 0.75rem, 4rem); --text-sack: clamp(1.875rem, 3.5cqw, 3.25rem);
+  --gutter: clamp(20px, 4vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --w: min(100cqw - 2 * var(--gutter), var(--container) - 2 * var(--gutter));
+  --ticking: repeating-linear-gradient(90deg, var(--color-blue) 0 60px, var(--color-white) 60px 64px, var(--color-blue) 64px 72px, var(--color-white) 72px 76px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-white); color: var(--color-brown); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 900; min-width: 0; overflow-wrap: break-word; }
+h2 { font-size: var(--text-section); line-height: 1.04; letter-spacing: -0.02em; font-stretch: 112%; text-wrap: balance; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.lead { font-size: var(--text-lead); line-height: 1.4; }
+.concept { padding: 8px var(--gutter); background: var(--color-brown); color: var(--color-white); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+/* one ink: dark areas print blue, light areas stay sack white */
+.ink { background: var(--color-blue-deep); isolation: isolate; overflow: hidden; }
+.ink img { mix-blend-mode: screen; filter: grayscale(1) contrast(1.15); }
+
+.top { display: flex; flex-direction: column; min-height: min(calc(100svh - 36px), 940px); }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 32px; min-height: 72px; padding: 0 var(--edge); }
+.name { font: 900 1.375rem/1 var(--font-display); font-stretch: 112%; color: var(--color-blue-deep); }
+.links { display: flex; gap: 24px; font-weight: 600; }
+.links a { padding-block: 12px; white-space: nowrap; }
+.top h1 { padding: 4px var(--edge) 28px; color: var(--color-blue); line-height: 0.98; letter-spacing: -0.03em; white-space: nowrap; }
+.top h1 span { display: block; }
+.l1 { font-size: calc(var(--w) * 0.101); font-stretch: 112%; }
+.l2 { font-size: calc(var(--w) * 0.1135); font-stretch: 125%; }
+.band { flex: 1; min-height: 360px; position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 32px; align-items: end; padding: 0 var(--edge); background: var(--ticking); }
+.tag { align-self: center; margin-block: 24px; background: var(--color-white); padding: 28px; display: grid; gap: 20px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 24px; background: var(--color-brown); color: var(--color-white); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-brown-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline-color: var(--color-brown); }
+.goat { justify-self: center; align-self: end; height: min(100%, 560px); aspect-ratio: 920 / 582; max-width: 100%; clip-path: url(#goat); }
+.goat.ink { overflow: visible; }
+
+.stock { background: var(--color-brown); color: var(--color-white); padding: clamp(56px, 6cqw, 96px) var(--edge) clamp(64px, 7cqw, 112px); }
+.stock-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 48px; margin-bottom: 40px; }
+.stock-head .lead { max-width: 46ch; }
+.pallet { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.sack { --z: 10px; background: var(--color-white); color: var(--color-blue-deep); display: flex; flex-direction: column; justify-content: center; gap: 12px; position: relative; }
+.sack h3 { font-size: var(--text-sack); line-height: 1; letter-spacing: -0.02em; font-stretch: 112%; }
+.sack p { font-weight: 600; font-size: var(--text-lead); line-height: 1.3; }
+/* sacks are cut with pinking shears: teeth at the two short ends */
+.long { grid-column: span 3; min-height: 260px; padding: 32px clamp(64px, 7cqw, 104px);
+  mask: conic-gradient(from 45deg at left, var(--color-brown) 90deg, transparent 0) 0 0 / var(--z) calc(2 * var(--z)) repeat-y, linear-gradient(var(--color-brown) 0 0) 50% 0 / calc(100% - 2 * var(--z) + 1px) 100% no-repeat, conic-gradient(from -135deg at right, var(--color-brown) 90deg, transparent 0) 100% 0 / var(--z) calc(2 * var(--z)) repeat-y; }
+.tall { grid-column: span 2; min-height: 440px; padding: 96px 28px 88px;
+  mask: conic-gradient(from 135deg at top, var(--color-brown) 90deg, transparent 0) 0 0 / calc(2 * var(--z)) var(--z) repeat-x, linear-gradient(var(--color-brown) 0 0) 0 50% / 100% calc(100% - 2 * var(--z) + 1px) no-repeat, conic-gradient(from -45deg at bottom, var(--color-brown) 90deg, transparent 0) 0 100% / calc(2 * var(--z)) var(--z) repeat-x; }
+.long::before, .long::after, .tall::before, .tall::after { content: ""; position: absolute; }
+.long::before, .long::after { inset-block: 0; width: clamp(36px, 4cqw, 60px); background: var(--print); }
+.long::before { left: 0; } .long::after { right: 0; }
+.tall::before, .tall::after { inset-inline: 0; height: 64px; background: var(--print); }
+.tall::before { top: 0; } .tall::after { bottom: 0; }
+.p-rule { --print: repeating-linear-gradient(90deg, var(--color-blue) 0 12px, var(--color-white) 12px 16px); }
+.p-bar { --print: repeating-linear-gradient(0deg, var(--color-blue) 0 24px, var(--color-white) 24px 32px); }
+.p-line { --print: repeating-linear-gradient(0deg, var(--color-blue) 0 12px, var(--color-white) 12px 16px); }
+.p-dot { --print: radial-gradient(circle, var(--color-white) 0 4px, transparent 4.6px) 0 0 / 20px 21.33px, linear-gradient(var(--color-blue) 0 0); }
+.p-twill { --print: repeating-linear-gradient(135deg, var(--color-blue) 0 10px, var(--color-white) 10px 14px); }
+.birds { padding-bottom: 0; justify-content: flex-start; }
+.birds::after { content: none; }
+.birds figure { margin: auto -28px 0; height: 280px; }
+.birds img { filter: grayscale(1) brightness(1.2) contrast(1.5); object-position: 60% 30%; }
+.hay { grid-column: 1 / -1; min-height: clamp(280px, 34cqw, 480px); position: relative; }
+.hay img { position: absolute; inset: 0; object-position: 50% 78%; }
+.hay h3 { position: absolute; z-index: 1; left: 0; bottom: 0; background: var(--color-white); color: var(--color-blue-deep); padding: 16px 28px 0.2em; font-size: clamp(3.5rem, 10cqw, 9rem); line-height: 0.9; letter-spacing: -0.03em; font-stretch: 125%; }
+
+.es { background: var(--color-blue); color: var(--color-white); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.es-text { padding: clamp(56px, 7cqw, 112px) clamp(32px, 5cqw, 80px) clamp(56px, 7cqw, 112px) var(--edge); }
+.es .lead { margin-top: 20px; max-width: 36ch; }
+.es .lead a { font-weight: 600; white-space: nowrap; }
+.es figure { position: relative; min-height: 360px; }
+.es img { position: absolute; inset: 0; object-position: 50% 20%; }
+
+.visit { padding: clamp(64px, 8cqw, 120px) var(--edge); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px clamp(32px, 5cqw, 80px); }
+.visit address { font-style: normal; color: var(--color-blue-deep); }
+.visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.reach { display: grid; gap: 16px; justify-items: start; margin-top: 32px; }
+.mail { font-size: var(--text-lead); font-weight: 600; overflow-wrap: anywhere; }
+.hours { border-spacing: 0; font-size: var(--text-lead); line-height: 1.3; }
+.hours caption { text-align: left; font-weight: 700; padding-bottom: 12px; }
+.hours th { font-weight: 400; text-align: left; vertical-align: top; padding: 8px 24px 8px 0; }
+.hours td { font-weight: 700; white-space: nowrap; vertical-align: top; padding: 8px 0; }
+.note { margin-top: 12px; max-width: 38ch; }
+
+footer { background: var(--color-brown); color: var(--color-white); padding: 56px var(--edge); font-size: var(--text-sm); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(32px, 5cqw, 80px); }
+footer p + p, footer li + li { margin-top: 12px; }
+footer p { max-width: 54ch; }
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 900px) {
+  .top { min-height: 0; }
+  .band { display: contents; }
+  .tag { order: 1; align-self: stretch; margin: 0; padding: 0 var(--edge) 24px; }
+  .btn { width: 100%; }
+  .goat-wrap { order: 2; }
+  .tall { min-height: 360px; padding-inline: 20px; }
+  .tall h3 { font-size: 1.375rem; }
+  .birds figure { margin-inline: -20px; height: 220px; }
+}
+.goat-wrap { align-self: stretch; display: flex; justify-content: center; align-items: flex-end; min-width: 0; padding-top: 24px; }
+@media (max-width: 900px) { .goat-wrap { background: var(--ticking); } .goat { height: auto; width: min(86cqw, 620px); } }
+@media (max-width: 680px) {
+  .bar { min-height: 56px; padding-block: 12px 4px; }
+  .links { width: 100%; gap: 20px; }
+  .top h1 { padding-block: 8px 16px; white-space: normal; font-stretch: 112%; }
+  .top h1 span { display: inline; font-size: 14.6cqw; font-stretch: 112%; }
+  .long, .tall { grid-column: 1 / -1; }
+  .long { min-height: 168px; padding: 28px 60px; }
+  .tall { min-height: 0; padding: 88px 24px; }
+  .tall h3 { font-size: var(--text-sack); }
+  .birds { padding-bottom: 0; } .birds figure { margin-inline: -24px; height: 62cqw; margin-top: 12px; }
+  .es, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .es-text { padding-inline: var(--edge); }
+  .es figure { min-height: 96cqw; }
+  .reach { justify-items: stretch; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Big State Feeds.</p>
+<main>
+<div class="top">
+  <header class="bar">
+    <div class="name">Big State Feeds</div>
+    <nav class="links" aria-label="Page">
+      <a href="#stock">What it sells</a>
+      <a href="#visit">Hours and address</a>
+    </nav>
+  </header>
+  <h1><span class="l1">Feed for livestock, </span><span class="l2">birds and dogs.</span></h1>
+  <div class="band">
+    <div class="tag">
+      <p class="lead">Big State Feeds is a feed and hay store on Preston Avenue in Pasadena, Texas.</p>
+      <a class="btn" href="tel:+18322953773">Call (832) 295-3773</a>
+    </div>
+    <div class="goat-wrap"><figure class="goat ink"><img src="img/goat.jpg" width="920" height="582" fetchpriority="high" alt="A goat with long ears looking over the edge, printed in blue"></figure></div>
+  </div>
+</div>
+
+<section class="stock" id="stock">
+  <div class="stock-head">
+    <h2>What the store sells</h2>
+    <p class="lead">Call to ask about a brand, a bag size or a price.</p>
+  </div>
+  <div class="pallet">
+    <div class="sack long p-rule"><h3>Livestock feed</h3></div>
+    <div class="sack long p-bar"><h3>Show feed</h3><p>Producers Co-Op and Lindner</p></div>
+    <div class="sack tall birds p-dot"><h3>Bird and pigeon feed</h3><figure class="ink"><img src="img/pigeon.jpg" width="1280" height="1003" loading="lazy" alt="Head and neck of a pigeon, printed in blue"></figure></div>
+    <div class="sack tall p-line"><h3>Animal supplements</h3><p>Essential and OptiWize</p></div>
+    <div class="sack tall p-twill"><h3>Dog food</h3><p>Call to ask which brands are in.</p></div>
+    <div class="hay ink"><h3>Hay</h3><img src="img/hay.jpg" width="1280" height="720" loading="lazy" alt="Round hay bales standing in a field, printed in blue"></div>
+  </div>
+</section>
+
+<section class="es" lang="es">
+  <div class="es-text">
+    <h2>Hablamos español.</h2>
+    <p class="lead">Alimento para ganado, aves, palomas y perros. También heno y suplementos para animales.</p>
+    <p class="lead">Llámenos al <a href="tel:+18322953773">(832) 295-3773</a>.</p>
+  </div>
+  <figure class="ink"><img src="img/rooster.jpg" width="960" height="1280" loading="lazy" alt="Un gallo de frente, impreso en azul"></figure>
+</section>
+
+<section class="visit" id="visit">
+  <div>
+    <address><h2><a href="https://www.google.com/maps/search/?api=1&amp;query=2421+Preston+Ave%2C+Pasadena%2C+TX+77503">2421 Preston Ave, Pasadena, TX 77503</a></h2></address>
+    <div class="reach">
+      <a class="btn" href="tel:+18322953773">Call (832) 295-3773</a>
+      <a class="mail" href="mailto:bigstatefeeds@gmail.com">bigstatefeeds@gmail.com</a>
+    </div>
+    <p class="note">In-store pickup is offered. Ask about it when you call.</p>
+  </div>
+  <div>
+    <table class="hours">
+      <caption>Hours</caption>
+      <tr><th scope="row">Monday to Wednesday</th><td>9:15 to 5:45</td></tr>
+      <tr><th scope="row">Friday</th><td>9:15 to 5:45</td></tr>
+      <tr><th scope="row">Thursday and Saturday</th><td>Call first</td></tr>
+      <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+    </table>
+    <p class="note">Listings differ, so call to confirm.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Big State Feeds.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Boer_Goat_(8742860752).jpg">Boer Goat</a> by Korona Lacasse, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cut out and recolored</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Common_Pigeon_Portrait.jpg">Common Pigeon Portrait</a> by birdphotos.com, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, recolored</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Bales_of_hay_in_D%C3%B6rgicse_2.jpg">Bales of hay in Dörgicse 2</a> by TricksterWildcat, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, recolored</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Gallus_gallus_domesticus_(Parque_Quevedo).006_-_Leon.jpg">Gallus gallus domesticus (Parque Quevedo) 006, León</a> by Fernando Losada Rodríguez, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, recolored</li>
+  </ul>
+</footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><clipPath id="goat" clipPathUnits="objectBoundingBox"><path transform="scale(.00108696 .00171821) translate(-200 -130)" d="M520 715C517 712 500 698 495 690C490 682 482 665 478 655C474 645 469 622 467 610C465 598 462 572 461 560C460 548 460 524 460 510C460 496 465 455 461 446C457 437 435 434 430 436C425 438 423 452 420 458C417 464 410 478 405 485C400 492 387 508 380 515C373 522 358 533 350 537C342 541 324 548 315 550C306 552 288 552 280 550C272 548 261 543 255 538C249 533 237 518 233 511C229 504 224 491 223 485C222 479 223 468 225 462C227 456 236 443 241 436C246 429 257 414 263 406C269 398 284 381 291 373C298 365 314 350 321 343C328 336 343 326 351 321C359 316 376 307 385 304C394 301 412 299 420 298C428 297 442 302 446 299C450 296 446 283 448 278C450 273 456 263 461 258C466 253 479 241 486 236C493 231 508 221 515 216C522 211 533 203 540 199C547 195 564 188 572 184C580 180 593 170 600 167C607 164 623 158 630 156C637 154 648 152 655 153C662 154 678 159 685 161C692 163 708 165 715 166C722 167 738 167 745 169C752 171 768 177 775 181C782 185 793 195 798 201C803 207 808 222 814 229C820 236 837 249 844 256C851 263 864 278 869 286C874 294 884 309 887 316C890 323 892 339 892 345C892 351 887 363 890 366C893 369 909 366 915 367C921 368 934 373 940 376C946 379 961 388 967 393C973 398 984 407 989 413C994 419 1000 432 1004 440C1008 448 1018 466 1024 475C1030 484 1042 506 1049 515C1056 524 1071 539 1077 546C1083 553 1092 566 1095 573C1098 580 1099 592 1098 598C1097 604 1093 613 1089 617C1085 621 1074 631 1069 632C1064 633 1052 630 1045 627C1038 624 1022 613 1015 609C1008 605 992 601 985 597C978 593 962 582 955 577C948 572 938 560 933 554C928 548 921 533 919 525C917 517 919 494 914 490C909 486 889 494 880 495C871 496 851 493 845 497C839 501 834 522 832 530C830 538 826 555 825 565C824 575 823 599 822 610C821 621 821 640 819 650C817 660 810 682 807 690C804 698 797 712 796 715Z"/></clipPath></svg>
+</body>
+</html>

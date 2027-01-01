@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Don’s Industrial Radiator Services: radiator repair, Pasadena TX (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Don’s Industrial Radiator Services, a radiator shop at 4527 Red Bluff Rd in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600&family=Mohave:wght@600;700&display=swap">
+<style>
+/* Hallmark · shape: the page is a radiator, name on the tank, message in the core, jobs on the tube · genre: editorial · theme: custom · job: call · idea: "Coolant goes in hot at the top and leaves cool at the bottom, and so does this page" · vibe: "cold steel, one hot inlet"
+ * paper: oklch(86.5% 0.019 238) · accent: oklch(64% 0.2 34) · display: Mohave · body: Chivo · hero: one 1918 truck radiator, the headline set inside its core · nav: two links either side of the filler cap · footer: plain notes and photo credits · imagery: photographs toned in steel and vermilion · signature: the radiator that carries the name and the headline
+ * axes: mid/grotesk-condensed/chromatic-red · posture: vermilion is the hot end only (core top, first tube, the call button) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: E, body text over fins can strain; dimmed the fin highlights and kept it to one sentence */
+:root {
+  --color-paper: oklch(86.5% 0.019 238); --color-paper-2: oklch(92.5% 0.012 238);
+  --color-ink: oklch(23% 0.035 245); --color-ink-2: oklch(37% 0.04 245);
+  --color-deep: oklch(29% 0.05 245); --color-on-deep: oklch(95% 0.012 238); --color-on-deep-2: oklch(84% 0.025 238);
+  --color-hot: oklch(66% 0.2 36); --color-hot-light: oklch(73% 0.17 40);
+  --tube-1: oklch(62% 0.215 34); --tube-2: oklch(60% 0.18 32); --tube-3: oklch(58% 0.135 26); --tube-4: oklch(57% 0.085 10);
+  --tube-5: oklch(56% 0.055 320); --tube-6: oklch(55% 0.06 265); --tube-7: oklch(54% 0.07 245); --tube-8: oklch(50% 0.075 242);
+  --font-display: "Mohave", "Oswald", ui-sans-serif, sans-serif; --font-body: "Chivo", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-section: clamp(2.5rem, 3.6vw + 1rem, 4.5rem); --text-job: clamp(1.75rem, 2.6vw + 0.9rem, 3.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --mask: #000;
+  --gutter: clamp(20px, 4vw, 64px); --container: 1360px; --pipe: clamp(12px, 1.3vw, 18px); --row: clamp(104px, 9.6vw, 136px); --bend: calc(var(--row) / 2);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, ol, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2 { font-family: var(--font-display); font-weight: 700; font-synthesis: none; letter-spacing: -0.005em; word-spacing: -0.06em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 2px; }
+.on-deep :focus-visible { outline-color: var(--color-on-deep); }
+.wrap { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-ink); color: var(--color-on-deep); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+/* hero: the radiator */
+.top { position: relative; padding-top: var(--space-md); }
+.top nav { position: absolute; z-index: 1; inset-inline: 0; top: var(--space-md); display: flex; justify-content: space-between; font-weight: 600; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.rad { position: relative; container-type: inline-size; width: min(100%, 1180px, calc((100svh + 24px) * 1.243)); margin-inline: auto; }
+.rad picture img { width: 100%; height: auto; }
+.tank { position: absolute; top: 19.5%; left: 12%; right: 12%; text-align: center; font: 700 5cqw/1 var(--font-display); word-spacing: -0.05em; color: var(--color-ink); white-space: nowrap; }
+.core { position: absolute; inset: 34.6% 9% 15.5% 9.5%; display: flex; flex-direction: column; justify-content: space-between; color: var(--color-on-deep); }
+.core h1 { font-size: 10cqw; line-height: 0.94; }
+.core :focus-visible { outline-color: var(--color-on-deep); }
+.ask { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-md) var(--space-xl); }
+.ask p { font-size: var(--text-lead); line-height: 1.35; max-width: 30ch; font-weight: 600; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: 6px; background: var(--color-hot); color: var(--color-ink); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-hot-light); }
+.btn:active { transform: translateY(1px); }
+
+/* jobs: one tube, hot inlet to cool outlet */
+.jobs { padding-block: var(--space-4xl); }
+.jobs-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: var(--space-xl); }
+.jobs-head h2 { max-width: 13ch; }
+.jobs-head p { margin-top: var(--space-lg); max-width: 34ch; font-size: var(--text-lead); line-height: 1.4; }
+.jobs-head div { padding-bottom: var(--space-2xl); }
+.jobs-head img { width: clamp(104px, 15vw, 208px); height: auto; margin-right: clamp(0px, 7vw, 120px); }
+.tube li { position: relative; display: flex; align-items: center; height: var(--row); margin-inline: var(--bend); margin-top: calc(-1 * var(--pipe)); padding-block: var(--pipe); font: 600 var(--text-job)/1.02 var(--font-display); word-spacing: -0.05em; }
+.tube li:first-child { margin-top: 0; }
+.tube li::before { content: ""; position: absolute; inset: 0; border: var(--pipe) solid transparent; background: linear-gradient(var(--a), var(--b)) border-box; -webkit-mask: linear-gradient(var(--mask) 0 0) padding-box, linear-gradient(var(--mask) 0 0); -webkit-mask-composite: xor; mask: linear-gradient(var(--mask) 0 0) padding-box exclude, linear-gradient(var(--mask) 0 0); pointer-events: none; }
+.tube li:nth-child(odd)::before { right: calc(-1 * var(--bend)); border-left-width: 0; border-radius: 0 var(--bend) var(--bend) 0; }
+.tube li:nth-child(even)::before { left: calc(-1 * var(--bend)); border-right-width: 0; border-radius: var(--bend) 0 0 var(--bend); }
+/* the inlet: the tube starts at the page edge, and the outlet leaves past it */
+.tube li:first-child::after, .tube li:last-child::after { content: ""; position: absolute; right: 100%; width: var(--bend); height: var(--pipe); }
+.tube li:first-child::after { top: 0; background: var(--tube-1); }
+.tube li:last-child::after { bottom: 0; background: var(--tube-8); }
+
+/* area */
+.area { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); background: var(--color-paper-2); }
+.area figure { min-height: clamp(420px, 46vw, 760px); position: relative; }
+.area img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.area h2 { text-wrap: wrap; }
+.area-text { align-self: center; padding: var(--space-3xl) var(--gutter) var(--space-3xl) clamp(28px, 5vw, 88px); max-width: 760px; }
+.towns { margin-top: var(--space-xl); font: 600 var(--text-job)/1.16 var(--font-display); word-spacing: -0.05em; color: var(--color-ink-2); }
+.area-text p { margin-top: var(--space-lg); max-width: 34ch; font-size: var(--text-lead); line-height: 1.4; }
+
+/* visit */
+.visit { background: var(--color-deep); color: var(--color-on-deep); padding-block: var(--space-4xl); }
+.visit .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: var(--space-2xl) var(--space-2xl); }
+.visit h2 { max-width: 12ch; }
+.hours { margin-top: var(--space-xl); border-collapse: collapse; font-size: clamp(1.25rem, 0.8vw + 1rem, 1.625rem); line-height: 1.3; }
+.hours th { padding: var(--space-xs) var(--space-2xl) var(--space-xs) 0; font-weight: 400; text-align: left; }
+.hours td { padding: var(--space-xs) 0; font-weight: 600; white-space: nowrap; }
+.visit .note { margin-top: var(--space-md); color: var(--color-on-deep-2); }
+.reach { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
+.reach address { font: 700 var(--text-section)/1 var(--font-display); word-spacing: -0.05em; }
+.reach address a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.reach p { font-size: var(--text-lead); }
+.reach p a { display: inline-block; padding-block: var(--space-xs); }
+
+footer { padding-block: var(--space-2xl); font-size: var(--text-sm); color: var(--color-ink-2); }
+footer .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: var(--space-lg) var(--space-2xl); }
+footer p + p { margin-top: var(--space-sm); }
+footer p { max-width: 52ch; }
+footer li + li { margin-top: var(--space-sm); }
+footer a { text-decoration-thickness: 1px; }
+footer a:hover { text-decoration-thickness: 2px; }
+
+@media (max-width: 760px) {
+  .top { padding-inline: var(--space-xs); }
+  .top nav { padding-inline: var(--gutter); top: var(--space-xs); }
+  .rad { width: min(100%, 520px); }
+  .tank { top: 12.4%; left: 6%; right: 6%; font-size: 5.9cqw; }
+  .core { inset: 21.5% 10% 11.5% 10%; }
+  .core h1 { font-size: 13.6cqw; line-height: 0.94; }
+  .ask { flex-direction: column; align-items: stretch; }
+  .ask p { font-size: 1.125rem; }
+  .jobs { padding-block: var(--space-3xl); }
+  .jobs-head { gap: var(--space-md); }
+  .jobs-head img { margin-right: 0; }
+  .jobs-head div { padding-bottom: var(--space-xl); }
+  .area, .visit .wrap, footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  .area figure { min-height: 72vw; }
+  .area-text { padding: var(--space-2xl) var(--gutter) var(--space-3xl); }
+  .visit { padding-block: var(--space-3xl); }
+  .hours th { padding-right: var(--space-xl); }
+  .reach .btn { align-self: stretch; }
+}
+@media (max-width: 350px) {
+  .top nav { font-size: var(--text-sm); letter-spacing: -0.01em; }
+  .core h1 { font-size: 12.4cqw; }
+  .ask { gap: var(--space-sm); }
+  .ask p { font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Don’s Industrial Radiator Services.</p>
+
+<header class="top">
+  <nav class="wrap" aria-label="Page">
+    <a href="#jobs">What they fix</a>
+    <a href="#visit">Hours, address</a>
+  </nav>
+  <div class="rad">
+    <picture>
+      <source media="(max-width: 760px)" srcset="img/radiator-tall.webp" width="1000" height="1376">
+      <img src="img/radiator-wide.webp" width="1600" height="1287" fetchpriority="high" alt="A 1918 truck radiator seen from the front, its core tinted red-hot at the top and cold blue at the bottom">
+    </picture>
+    <p class="tank">Don’s Industrial Radiator Services</p>
+    <div class="core">
+      <h1>Radiators checked, repaired or replaced.</h1>
+      <div class="ask">
+        <p>Industrial radiator and cooling shop on Red Bluff Road in Pasadena, Texas.</p>
+        <a class="btn" href="tel:+12814794114">Call (281) 479-4114</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="jobs wrap" id="jobs">
+  <div class="jobs-head">
+    <div>
+      <h2>Radiators first, then the rest of the vehicle</h2>
+      <p>Coolant goes into a radiator hot and comes out cool. Follow the tube down for the work they do.</p>
+    </div>
+    <img src="img/tube-stack.webp" width="519" height="1100" loading="lazy" alt="A round bundle of cooling tubes packed with thin metal fins">
+  </div>
+  <ol class="tube">
+    <li style="--a:var(--tube-1);--b:var(--tube-2)">Industrial radiators serviced</li>
+    <li style="--a:var(--tube-2);--b:var(--tube-3)">Radiator leaks repaired</li>
+    <li style="--a:var(--tube-3);--b:var(--tube-4)">Cooling and A/C systems repaired</li>
+    <li style="--a:var(--tube-4);--b:var(--tube-5)">Fuel tanks restored</li>
+    <li style="--a:var(--tube-5);--b:var(--tube-6)">Brakes and suspension repaired</li>
+    <li style="--a:var(--tube-6);--b:var(--tube-7)">Engines repaired</li>
+    <li style="--a:var(--tube-7);--b:var(--tube-8)">Computer diagnostics</li>
+  </ol>
+</section>
+
+<section class="area">
+  <figure><img src="img/core-fins.webp" width="1600" height="1067" loading="lazy" alt="Close view along a metal radiator core, rows of tubes with folded fins between them"></figure>
+  <div class="area-text">
+    <h2>From Houston down to Galveston</h2>
+    <ul class="towns">
+      <li>Pasadena</li>
+      <li>Deer Park</li>
+      <li>La Porte</li>
+      <li>Houston</li>
+      <li>Galveston</li>
+    </ul>
+    <p>Somewhere nearby that isn’t listed? Call and ask.</p>
+  </div>
+</section>
+
+<section class="visit on-deep" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>On Friday they close at 3:30</h2>
+      <table class="hours">
+        <tr><th scope="row">Monday to Thursday</th><td>7:30 to 5</td></tr>
+        <tr><th scope="row">Friday</th><td>7:30 to 3:30</td></tr>
+        <tr><th scope="row">Saturday and Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Hours can change, so call to confirm.</p>
+    </div>
+    <div class="reach">
+      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=4527+Red+Bluff+Rd%2C+Pasadena%2C+TX+77503">4527 Red Bluff Rd</a></address>
+      <p>Pasadena, TX 77503</p>
+      <a class="btn" href="tel:+12814794114">Call (281) 479-4114</a>
+      <p>Or email <a href="mailto:dwginc81@gmail.com">dwginc81@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>This page is an unofficial design concept. It is not the official website of Don’s Industrial Radiator Services.</p>
+      <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+    </div>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Radiators_-_Type_of_radiator_manufactured_by_the_McCord_Manufacturing_Co.,_Detroit,_Mich._for_the_U.S._Government_%22A_A%22_truck_and_Standard_General_Motors_Model_16_Truck_-_NARA_-_45506675.jpg">Type of radiator manufactured by the McCord Manufacturing Co., 1918</a>, unknown author, US National Archives, public domain. Cut out, colored, core height changed</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tube_%26_fins_heat_exchanger_tubestack.jpg">Tube &amp; fins heat exchanger tubestack</a> by C.moreaux, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cut out and colored</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Brazed_Core.jpg">Brazed Core</a> by Jerod00, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized and colored</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

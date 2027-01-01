@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Deer Park Lumber: lumber, rebar and concrete tools, Deer Park TX (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Deer Park Lumber, a lumber and building supply yard at 1600 Center Street in Deer Park, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mohave:wght@700&family=Public+Sans:wght@400;700&display=swap">
+<style>
+/* Hallmark · shape: The Stack, boards of different lengths laid one on another · genre: editorial · theme: custom · job: visit · idea: "what the yard sells is printed on rough-sawn pine boards, stacked long and short, over the rebar it also sells" · vibe: "dark spruce, raw pine, rusted bar"
+ * paper: oklch(98.2% 0.004 197) · accent: oklch(78.2% 0.049 79) · display: Mohave · body: Public Sans · hero: three boards run in from the left edge and lie across a photograph of rebar · nav: name and one link on the spruce, a call bar that stays on phones · footer: plain notes and photo credits · imagery: photographs · signature: the headline boards
+ * axes: dark/condensed-sans/neutral · posture: full palette (spruce is the yard, pine is what it sells, pale grey-green is the slab) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V5 · weakest: S, a lumber yard page could be any yard; gave rebar and concrete equal billing because this yard does both */
+:root {
+  --color-spruce: oklch(31.5% 0.043 202); --color-spruce-deep: oklch(26.4% 0.036 204); --color-spruce-mid: oklch(41.2% 0.057 202);
+  --color-pine: oklch(78.2% 0.049 79); --color-slab: oklch(92.6% 0.011 197); --color-paper: oklch(98.2% 0.004 197); --color-ink-2: oklch(40% 0.03 204);
+  --font-display: "Mohave", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.4375rem); --text-item: clamp(1.25rem, 0.6vw + 1rem, 1.5rem);
+  --text-section: clamp(2.5rem, 4.4vw + 0.75rem, 5rem); --text-board: clamp(1.375rem, 4.1vw, 3.5rem); --text-call: clamp(1.5rem, 1.2vw + 1.1rem, 2.125rem);
+  --board: clamp(50px, 17.4vw, 110px);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.5vw, 48px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --z-sticky: 200;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--space-lg); }
+body { margin: 0; container-type: inline-size; background: var(--color-paper); color: var(--color-spruce-deep); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+address { font-style: normal; }
+h1, h2 { font-family: var(--font-display); font-weight: 700; font-synthesis: none; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1; letter-spacing: -0.01em; text-wrap: balance; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-spruce-deep); outline-offset: 3px; }
+.dark { color: var(--color-paper); }
+.dark :focus-visible { outline-color: var(--color-pine); }
+.in { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.4; max-width: 36ch; text-wrap: pretty; }
+
+/* one photograph holds eight board edges; --n picks the board, --x slides along it */
+.board { width: fit-content; max-width: 100%; background: var(--color-pine) url("img/boards.jpg") var(--x, 0%) calc(var(--n) / 7 * 100%) / auto 800%; color: var(--color-spruce-deep); }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-spruce-deep); color: var(--color-paper); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+
+.hero { position: relative; background: var(--color-spruce); color: var(--color-paper); }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-xl); padding-block: var(--space-md); }
+.name { font: 700 1.625rem/1.1 var(--font-display); }
+.hours-link { display: none; font-weight: 700; }
+.stack { position: relative; display: grid; gap: var(--space-xs); margin-top: calc(-1 * var(--space-lg)); line-height: 1; }
+.stack .board { display: block; height: var(--board); padding: 0.06em var(--run, 0.3em) 0 var(--edge); font-size: calc(var(--board) * 0.89); line-height: 1.06; letter-spacing: -0.01em; white-space: nowrap; }
+.start .lead { text-wrap: balance; }
+.start { display: grid; gap: var(--space-md); padding-block: var(--space-lg); }
+.call { display: block; padding: var(--space-sm) var(--space-lg); background: var(--color-paper); color: var(--color-spruce-deep); font: 700 var(--text-call)/1.3 var(--font-display); text-align: center; text-decoration: none; white-space: nowrap; }
+.call:hover { background: var(--color-pine); }
+.call:active { background: var(--color-slab); }
+.bars { height: clamp(110px, 20svh, 190px); }
+
+.lumber { position: relative; background: var(--color-spruce-deep); }
+.lumber figure { height: clamp(300px, 56vw, 720px); }
+.lumber-text { display: grid; gap: var(--space-md); padding-block: var(--space-xl) var(--space-2xl); background: var(--color-spruce-deep); }
+
+.steel { background: var(--color-slab); padding-block: var(--space-2xl); display: grid; gap: var(--space-xl); }
+.steel-text { display: grid; gap: var(--space-lg); }
+.steel figure { aspect-ratio: 4 / 3; }
+.ask { max-width: 30rem; }
+.ask p { font-weight: 700; }
+.ask ul { margin-top: var(--space-xs); font-size: var(--text-item); line-height: 1.35; }
+.ask li { padding-block: var(--space-xs); border-top: 1px solid var(--color-spruce-mid); }
+
+.shelf { background: var(--color-spruce); padding-block: var(--space-2xl); }
+.goods { display: grid; gap: var(--space-xs); margin-block: var(--space-xl); }
+.shelf .board { padding: 0.3em 0.6em 0.22em var(--edge); font: 700 var(--text-board)/1.1 var(--font-display); }
+
+.brands p { margin-bottom: var(--space-xs); font-size: var(--text-lead); }
+.brands li { font: 700 var(--text-board)/1.15 var(--font-display); }
+
+.visit { padding-block: var(--space-2xl) var(--space-3xl); display: grid; gap: var(--space-xl); }
+.times { width: 100%; max-width: 40rem; margin-top: var(--space-lg); border-collapse: collapse; font-size: var(--text-item); line-height: 1.35; }
+.times th, .times td { padding-block: var(--space-sm); border-top: 1px solid var(--color-spruce-mid); text-align: left; font-weight: 400; vertical-align: top; }
+.times td { font-weight: 700; font-variant-numeric: tabular-nums; padding-left: var(--space-md); }
+.facts { display: grid; gap: var(--space-lg); align-content: start; }
+.facts dt { color: var(--color-ink-2); }
+.facts dd { font-weight: 700; font-size: var(--text-item); line-height: 1.35; overflow-wrap: break-word; }
+
+.bar { position: sticky; bottom: 0; z-index: var(--z-sticky); display: grid; grid-template-columns: 1fr 1fr; background: var(--color-spruce-deep); border-top: 2px solid var(--color-pine); }
+.bar a { padding: var(--space-md) var(--space-sm); font-weight: 700; text-align: center; text-decoration: none; white-space: nowrap; outline-offset: -6px; }
+.bar a + a { border-left: 1px solid var(--color-spruce-mid); }
+
+footer { background: var(--color-spruce-deep); color: var(--color-paper); padding-block: var(--space-xl); font-size: var(--text-sm); display: grid; gap: var(--space-lg); }
+footer p, footer li { max-width: 62ch; }
+footer p + p, footer li + li { margin-top: var(--space-xs); }
+
+@media (min-width: 48rem) {
+  .bar { display: none; }
+  .times th { white-space: nowrap; }
+  .hours-link { display: inline; }
+  .hero { min-height: 560px; }
+  .bars { position: absolute; inset: 0 0 0 54%; height: auto; }
+  .top, .start { position: relative; }
+  .stack { margin-top: 0; }
+  .top { max-width: 54%; }
+  :root { --board: clamp(84px, 11.4vw, 164px); }
+  .stack .board { font-size: calc(var(--board) * 0.96); line-height: 1.04; }
+  .start { max-width: 54%; padding-right: var(--space-xl); padding-block: var(--space-xl); justify-items: start; }
+  .lumber-text { position: absolute; left: 0; bottom: 0; padding-block: var(--space-xl); padding-right: var(--space-2xl); max-width: calc(var(--edge) + 40rem); }
+  .steel { grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); padding-right: 0; align-items: stretch; }
+  .steel-text { grid-template-rows: auto auto 1fr; }
+  .ask { align-self: end; }
+  .steel figure { aspect-ratio: auto; min-height: 480px; }
+  .split { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: end; }
+  .goods { margin-bottom: 0; }
+  .brands { padding-left: var(--space-xl); }
+  .visit { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); }
+  footer { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-xl); }
+}
+@media (min-width: 60rem) {
+  .steel, .shelf { padding-block: var(--space-3xl); }
+  .steel { gap: var(--space-2xl); }
+  .steel figure { min-height: 620px; }
+  .visit { padding-block: var(--space-4xl); }
+  .stack, .goods { gap: var(--space-sm); }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none; transition: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Deer Park Lumber.</p>
+
+<header class="hero dark">
+  <div class="top in">
+    <p class="name">Deer Park Lumber</p>
+    <a class="hours-link" href="#visit">Hours and address</a>
+  </div>
+  <figure class="bars"><img src="img/rebar.jpg" width="1280" height="788" alt="Steel rebar lying side by side, ribbed and partly rusted"></figure>
+  <h1 class="stack">
+    <span class="board" style="--n:3;--run:1.1em">Lumber,</span>
+    <span class="board" style="--n:5;--run:0.5em">rebar and</span>
+    <span class="board" style="--n:1;--run:0.35em">concrete tools</span>
+  </h1>
+  <div class="start in">
+    <p class="lead">A family-owned yard in Deer Park, Texas. In business since 1957.</p>
+    <a class="call" href="tel:+12814792326">Call (281) 479-2326</a>
+  </div>
+</header>
+
+<main>
+<section class="lumber dark">
+  <figure><img src="img/lumber-wall.jpg" width="1600" height="811" loading="lazy" alt="Hundreds of board ends sticking out of a dark lumber stack at different lengths"></figure>
+  <div class="lumber-text in">
+    <h2>Southern yellow pine, hardwood and redwood</h2>
+    <p class="lead">Call with the size, the length and how many, and ask what is in the yard today.</p>
+  </div>
+</section>
+
+<section class="steel in">
+  <div class="steel-text">
+    <h2>Rebar and wire mesh for the slab</h2>
+    <p class="lead">Buy rebar from stock or have it fabricated. The yard delivers it to job sites.</p>
+    <div class="ask">
+      <p>To order rebar, have ready</p>
+      <ul>
+        <li>Bar size, length and count</li>
+        <li>A sketch of any bends</li>
+        <li>The job site address</li>
+      </ul>
+    </div>
+  </div>
+  <figure><img src="img/mesh.jpg" width="1500" height="615" loading="lazy" alt="A grid of steel bar laid over gravel between timber form boards, ready for concrete"></figure>
+</section>
+
+<section class="shelf dark">
+  <h2 class="in">Also at the yard</h2>
+  <div class="split">
+  <ul class="goods">
+    <li class="board" style="--n:6;--x:30%">Forming accessories</li>
+    <li class="board" style="--n:0;--x:10%">Concrete tools and accessories</li>
+    <li class="board" style="--n:4;--x:60%">Color and stamped concrete supplies</li>
+    <li class="board" style="--n:7;--x:0%">Safety products</li>
+    <li class="board" style="--n:2;--x:80%">Ace Hardware tools and hardware</li>
+  </ul>
+  <div class="brands in">
+    <p>Brands at the yard include</p>
+    <ul><li>Milwaukee</li><li>Quikrete</li><li>W.R. Meadows</li><li>Ace Hardware</li></ul>
+  </div>
+  </div>
+</section>
+
+<section class="visit in" id="visit">
+  <div>
+    <h2>Open at 7,<br>six days a week</h2>
+    <table class="times">
+      <tr><th scope="row">Monday to Friday</th><td>7:00 am to 5:30 pm</td></tr>
+      <tr><th scope="row">Saturday</th><td>7:00 am to noon</td></tr>
+      <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      <tr><th scope="row">Deliveries to the yard</th><td>Weekdays, 7:00 am to 4:30 pm. Saturday by appointment.</td></tr>
+    </table>
+  </div>
+  <dl class="facts">
+    <div><dt>Address</dt><dd><address><a href="https://www.google.com/maps/search/?api=1&amp;query=1600+Center+Street%2C+Deer+Park%2C+TX+77536">1600 Center Street, Deer Park, TX 77536</a></address></dd></div>
+    <div><dt>Phone</dt><dd><a href="tel:+12814792326">(281) 479-2326</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:jeffl@deerparklumber.com">jeffl@deerparklumber.com</a></dd></div>
+    <div><dt>Fax</dt><dd>(281) 479-7507</dd></div>
+  </dl>
+</section>
+<nav class="bar dark" aria-label="Call or find the yard"><a href="tel:+12814792326">Call the yard</a><a href="https://www.google.com/maps/search/?api=1&amp;query=1600+Center+Street%2C+Deer+Park%2C+TX+77536">Get directions</a></nav>
+</main>
+
+<footer class="dark in">
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Deer Park Lumber.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Stack_of_wooden_planks_-_close-up_02.jpg">Stack of wooden planks, close-up 02</a> by David r jenkins, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cut into single boards and lightened</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:A_bunch_of_rebar_up_close.jpg">A bunch of rebar up close</a> by W.carter, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Stacked_wood_planks_(Unsplash).jpg">Stacked wood planks</a> by Alex Jones, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Thai_House_Floor_Slab_Rebar_Mesh.JPG">Thai House Floor Slab Rebar Mesh</a> by Khaosaming, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped</li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Deer Park Lawnmower: mower repair, sales and parts, Deer Park, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Deer Park Lawnmower, a mower repair, sales and parts shop at 838 Center St in Deer Park, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:FLAR,wght@0..100,400..900&display=swap">
+<style>
+/* Hallmark · shape: The Cord, three pulls and a phone call, then weeds, mowers, parts and the address in mown stripes · genre: editorial · theme: custom · job: visit · idea: "The starter cord comes out of the mower photo three times, a little farther each time, and the fourth line is the phone call" · vibe: "pine shade, washed sky, a dead engine"
+ * paper: oklch(90% 0.045 232) · accent: none, two colors trade places · display: Commissioner, flared · body: Commissioner · hero: photograph on the left edge, cords running out of it into the words · nav: name on the left, street address on the right · footer: notes beside photo credits · imagery: photographs · signature: the starter cord
+ * axes: light/humanist-flared-heavy/chromatic-green · posture: full-palette (sky is the page, pine is the repair and visit ground) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S4 R4 V5 · weakest: S, every mower shop knows the dead cord; kept the rest to this shop, its Exmark dealership and its Center Street address */
+/* Hallmark · waive 38iii · the cord is a rule in the hero h1, no word is colored · the theme names the starter cord as its signature and every word of the heading is set one way */
+:root {
+  --color-sky: oklch(90% 0.045 232); --color-sky-light: oklch(95.5% 0.022 232); --color-sky-deep: oklch(83% 0.065 232);
+  --color-pine: oklch(28% 0.05 168); --color-pine-2: oklch(34% 0.058 166); --color-pine-3: oklch(23% 0.042 170);
+  --font-display: "Commissioner", ui-sans-serif, sans-serif; --font-body: "Commissioner", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.4375rem);
+  --text-item: clamp(1.5rem, 1.5vw + 1rem, 2.5rem); --text-section: clamp(2.5rem, 5.2cqw, 5.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 3.4vw, 60px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --pull: clamp(4.5rem, 11.6cqw, 11rem); --cord: clamp(5px, 0.6cqw, 9px);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-sky); color: var(--color-pine); font: 400 var(--text-md)/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, .name, .big { font-family: var(--font-display); font-weight: 850; font-variation-settings: "FLAR" 100; font-synthesis: none; letter-spacing: -0.025em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-pine); outline-offset: 3px; }
+.pine :focus-visible { outline-color: var(--color-sky); }
+.pine { background: var(--color-pine); color: var(--color-sky-light); }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 36ch; text-wrap: pretty; }
+
+.concept { padding: var(--space-xs) var(--gutter); background: var(--color-pine-3); color: var(--color-sky-light); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 68px; padding-inline: var(--edge); }
+.name { font-size: clamp(1.3125rem, 1vw + 0.9rem, 1.875rem); line-height: 1.1; letter-spacing: -0.015em; white-space: nowrap; }
+header a { padding-block: var(--space-sm); font-weight: 600; white-space: nowrap; }
+
+/* the cord starts at the edge of the photograph; the word is the handle */
+.hero { display: grid; grid-template-columns: minmax(0, 38fr) minmax(0, 62fr); min-height: min(calc(100svh - 104px), 860px); }
+.hero figure { position: relative; }
+.hero figure img { position: absolute; inset: 0; object-position: 82% 50%; }
+.start { display: grid; align-content: space-evenly; gap: var(--space-lg); padding-block: var(--space-md) var(--space-xl); }
+h1 { font-size: var(--pull); line-height: 0.84; letter-spacing: -0.035em; }
+h1 span { display: flex; align-items: center; white-space: nowrap; }
+h1 span::before { content: ""; flex: none; width: var(--out); height: var(--cord); margin-top: 0.16em; margin-right: 0.07em; background: var(--color-pine); transform-origin: 0 50%; }
+h1 .p1 { --out: 3cqw; } h1 .p2 { --out: 13cqw; } h1 .p3 { --out: 25cqw; }
+h1 .call { padding-left: 3.6cqw; margin-top: 0.06em; }
+h1 .call::before { content: none; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); padding-inline: 3.8cqw var(--gutter); }
+.act .lead { flex: 1 1 16rem; max-width: 30ch; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); background: var(--color-pine); color: var(--color-sky-light); font-weight: 650; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-pine-2); }
+.btn:active { transform: translateY(1px); }
+@keyframes cord { from { transform: scaleX(0.02); } }
+@keyframes hand { from { transform: translateX(calc(-1 * var(--out))); } }
+h1 span::before { animation: cord 420ms var(--ease) backwards; }
+h1 b { font-weight: inherit; animation: hand 420ms var(--ease) backwards; }
+h1 .p1::before, h1 .p1 b { animation-delay: 150ms; }
+h1 .p2::before, h1 .p2 b { animation-delay: 500ms; }
+h1 .p3::before, h1 .p3 b { animation-delay: 850ms; }
+h1 .call b { animation: none; }
+
+.weeds { display: grid; }
+.weeds figure { height: clamp(360px, 48cqw, 760px); }
+.weeds img { object-position: 50% 12%; }
+.weeds-text { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); align-items: end; padding: var(--space-3xl) var(--edge) var(--space-4xl); }
+
+.sales { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; padding: var(--space-4xl) var(--edge); }
+.sales .lead { margin-top: var(--space-lg); }
+.kinds { margin-top: var(--space-xl); }
+.big { font-size: var(--text-item); line-height: 1.1; letter-spacing: -0.015em; }
+.kinds li { padding-block: var(--space-sm); border-top: 3px solid var(--color-pine); }
+.sales figure img { aspect-ratio: 1 / 1; height: auto; }
+figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); }
+
+.parts { background: var(--color-sky-deep); padding: var(--space-3xl) var(--edge); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-2xl); align-items: center; }
+
+/* three passes of the mower */
+.visit { display: grid; grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); }
+.visit > * { padding-block: var(--space-4xl) var(--space-3xl); }
+.visit > :first-child { background: var(--color-pine-2); padding-inline: var(--edge) var(--space-2xl); }
+.visit > :last-child { padding-inline: var(--space-2xl) var(--edge); }
+address { font-style: normal; }
+.visit p { margin-top: var(--space-lg); }
+.place { display: block; font-size: min(1em, 4.375rem); line-height: 1.04; text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.ways { margin-top: var(--space-xl); display: grid; justify-items: start; gap: var(--space-xs); font-size: var(--text-lead); }
+.ways a { padding-block: var(--space-xs); overflow-wrap: anywhere; }
+
+footer { background: var(--color-pine-3); color: var(--color-sky); padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-xl) var(--space-2xl); }
+footer :focus-visible { outline-color: var(--color-sky); }
+footer p { max-width: 52ch; }
+footer p + p { margin-top: var(--space-sm); }
+footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+footer a:hover { text-decoration-thickness: 2px; }
+
+@media (max-width: 860px) {
+  :root { --pull: clamp(4.5rem, 20.5cqw, 9.5rem); }
+  .hero { grid-template-columns: minmax(0, 27fr) minmax(0, 73fr); min-height: 0; }
+  .start { display: contents; }
+  .hero figure, h1 { grid-row: 1; }
+  h1 { padding-block: var(--space-sm) var(--space-lg); }
+  h1 .p2 { --out: 12cqw; } h1 .p3 { --out: 21cqw; }
+  .act { grid-column: 1 / -1; padding: var(--space-lg) var(--gutter) var(--space-2xl); }
+  .act .lead { max-width: 36ch; }
+  .weeds-text, .sales, .parts, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .weeds figure { height: 76cqw; }
+  .weeds-text { padding-block: var(--space-2xl) var(--space-3xl); }
+  .sales { padding-block: var(--space-3xl); gap: var(--space-xl); }
+  .parts { padding-block: var(--space-2xl); }
+  .visit > * { padding-block: var(--space-2xl); }
+  .visit > :first-child, .visit > :last-child { padding-inline: var(--edge); }
+}
+@media (max-width: 560px) { .btn { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { h1 b, h1 span::before { animation: none; } .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Deer Park Lawnmower.</p>
+<header>
+  <div class="name">Deer Park Lawnmower</div>
+  <nav aria-label="Page"><a href="#visit">Find us</a></nav>
+</header>
+
+<main>
+  <div class="hero">
+    <figure><img src="img/start.webp" width="1280" height="853" fetchpriority="high" alt="A green push mower in the grass, seen close up, with its engine, starter cord and front wheel"></figure>
+    <div class="start">
+      <h1><span class="p1"><b>Pull. </b></span><span class="p2"><b>Pull. </b></span><span class="p3"><b>Pull. </b></span><span class="call"><b>Call.</b></span></h1>
+      <div class="act">
+        <p class="lead">Mower repair, sales and parts on Center Street in Deer Park, Texas.</p>
+        <a class="btn" href="tel:+12814796680">Call (281) 479-6680</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="pine weeds">
+    <figure><img src="img/woods.webp" width="1280" height="721" loading="lazy" alt="An old riding mower abandoned in the woods, half buried in weeds"></figure>
+    <div class="weeds-text">
+      <h2>Get it fixed before the weeds win.</h2>
+      <p class="lead">The shop services and repairs lawn mowers. Tell them what yours does, or doesn’t do, when you pull the cord.</p>
+    </div>
+  </section>
+
+  <section class="sales">
+    <div>
+      <h2>Or buy the next one from an Exmark dealer.</h2>
+      <p class="lead">Deer Park Lawnmower sells mowers and equipment, and it is a licensed Exmark dealer.</p>
+      <ul class="kinds big">
+        <li>Mowers for your own yard</li>
+        <li>Mowers for a mowing business</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/zero.webp" width="1100" height="1100" loading="lazy" alt="A zero-turn riding mower parked on short green grass">
+      <figcaption>A stand-in photo, not an Exmark. Call to ask what’s in the shop.</figcaption>
+    </figure>
+  </section>
+
+  <section class="parts">
+    <h2>Fixing it yourself? They sell parts.</h2>
+    <p class="lead">Take a picture of the model plate on the mower, then call with the number.</p>
+  </section>
+
+  <section class="pine visit" id="visit">
+    <address>
+      <h2><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=838+Center+St%2C+Deer+Park%2C+TX+77536">838 Center St, <br>Deer Park, <br>TX 77536</a></h2>
+    </address>
+    <div>
+      <h2>Call before you load the truck.</h2>
+      <p class="lead">Ask about hours and how soon they can look at it.</p>
+      <div class="ways">
+        <a href="tel:+12814796680">(281) 479-6680</a>
+        <a href="mailto:deerparklawnmower@sbcglobal.net">deerparklawnmower@sbcglobal.net</a>
+        <a href="https://www.facebook.com/p/Deer-Park-Lawnmower-100042551846428/">Deer Park Lawnmower on Facebook</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Deer Park Lawnmower.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Man_starting_a_lawn_mower_in_a_green_garden.jpg">Man starting a lawn mower in a green garden</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Murray_Lawnmower_Found_in_Woods.jpg">Murray Lawnmower Found in Woods</a> by Luhsteesay, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, lettering removed</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ytmow_5b_(13294452265).jpg">Ytmow 5b</a> by Greg Goebel, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped, tinted, lettering removed</li>
+  </ul>
+</footer>
+</body>
+</html>

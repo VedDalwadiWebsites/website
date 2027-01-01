@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Taco Del Ocho &amp; Catering: taqueria in Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Taco Del Ocho &amp; Catering, a family-owned taqueria at the gas station at 4815 Fairmont Pkwy in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800&family=Red+Hat+Text:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Forecourt, a sign, its price board, the lanes, the address · genre: playful · theme: custom · job: visit · idea: "Ocho is eight, and two plates of tacos stacked up make one, standing over the page like a gas station sign" · vibe: "turquoise forecourt, rosa mexicano eight, dark asphalt"
+ * paper: oklch(80% 0.13 192) · accent: oklch(57% 0.23 2) · display: Alumni Sans · body: Red Hat Text · hero: headline left, a two-plate eight hanging over the next band · nav: name left, three links right · footer: notes and credits on the dark · imagery: photographs · signature: the eight made of two plates
+ * axes: mid/grotesk-condensed/chromatic-pink · posture: full palette (turquoise is the ground, pink is the eight and the catering band, the dark is the board and the type) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: R, the eight, the board and the lanes all want attention; kept the board and lanes to type only */
+/* Hallmark · answered F4 · one button shape, inverted only on the pink catering band */
+:root {
+  --color-turq: oklch(80% 0.13 192); --color-turq-light: oklch(86% 0.11 192);
+  --color-dark: oklch(24% 0.07 300); --color-dark-2: oklch(31% 0.08 300);
+  --color-pink: oklch(57% 0.23 2); --color-pink-deep: oklch(51% 0.21 2);
+  --color-pale: oklch(96% 0.025 192);
+  --font-display: "Alumni Sans", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Red Hat Text", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(3.75rem, 8cqw, 8rem); --text-board: clamp(4.5rem, 11.8cqw, 11.5rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 4vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --ring: clamp(26px, 3.4cqw, 48px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-turq); color: var(--color-dark); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, figure, address { margin: 0; padding: 0; font-style: normal; }
+ul { list-style: none; }
+h1, h2, .board li, .lanes li, .place { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.015em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 0.9; text-wrap: balance; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-dark); outline-offset: 3px; }
+.on-dark { background: var(--color-dark); color: var(--color-pale); }
+.on-pink { background: var(--color-pink); color: var(--color-pale); }
+.on-dark :focus-visible, .on-pink :focus-visible { outline-color: var(--color-pale); }
+.lead { font-size: var(--text-lead); line-height: 1.4; max-width: 32ch; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 var(--space-lg); background: var(--color-dark); color: var(--color-pale); font-weight: 600; font-size: 1.25rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-dark-2); }
+.btn:active { transform: translateY(1px); }
+.on-pink .btn { background: var(--color-pale); color: var(--color-dark); }
+.on-pink .btn:hover { background: var(--color-turq-light); }
+
+.concept { padding: var(--space-xs) var(--gutter); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+.bar { display: flex; align-items: center; gap: var(--space-xl); min-height: 72px; padding-inline: var(--edge); }
+.name { font: 800 2rem/1 var(--font-display); }
+.bar nav { display: flex; gap: var(--space-lg); font-weight: 600; }
+.bar nav a { padding-block: var(--space-sm); text-decoration-color: transparent; }
+.bar nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+/* the sign: two plates, one eight, hung over the board below */
+.hero { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-xl); padding-inline: var(--edge); height: max(560px, min(100svh - 148px, 68cqw, 820px)); }
+.hero-text { align-self: center; padding-bottom: var(--space-xl); }
+.hero h1 { font-size: clamp(4.5rem, min(13.2cqw, 19.6svh), 13rem); line-height: 0.8; margin-top: -0.14em; }
+.hero h1 span { display: block; white-space: nowrap; }
+.hero .lead { margin-top: var(--space-xl); }
+.hero .btn { margin-top: var(--space-lg); }
+.ocho { --w: clamp(300px, min(35cqw, 56svh), 520px); width: var(--w); margin-top: -56px; align-self: start; display: flex; flex-direction: column; align-items: center; }
+.ocho figure { border: var(--ring) solid var(--color-pink); border-radius: 50%; overflow: hidden; aspect-ratio: 1; background: var(--color-pink); }
+.ocho figure img { border-radius: 50%; }
+.ocho figure:first-child { width: 88%; }
+.ocho figure:last-child { width: 100%; margin-top: calc(var(--ring) * -1); }
+
+.board { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--space-2xl); align-items: end; padding: var(--space-4xl) var(--edge) var(--space-3xl); }
+.board-head { grid-column: 1 / -1; max-width: 62%; margin-bottom: var(--space-2xl); }
+.board-head p { margin-top: var(--space-lg); }
+.board ul { display: grid; gap: var(--space-xs); }
+.board li { padding: var(--space-sm) var(--space-lg) var(--space-lg); font-size: var(--text-board); line-height: 0.82; white-space: nowrap; color: var(--color-dark); }
+.board li:nth-child(1) { background: var(--color-turq); }
+.board li:nth-child(2) { background: var(--color-pale); }
+.board li:nth-child(3) { background: var(--color-turq); }
+.board figure { align-self: stretch; min-height: 320px; position: relative; }
+.board figure img { position: absolute; inset: 0; }
+
+.ways { padding-block: var(--space-4xl) 0; }
+.ways h2 { padding-inline: var(--edge); }
+.lanes { margin-top: var(--space-2xl); background: var(--color-dark); color: var(--color-turq); }
+.lanes li { padding: var(--space-md) var(--edge) var(--space-lg); font-size: clamp(3rem, 8.4cqw, 8rem); line-height: 1; }
+.lanes li + li { background: linear-gradient(90deg, var(--color-pale) 62%, transparent 0) 0 0 / 96px 4px repeat-x; }
+.lanes li:nth-child(2) { padding-left: calc(var(--edge) + 38cqw); }
+.lanes li:nth-child(3) { padding-left: calc(var(--edge) + 14cqw); }
+.lanes li:nth-child(4) { padding-left: calc(var(--edge) + 46cqw); }
+
+.cater { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); }
+.cater-text { padding: var(--space-4xl) var(--space-2xl) var(--space-4xl) var(--edge); }
+.cater .lead { margin-top: var(--space-lg); }
+.cater .btn { margin-top: var(--space-xl); }
+.cater figure { position: relative; min-height: 420px; }
+.cater img { position: absolute; inset: 0; }
+
+.visit { padding: var(--space-4xl) var(--edge) var(--space-3xl); }
+.place { font-size: clamp(4rem, 14.5cqw, 12.75rem); line-height: 0.82; }
+.place a { text-decoration-thickness: 0.03em; text-underline-offset: 0.08em; }
+.place a:hover { text-decoration-thickness: 0.05em; }
+.visit-rows { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-xl) var(--space-lg); margin-top: var(--space-2xl); font-size: var(--text-lead); line-height: 1.4; }
+.visit-rows > :nth-child(1) { grid-column: span 4; } .visit-rows > :nth-child(2) { grid-column: span 3; } .visit-rows > :nth-child(3) { grid-column: span 5; }
+.visit-rows strong { display: block; font-weight: 600; }
+
+footer { padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl) var(--space-2xl); }
+footer p { max-width: 52ch; } footer p + p { margin-top: var(--space-sm); }
+footer li + li { margin-top: var(--space-xs); }
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 1000px) { .ocho { margin-top: 56px; } }
+@media (max-width: 760px) {
+  .concept { font-size: 0.8125rem; }
+  .bar { min-height: 52px; gap: var(--space-md); justify-content: space-between; } .name { font-size: 1.625rem; white-space: nowrap; }
+  .bar nav { display: none; }
+  .hero { display: block; height: auto; }
+  .hero h1 { font-size: min(23.6cqw, 11rem); margin-top: 0; }
+  .hero .lead { margin-top: var(--space-lg); } .hero .btn { width: 100%; }
+  .hero-text { padding-bottom: var(--space-xl); }
+  .ocho { --w: 78cqw; --ring: 8cqw; margin: 0 auto calc(var(--space-2xl) * -1); }
+  .board { grid-template-columns: minmax(0, 1fr); padding-top: var(--space-4xl); row-gap: var(--space-xs); }
+  .board-head { max-width: none; margin-bottom: var(--space-xl); }
+  .board li { font-size: 21cqw; padding-inline: var(--space-md); }
+  .board figure { min-height: 72cqw; }
+  .ways { padding-top: var(--space-3xl); }
+  .lanes li { font-size: 15.5cqw; }
+  .lanes li:nth-child(2) { padding-left: 34cqw; } .lanes li:nth-child(3) { padding-left: 15cqw; } .lanes li:nth-child(4) { padding-left: 42cqw; }
+  .cater { grid-template-columns: minmax(0, 1fr); }
+  .cater-text { padding: var(--space-3xl) var(--gutter) var(--space-2xl); }
+  .cater figure { min-height: 76cqw; }
+  .cater .btn { width: 100%; }
+  .visit { padding-block: var(--space-3xl) var(--space-2xl); }
+  .place { font-size: 23cqw; }
+  .visit-rows > :nth-child(n) { grid-column: 1 / -1; }
+  footer .cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept on-dark">Unofficial design concept. Not the official website of Taco Del Ocho &amp; Catering.</p>
+<header class="bar">
+  <div class="name">Taco Del Ocho &amp; Catering</div>
+  <nav aria-label="Page">
+    <a href="#food">Food</a>
+    <a href="#catering">Catering</a>
+    <a href="#visit">Find it</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1><span>Tacos </span><span>at the </span><span>gas station.</span></h1>
+      <p class="lead">A family-owned taqueria on Fairmont Parkway in Pasadena, Texas.</p>
+      <a class="btn" href="tel:+13464462728">Call (346) 446-2728</a>
+    </div>
+    <div class="ocho">
+      <figure><img src="img/plate-top.jpg" width="900" height="900" fetchpriority="high" alt="Four open tacos with green salsa, onion and lime on a round turquoise plate, seen from above"></figure>
+      <figure><img src="img/plate-bottom.jpg" width="900" height="900" alt="Tacos with cilantro, onion, cucumber and lime on a round white paper plate, seen from above"></figure>
+    </div>
+  </section>
+
+  <section class="board on-dark" id="food">
+    <div class="board-head">
+      <h2>No unleaded on this board.</h2>
+      <p class="lead">Just the food. Call for today’s menu and prices.</p>
+    </div>
+    <ul>
+      <li>Tacos</li>
+      <li>Quesabirria</li>
+      <li>Sopes</li>
+    </ul>
+    <figure><img src="img/birria.jpg" width="1100" height="1117" loading="lazy" alt="A hand dips a folded quesabirria taco into a dark bowl of broth"></figure>
+  </section>
+
+  <section class="ways">
+    <h2>Pull in, or stay home.</h2>
+    <ul class="lanes">
+      <li>Dine in</li>
+      <li>Drive up</li>
+      <li>Take it to go</li>
+      <li>Delivery</li>
+    </ul>
+  </section>
+
+  <section class="cater on-pink" id="catering">
+    <div class="cater-text">
+      <h2>They cater taquizas, too.</h2>
+      <p class="lead">A taquiza is a taco party. Call with your date, the place and how many people are eating.</p>
+      <a class="btn" href="tel:+13464462728">Call about catering</a>
+    </div>
+    <figure><img src="img/catering.jpg" width="1220" height="740" loading="lazy" alt="A foil catering tray packed with folded, crisped beef tacos"></figure>
+  </section>
+
+  <section class="visit" id="visit">
+    <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=4815+Fairmont+Pkwy%2C+Pasadena%2C+TX+77505">4815 Fairmont Pkwy</a></address>
+    <div class="visit-rows">
+      <p><strong>Pasadena, TX 77505</strong> Look for the gas station.</p>
+      <p><strong>Hours</strong> Listings differ, so call to confirm.</p>
+      <p><strong><a href="tel:+13464462728">(346) 446-2728</a></strong> <a href="mailto:Tacodelochohtx@gmail.com">Tacodelochohtx@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+<footer class="on-dark">
+  <div class="cols">
+    <div>
+      <p>Taco Del Ocho &amp; Catering. Established 2020.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+      <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    </div>
+    <ul aria-label="Photo credits">
+      <li><a href="https://commons.wikimedia.org/wiki/File:Al_pastor_tacos_(34965815632).jpg">Al pastor tacos</a> by T.Tseng, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Al_pastor_tacos_-_35419459020.jpg">Al pastor tacos</a> by T.Tseng, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Don_Juan%27s_Taqueria_-_November_2023_-_Sarah_Stierch_06.jpg">Don Juan’s Taqueria, November 2023</a> by Missvain (Sarah Stierch), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Trini%27s_Catering_-_2021-09-11_-_Sarah_Stierch_04.jpg">Trini’s Catering, 2021-09-11</a> by Missvain (Sarah Stierch), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

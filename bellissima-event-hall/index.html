@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bellissima Event Hall: parties and weddings in Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Bellissima Event Hall, a hall for weddings, quinceañeras and family parties at 2224 Strawberry Rd in Pasadena, Texas.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=melodrama@600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Staircase, every band of the page is stepped · genre: editorial · theme: custom · job: book by phone · idea: "A family's parties climb like a staircase, from the baby shower to the anniversary, and each one stands on its own step" · vibe: "pale celadon, near-black, flowers, a grand entrance"
+ * paper: oklch(89% 0.038 152) · accent: none, the near-black does the work · display: Melodrama · body: Onest · hero: headline top left over a flower photograph cut into seven stairs · nav: name left, two links right · footer: notes and credits on the dark · imagery: photographs · signature: the staircase of parties
+ * axes: light/display-serif/neutral · posture: two-colour (celadon and near-black, with one deeper celadon band) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S4 R5 V5 · weakest: S, any hall hosts parties; put them in the order a family has them and built the page from that order */
+/* Hallmark · waive 24b · two optical paddings on .stair li · each party name is lifted to sit on its own step of the staircase */
+/* Hallmark · answered F4 · one button shape, inverted only where the ground is near-black */
+/* Hallmark · dismissed 25 · the contact notes are one short sentence each, set in the narrow landings */
+:root {
+  --color-celadon: oklch(89% 0.038 152); --color-celadon-deep: oklch(78% 0.055 152); --color-celadon-pale: oklch(95% 0.02 155);
+  --color-ink: oklch(18% 0.015 160); --color-ink-2: oklch(30% 0.025 160);
+  --font-display: "Melodrama", "Didot", "Bodoni MT", ui-serif, serif; --font-body: "Onest", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(3rem, 7.4cqw, 7.5rem); --text-step: clamp(1rem, 1.9cqw, 2.25rem);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gutter: clamp(20px, 4vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-celadon); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ol, ul, figure, address { margin: 0; padding: 0; font-style: normal; }
+ol, ul { list-style: none; }
+h1, h2, .stair li, .ready li, .big { font-family: var(--font-display); font-weight: 600; font-synthesis: none; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; }
+h2 { font-size: var(--text-section); line-height: 1; text-wrap: balance; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+.on-ink { background: var(--color-ink); color: var(--color-celadon); }
+.on-ink :focus-visible { outline-color: var(--color-celadon-pale); }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 34ch; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 0 var(--space-lg); background: var(--color-ink); color: var(--color-celadon-pale); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-ink-2); }
+.btn:active { transform: translateY(1px); }
+.on-ink .btn { background: var(--color-celadon); color: var(--color-ink); }
+.on-ink .btn:hover { background: var(--color-celadon-pale); }
+
+.concept { padding: var(--space-xs) var(--gutter); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 72px; padding-inline: var(--edge); }
+.name { font: 600 1.875rem/1 var(--font-display); }
+.bar nav { display: flex; gap: var(--space-lg); font-weight: 600; }
+.bar nav a { padding-block: var(--space-sm); text-decoration-color: transparent; }
+.bar nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 1px; }
+
+/* the staircase: one photograph cut into seven steps, one party standing on each */
+.hero { position: relative; --rise: clamp(44px, 8.2svh, 76px); height: clamp(600px, calc(100svh - 108px), 860px); }
+.hero-text { position: relative; z-index: 1; padding: var(--space-md) var(--edge) 0; }
+.hero h1 { font-size: clamp(3.5rem, min(8.6cqw, 14.5svh), 9rem); line-height: 0.98; }
+.hero h1 span { display: block; }
+.hero .lead { margin-top: var(--space-lg); max-width: 30ch; }
+.hero .btn { margin-top: var(--space-lg); }
+.stair { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); align-items: end; }
+.stair li { padding: 0 var(--space-xs) calc(var(--rise) * var(--n) + 10px) var(--space-md); font-size: var(--text-step); line-height: 1; white-space: nowrap; }
+.stair-photo { position: absolute; inset: auto 0 -1px; height: calc(var(--rise) * 7); clip-path: polygon(0 85.714%, 14.286% 85.714%, 14.286% 71.429%, 28.571% 71.429%, 28.571% 57.143%, 42.857% 57.143%, 42.857% 42.857%, 57.143% 42.857%, 57.143% 28.571%, 71.429% 28.571%, 71.429% 14.286%, 85.714% 14.286%, 85.714% 0, 100% 0, 100% 100%, 0 100%); }
+.stair-photo img { object-position: var(--focus, 50% 50%); }
+
+.packages { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); padding: var(--space-4xl) 0 0 var(--edge); }
+.packages-text { padding-bottom: var(--space-4xl); }
+.packages .lead { margin-top: var(--space-xl); }
+.packages .btn { margin-top: var(--space-xl); }
+.packages figure { position: relative; min-height: 520px; clip-path: polygon(0 33.3%, 33.3% 33.3%, 33.3% 16.6%, 66.6% 16.6%, 66.6% 0, 100% 0, 100% 100%, 0 100%); }
+.packages img { position: absolute; inset: 0; }
+
+.ready { padding: var(--space-4xl) var(--edge); background: var(--color-celadon-deep); }
+.ready h2 { font: 600 var(--text-lead)/1.4 var(--font-body); letter-spacing: 0; }
+.ready ol { margin-top: var(--space-xl); font-size: clamp(3rem, 8.6cqw, 8.75rem); line-height: 1.04; white-space: nowrap; }
+.ready li:nth-child(2) { padding-left: 1em; }
+.ready li:nth-child(3) { padding-left: 2em; }
+
+.espanol { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: end; gap: var(--space-2xl); padding: var(--space-4xl) var(--edge); }
+.espanol figure { aspect-ratio: 4 / 5; }
+.espanol .big { font-size: clamp(2.75rem, 5.9cqw, 6rem); line-height: 1.02; text-wrap: balance; }
+.espanol .lead { margin-top: var(--space-xl); }
+
+/* three landings down to the door */
+.visit { --col: calc((min(100cqw, var(--container)) - var(--gutter) * 2) / 3); display: grid; grid-template-columns: calc(var(--edge) + var(--col)) var(--col) minmax(0, 1fr); align-items: end; padding-top: var(--space-2xl); }
+.visit > * { min-height: calc(200px + 88px * (3 - var(--i))); padding: var(--space-xl) var(--space-md) var(--space-2xl) var(--space-lg); font-size: var(--text-lead); line-height: 1.4; }
+.visit > :first-child { padding-left: var(--edge); }
+.visit .big { font-size: clamp(2.25rem, 3.9cqw, 3.5rem); line-height: 1.02; }
+.visit .big + p, .visit .big + span { display: block; margin-top: var(--space-md); max-width: 28ch; }
+.visit .keep { white-space: nowrap; }
+.visit .mail { font-size: clamp(1rem, 1.7cqw, 1.625rem); font-weight: 600; overflow-wrap: anywhere; }
+
+footer { padding: var(--space-2xl) var(--edge); font-size: var(--text-sm); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl) var(--space-2xl); }
+footer p { max-width: 52ch; } footer p + p { margin-top: var(--space-sm); }
+footer li + li { margin-top: var(--space-xs); }
+
+@media (max-width: 1020px) {
+  .hero { height: auto; }
+  .hero-text { padding-bottom: var(--space-xl); }
+  .hero h1 { font-size: clamp(3rem, 15cqw, 7rem); }
+  /* on a phone the same seven steps come down instead of across */
+  .stair { position: relative; inset: auto; --h: 60px; grid-template-columns: minmax(0, 1fr); }
+  .stair li { display: flex; align-items: center; height: var(--h); padding: 0 0 0 calc(7% * var(--n) + 14px); font-size: 1.625rem; }
+  .stair-photo { inset: 0; height: auto; clip-path: polygon(0 0, 7% 0, 7% 14.286%, 14% 14.286%, 14% 28.571%, 21% 28.571%, 21% 42.857%, 28% 42.857%, 28% 57.143%, 35% 57.143%, 35% 71.429%, 42% 71.429%, 42% 85.714%, 49% 85.714%, 49% 100%, 0 100%); }
+  .packages { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: var(--space-3xl); }
+  .packages-text { padding: 0 var(--gutter) var(--space-xl) 0; }
+  .packages figure { min-height: min(100cqw, 640px); margin-left: calc(var(--edge) * -1); }
+  .ready { padding-block: var(--space-3xl); }
+  .ready ol { font-size: 12.5cqw; white-space: normal; } .ready li:nth-child(2) { padding-left: 0.7em; } .ready li:nth-child(3) { padding-left: 1.2em; }
+  .espanol { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); padding-block: var(--space-3xl); }
+  .espanol figure { order: 2; aspect-ratio: 1; max-height: 560px; width: 100%; } .espanol .big { font-size: 10.5cqw; }
+  .visit { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
+  .visit > :nth-child(n) { min-height: 0; padding: var(--space-xl) var(--gutter); padding-left: calc(var(--gutter) + 7% * (var(--i) - 1)); }
+  .visit .big { font-size: 11.5cqw; }
+  .visit .mail { font-size: 1.125rem; }
+  footer .cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) { .concept { font-size: 0.8125rem; } .bar { min-height: 56px; } .name { font-size: 1.625rem; white-space: nowrap; } .bar nav { display: none; } .hero .btn { width: 100%; } .packages .btn { width: 100%; } }
+@media (max-width: 350px) { .stair li { font-size: 1.375rem; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept on-ink">Unofficial design concept. Not the official website of Bellissima Event Hall.</p>
+<header class="bar">
+  <div class="name">Bellissima Event Hall</div>
+  <nav aria-label="Page">
+    <a href="#packages">Packages</a>
+    <a href="#visit">Address</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1><span>A party hall on </span><span>Strawberry Road.</span></h1>
+      <p class="lead">Weddings, quinceañeras and family parties in Pasadena, Texas.</p>
+      <a class="btn" href="tel:+18323771881">Call (832) 377-1881</a>
+    </div>
+    <div class="stair">
+      <figure class="stair-photo"><img src="img/stair.jpg" width="1600" height="792" fetchpriority="high" alt="A wall of pink, peach and white roses with green leaves, cut into the shape of seven stairs"></figure>
+      <ul style="display:contents" aria-label="Parties the hall hosts">
+        <li style="--n:1">Baby showers</li>
+        <li style="--n:2">Baptisms</li>
+        <li style="--n:3">Quinceañeras</li>
+        <li style="--n:4">Sweet 16s</li>
+        <li style="--n:5">Graduations</li>
+        <li style="--n:6">Weddings</li>
+        <li style="--n:7">Anniversaries</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="packages on-ink" id="packages">
+    <div class="packages-text">
+      <h2>The packages are all-inclusive.</h2>
+      <p class="lead">Ask what each one covers, and which one fits your party. The hall hosts birthdays and company events too.</p>
+      <a class="btn" href="tel:+18323771881">Ask about packages</a>
+    </div>
+    <figure><img src="img/table.jpg" width="1000" height="1166" loading="lazy" alt="White orchids and peonies down the middle of a table set with silver forks and a pale green napkin"></figure>
+  </section>
+
+  <section class="ready">
+    <h2>Three things to know before you call about dates</h2>
+    <ol>
+      <li>What day,</li>
+      <li>what party,</li>
+      <li>how many guests.</li>
+    </ol>
+  </section>
+
+  <section class="espanol" lang="es">
+    <figure><img src="img/cupcakes.jpg" width="1000" height="1250" loading="lazy" alt="Cupcake con betún blanco y pétalos blancos; detrás, cupcakes con betún azul"></figure>
+    <div>
+      <h2 class="big">Bodas, quinceañeras, bautizos y cumpleaños en Pasadena.</h2>
+      <p class="lead">Llame al <a href="tel:+18323771881">(832) 377-1881</a> para preguntar por fechas y paquetes.</p>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-label="Address and contact">
+    <address class="on-ink" style="--i:1">
+      <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=2224+Strawberry+Rd%2C+Pasadena%2C+TX+77502">2224 <span class="keep">Strawberry Rd</span></a>
+      <span>Pasadena, TX 77502</span>
+    </address>
+    <div class="on-ink" style="--i:2">
+      <a class="big" href="tel:+18323771881">(832) 377-1881</a>
+      <p>Call about open dates, and before you drive over.</p>
+    </div>
+    <div class="on-ink" style="--i:3">
+      <p>Or write to</p>
+      <a class="mail" href="mailto:bellissimaeventhall@gmail.com">bellissimaeventhall@gmail.com</a>
+    </div>
+  </section>
+</main>
+<footer class="on-ink">
+  <div class="cols">
+    <div>
+      <p>Bellissima Event Hall, Pasadena, Texas.</p>
+      <p>Photos are stand-ins, not pictures of this business.</p>
+      <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    </div>
+    <ul aria-label="Photo credits">
+      <li><a href="https://commons.wikimedia.org/wiki/File:Flower_decorations_at_a_wedding_in_India_11.jpg">Flower decorations at a wedding in India 11</a> by Kritzolina, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Legant_table_setting_with_white_floral_centerpiece.jpg">Legant table setting with white floral centerpiece</a> by Bhullargraphic, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Wedding_cupcake_tower_with_floral_decoration.jpg">Wedding cupcake tower with floral decoration</a> by Kristin Ausk, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bay Area Cycling: bike shop in Pasadena, Texas (unofficial concept)</title>
+<meta name="description" content="Unofficial design concept for Bay Area Cycling, a bike shop at 2049 S Richey St in Pasadena, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pathway+Extreme:wdth,wght@75..100,400..800&display=swap">
+<style>
+/* Hallmark · shape: The Road, one surface seen from above · genre: editorial · theme: custom · job: visit · idea: "The page is the road outside the shop, lettered the way roads are, with a bike lane that leads to the phone" · vibe: "asphalt, thermoplastic paint, one mint lane"
+ * paper: oklch(96.5% 0.004 200) · accent: oklch(86% 0.16 164) · display: Pathway Extreme, stretched · body: Pathway Extreme · hero: two words of road lettering beside a full-height bike lane · nav: name and three links on the asphalt · footer: plain notes and photo credits · imagery: photographs · signature: the stretched road lettering and the mint lane
+ * axes: dark/grotesk-heavy/chromatic-green · posture: asphalt and road paint in equal parts, mint once · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: V, asphalt alone goes gloomy; gave half the page to white paint */
+:root {
+  --color-asphalt: oklch(32% 0.008 240); --color-asphalt-deep: oklch(23% 0.008 240);
+  --color-paint: oklch(96.5% 0.004 200); --color-paint-dim: oklch(85% 0.006 220);
+  --color-mint: oklch(86% 0.16 164);
+  --color-ink: oklch(23% 0.008 240); --color-ink-2: oklch(40% 0.01 240);
+  --font-display: "Pathway Extreme", "Arial Narrow", sans-serif; --font-body: "Pathway Extreme", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.5rem);
+  --text-section: clamp(2.25rem, 3.6vw + 0.75rem, 4.25rem);
+  --gutter: clamp(20px, 4vw, 64px); --container: 1440px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --line: clamp(8px, 1cqw, 14px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-asphalt); color: var(--color-paint); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { min-width: 0; overflow-wrap: break-word; }
+h2 { font: 800 var(--text-section)/1.02 var(--font-display); font-stretch: 75%; letter-spacing: -0.015em; text-wrap: balance; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.lead { font-size: var(--text-lead); line-height: 1.4; max-width: 34ch; }
+.light { background: var(--color-paint); color: var(--color-ink); }
+.concept { padding: 8px var(--gutter); background: var(--color-asphalt-deep); font-size: var(--text-sm); line-height: 1.3; text-align: center; }
+/* real road lettering is drawn tall so it reads from a moving seat */
+.paint { display: block; font: 800 1em/0.84 var(--font-display); font-stretch: 75%; letter-spacing: -0.01em; white-space: nowrap; transform: scaleY(var(--tall)); transform-origin: 0 0; }
+
+.road { display: grid; grid-template-columns: minmax(0, 1fr) var(--line) calc(clamp(210px, 24cqw, 340px) + var(--edge)); min-height: min(calc(100svh - 36px), 900px); }
+.road > .car { padding: 0 clamp(20px, 3cqw, 48px) 32px var(--edge); display: flex; flex-direction: column; }
+.road > .edge { background: var(--color-paint); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; min-height: 76px; }
+.name { font: 800 1.5rem/1 var(--font-display); font-stretch: 85%; }
+.links { display: flex; gap: 24px; font-weight: 600; }
+.links a { padding-block: 12px; white-space: nowrap; }
+.road h1 { --tall: 1.72; --fs: min(13.5cqw, 194px); font-size: var(--fs); height: calc(var(--fs) * 1.68 * var(--tall)); margin-top: 12px; }
+.road .lead { margin-top: auto; padding-top: 20px; max-width: 46ch; }
+.lane { background: var(--color-mint); color: var(--color-ink); display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 28px var(--edge) 32px 20px; }
+.lane .btn { padding-inline: 8px; }
+.lane .days { --tall: 1.9; --fs: clamp(4rem, 6.9cqw, 6.25rem); font-size: var(--fs); height: calc(var(--fs) * 2.52 * var(--tall)); }
+.btn { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 20px; background: var(--color-ink); color: var(--color-paint); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-ink-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline-color: var(--color-ink); }
+
+.repair { border-top: var(--line) solid var(--color-paint); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(32px, 6cqw, 96px); padding: clamp(64px, 8cqw, 120px) 0 clamp(64px, 8cqw, 120px) var(--edge); }
+.repair-text { display: flex; flex-direction: column; gap: 24px; }
+.repair figure { flex: 1 1 260px; min-height: 260px; position: relative; margin-top: 16px; }
+.repair figure img { position: absolute; inset: 0; }
+/* a crosswalk: paint and gap in equal measure */
+.walk { display: grid; gap: clamp(28px, 3.6cqw, 56px); }
+.walk li { display: flex; align-items: center; background: var(--color-paint); color: var(--color-ink); padding: clamp(16px, 2.6cqw, 36px) clamp(20px, 3cqw, 48px); font: 800 clamp(2rem, 4.6cqw, 4.5rem)/1 var(--font-display); font-stretch: 75%; letter-spacing: -0.015em; }
+
+.bikes { padding: clamp(64px, 8cqw, 120px) var(--edge) 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 clamp(32px, 5cqw, 80px); }
+.bikes-text { padding-bottom: clamp(64px, 8cqw, 120px); }
+.bikes dl { margin: 32px 0 0; }
+.bikes dt { font-weight: 700; font-size: var(--text-lead); }
+.bikes dd { font-size: 1.125rem; margin: 0 0 20px; max-width: 38ch; color: var(--color-ink-2); }
+.racer { align-self: end; margin-right: calc(-0.5 * var(--edge)); }
+.racer img { height: auto; mix-blend-mode: multiply; }
+
+.gator { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.gator-text { padding: clamp(56px, 7cqw, 104px) clamp(32px, 5cqw, 80px) clamp(56px, 7cqw, 104px) var(--edge); }
+.gator .year { --tall: 1.5; --fs: min(22cqw, 320px); font-size: var(--fs); height: calc(var(--fs) * 0.84 * var(--tall)); }
+.gator h2 { margin-top: 24px; max-width: 16ch; }
+.gator figure { position: relative; min-height: 320px; }
+.gator img { position: absolute; inset: 0; }
+
+.visit { padding: clamp(64px, 8cqw, 120px) var(--edge); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px clamp(32px, 5cqw, 80px); }
+.visit address { font-style: normal; }
+.visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.visit address .lead { margin-top: 16px; }
+.reach { display: grid; gap: 16px; justify-items: start; margin-top: 32px; }
+.mail { font-size: var(--text-lead); font-weight: 600; overflow-wrap: anywhere; }
+.hours { border-spacing: 0; font-size: var(--text-lead); line-height: 1.3; }
+.hours caption { text-align: left; font-weight: 700; padding-bottom: 12px; }
+.hours th { font-weight: 400; text-align: left; padding: 8px 40px 8px 0; }
+.hours td { font-weight: 700; padding: 8px 0; white-space: nowrap; }
+.note { margin-top: 12px; max-width: 34ch; }
+
+footer { background: var(--color-asphalt-deep); padding: 56px var(--edge); font-size: var(--text-sm); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(32px, 5cqw, 80px); }
+footer p + p, footer li + li { margin-top: 12px; }
+footer p { max-width: 54ch; }
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 1100px) { .links { gap: 16px; } }
+@media (max-width: 900px) {
+  .road { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .road > .car { padding: 0 var(--gutter) 24px; }
+  .bar { min-height: 0; padding-block: 12px 4px; }
+  .links { width: 100%; justify-content: space-between; gap: 12px; }
+  .road h1 { --tall: 1.5; --fs: 19.2cqw; margin-top: 16px; }
+  .road .lead { margin-top: 0; }
+  .road > .edge { height: 10px; }
+  .lane { padding: 24px var(--gutter); gap: 20px; }
+  .lane .days { --tall: 1.7; --fs: 11.2cqw; height: calc(var(--fs) * 0.84 * var(--tall)); }
+  .lane .days br { display: none; }
+}
+@media (max-width: 760px) {
+  .road h1 { --tall: 2.15; }
+  .repair, .bikes, .gator, .visit, footer { grid-template-columns: minmax(0, 1fr); }
+  .repair { row-gap: 40px; }
+  .repair-text { padding-right: var(--gutter); }
+  .repair figure { flex-basis: 72cqw; }
+  .bikes-text { padding-bottom: 24px; }
+  .racer { margin-right: 0; }
+  .gator figure { min-height: 75cqw; }
+  .gator .year { --fs: 38cqw; }
+  .reach { justify-items: stretch; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<p class="concept">Unofficial design concept. Not the official website of Bay Area Cycling.</p>
+<main>
+<div class="road">
+  <div class="car">
+    <header class="bar">
+      <div class="name">Bay Area Cycling</div>
+      <nav class="links" aria-label="Page">
+        <a href="#repair">Repairs</a>
+        <a href="#bikes">Bikes</a>
+        <a href="#visit">Hours and address</a>
+      </nav>
+    </header>
+    <h1><span class="paint">PASADENA<br>BIKE SHOP</span></h1>
+    <p class="lead">Bay Area Cycling sells and repairs bikes at 2049 S Richey St in Pasadena, Texas.</p>
+  </div>
+  <div class="edge"></div>
+  <div class="lane">
+    <p class="days"><span class="paint">OPEN<br> SEVEN<br> DAYS</span></p>
+    <a class="btn" href="tel:+17134726651">Call (713) 472-6651</a>
+  </div>
+</div>
+
+<section class="repair" id="repair">
+  <div class="repair-text">
+    <h2>Estimates on repairs are free.</h2>
+    <p class="lead">Bring the bike in, or call first and describe what it is doing.</p>
+    <figure><img src="img/gears.jpg" width="960" height="531" loading="lazy" alt="Close view of a rear bicycle wheel with its gear cluster, derailleur and chain"></figure>
+  </div>
+  <ul class="walk">
+    <li>Tune-ups</li>
+    <li>Drivetrain overhauls</li>
+    <li>Brake overhauls</li>
+    <li>Complete overhauls</li>
+  </ul>
+</section>
+
+<section class="bikes light" id="bikes">
+  <div class="bikes-text">
+    <h2>Mountain, road and family bikes.</h2>
+    <dl>
+      <dt>Trek and SE Bikes</dt><dd>Two of the brands the shop carries.</dd>
+      <dt>Pre-owned bikes and parts</dt><dd>Call to ask what is in the shop today.</dd>
+      <dt>Industrial bikes</dt><dd>For getting around a plant, yard or warehouse.</dd>
+      <dt>Financing</dt><dd>Available. Ask the shop for the terms.</dd>
+    </dl>
+  </div>
+  <figure class="racer"><img src="img/racer.jpg" width="1600" height="924" loading="lazy" alt="An old black road racing bicycle with drop handlebars, seen from the side"></figure>
+</section>
+
+<section class="gator">
+  <div class="gator-text">
+    <p class="year"><span class="paint">1989</span></p>
+    <h2>The first year the shop supported the Baytown Gator Ride.</h2>
+  </div>
+  <figure><img src="img/lane.jpg" width="1280" height="960" loading="lazy" alt="A white cyclist symbol painted on dark asphalt between two lane lines"></figure>
+</section>
+
+<section class="visit light" id="visit">
+  <div>
+    <address>
+      <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=2049+S+Richey+St%2C+Pasadena%2C+TX+77502">2049 S Richey St, Pasadena, TX 77502</a></h2>
+    </address>
+    <div class="reach">
+      <a class="btn" href="tel:+17134726651">Call (713) 472-6651</a>
+      <a class="mail" href="mailto:salespas@bayareacycling.com">salespas@bayareacycling.com</a>
+    </div>
+    <p class="note">Bay Area Cycling has a second store south of Houston. This page is about the Pasadena one.</p>
+  </div>
+  <div>
+    <table class="hours">
+      <caption>Hours</caption>
+      <tr><th scope="row">Monday to Friday</th><td>11 to 7</td></tr>
+      <tr><th scope="row">Saturday</th><td>10 to 5</td></tr>
+      <tr><th scope="row">Sunday</th><td>12 to 5</td></tr>
+    </table>
+    <p class="note">Listings differ, so call to confirm.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div>
+    <p>This page is an unofficial design concept. It is not the official website of Bay Area Cycling.</p>
+    <p>Business details came from public listings in January 2027. Please confirm by phone.</p>
+    <p>Photos are stand-ins, not pictures of this business.</p>
+  </div>
+  <ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Bianchi_impulso_E-allroad_GRX_bike.jpg">Bianchi impulso E-allroad GRX bike</a> by Glory Cycles, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Koersfiets_De_Dion_Bouton,_Hector_Martin,_Criterium_der_Azen,_1925_(R0038_-_collectie_KOERS._Museum_van_de_Wielersport).tif">Koersfiets De Dion Bouton, Hector Martin, 1925</a>, collection of KOERS, Museum van de Wielersport, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, cropped</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:060516bikepaint_(147724623).jpg">060516bikepaint</a> by Dan4th Nicholas, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized</li>
+  </ul>
+</footer>
+</body>
+</html>
