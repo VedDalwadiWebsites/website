@@ -1,10 +1,10 @@
 # website
 
-Front page concepts for thirty-five Houston-area businesses. Open `index.html` to see them all.
+Front page concepts for fifty local businesses. Open `index.html` to see them all.
 
-- **Unofficial.** The businesses did not ask for or approve these pages. Keep the notice bar and the `noindex` tag until a business says yes.
+- **Unofficial.** The businesses did not ask for or approve these pages. Keep the notice (a top bar on older pages, a footer note on newer ones) and the `noindex` tag until a business says yes.
 - **Check the facts first.** Details came from public listings in December 2026 and January 2027. Confirm phone, hours and services with each business.
-- **Photos are stand-ins.** They are openly licensed, and each page credits them in its footer. Keep the credits for as long as you use the photos.
+- **Photos are stand-ins.** On older pages they are openly licensed and credited in the footer. Newer pages use drawn pictures at `img/project-N.jpg`; replace those files with the shop’s own photos. Keep the credits for as long as you use the photos.
 
 | Page | Business |
 |---|---|
@@ -43,3 +43,18 @@ Front page concepts for thirty-five Houston-area businesses. Open `index.html` t
 | [bay-area-cycling](bay-area-cycling/index.html) | Bay Area Cycling |
 | [big-state-feeds](big-state-feeds/index.html) | Big State Feeds |
 | [campo-sheet-metal-works](campo-sheet-metal-works/index.html) | Campo Sheet Metal Works |
+| [awnings-of-tulsa](awnings-of-tulsa/index.html) | Awnings of Tulsa |
+| [initially-yours](initially-yours/index.html) | Initially Yours, Inc. |
+| [del-bosque-natural-stone](del-bosque-natural-stone/index.html) | Del Bosque Natural Stone |
+| [oscars-custom-iron-works](oscars-custom-iron-works/index.html) | Oscar’s Custom Iron Works |
+| [oncken-and-sons-cabinet-shop](oncken-and-sons-cabinet-shop/index.html) | Oncken & Sons Cabinet Shop |
+| [als-upholstery](als-upholstery/index.html) | Al’s Upholstery, Inc. |
+| [trinity-glass](trinity-glass/index.html) | Trinity Glass |
+| [toledo-torch](toledo-torch/index.html) | Toledo Torch |
+| [bepc-powder-coating](bepc-powder-coating/index.html) | BEPC Powder Coating |
+| [mastertech-transmission](mastertech-transmission/index.html) | MasterTech Transmission Inc |
+| [mowertech](mowertech/index.html) | MowerTech LLC |
+| [consistent-c-winds](consistent-c-winds/index.html) | Consistent-C Winds |
+| [summitt-pianos](summitt-pianos/index.html) | Summitt Pianos |
+| [mountain-music-chattanooga](mountain-music-chattanooga/index.html) | Mountain Music |
+| [giant-steps-music](giant-steps-music/index.html) | Giant Steps Music |

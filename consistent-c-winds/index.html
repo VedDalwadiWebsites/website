@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Consistent-C Winds: brass and woodwind repair, Chattanooga, Tennessee</title>
+<meta name="description" content="Brass and woodwind repair on Dayton Blvd in Red Bank, Chattanooga, since 2002. Repairs, adjustments, rentals and loaner horns: (423) 870-3697.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Petrona:wght@600&display=swap">
+<style>
+/* Hallmark · shape: The Open Case, green lining with the instrument lying in it · genre: editorial · theme: custom · job: hire · idea: "The page is an open instrument case: nickel silver parts lie in green plush, and when the horn is out for repair its empty hollows are what is left to look at" · vibe: "emerald plush, nickel silver, quiet and exact"
+ * paper: oklch(31% 0.072 162) · accent: oklch(90% 0.008 145) · display: Petrona 600 · body: Karla · hero: a bell seen from the front, sunk in the lining, with four short lines beside it · nav: name and three links on the left half · footer: one line · imagery: five rendered nickel silver parts · signature: the bell you look into
+ * axes: dark/roman-serif/neutral · posture: drenched (emerald is the lining, nickel is the hardware and the two light sections) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: R, shine on every part could turn to jewelry; kept the metal inside the pictures and the type flat */
+:root {
+  --color-plush: oklch(31% 0.072 162); --color-well: oklch(23% 0.052 163); --color-pit: oklch(15% 0.03 164); --color-pile: oklch(42% 0.085 161);
+  --color-nickel: oklch(90% 0.008 145); --color-nickel-hi: oklch(96% 0.005 145); --color-nickel-lo: oklch(76% 0.012 150); --color-on-plush: oklch(85% 0.022 155);
+  --color-ink: oklch(24% 0.045 163); --color-ink-2: oklch(37% 0.04 160);
+  --font-display: "Petrona", "Iowan Old Style", ui-serif, serif; --font-body: "Karla", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 1rem; --text-md: 1.125rem; --text-lead: clamp(1.25rem, 0.5vw + 1.1rem, 1.5rem); --text-item: clamp(1.5rem, 0.7vw + 1.2rem, 2rem);
+  --text-list: clamp(2rem, 3.3vw + 0.6rem, 3.625rem); --text-section: clamp(2.625rem, 4.2vw + 1rem, 4.875rem);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gap: clamp(32px, 5vw, 88px); --gutter: clamp(20px, 5vw, 80px); --container: 1480px;
+  --edge: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; accent-color: var(--color-plush); }
+body { margin: 0; container-type: inline-size; background: var(--color-plush) url("img/plush.jpg"); color: var(--color-nickel); font: 400 var(--text-md)/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-nickel); color: var(--color-ink); }
+h1, h2, h3, p, ul, dl, dd, figure, address { margin: 0; padding: 0; font-style: normal; }
+ul { list-style: none; }
+h1, h2, h3, .big { font-family: var(--font-display); font-weight: 600; font-synthesis: none; overflow-wrap: break-word; min-width: 0; text-wrap: balance; font-feature-settings: "lnum"; }
+h2 { font-size: var(--text-section); line-height: 1; letter-spacing: -0.025em; }
+h3 { font-size: var(--text-item); line-height: 1.2; letter-spacing: -0.01em; }
+p { text-wrap: pretty; }
+img, svg { display: block; }
+img { width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:not(.btn):hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-nickel-hi); outline-offset: 4px; }
+.in { padding-inline: var(--edge); }
+
+/* the lid is open */
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: min(960px, 100svh); --bell: min(56cqw, 960px, 104svh); }
+.left { padding-left: var(--edge-page); display: flex; flex-direction: column; padding-block: var(--space-lg) var(--space-xl); }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-xl); }
+.name { font-family: var(--font-display); font-weight: 600; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.015em; white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-lg); }
+.top nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+h1 { margin-top: auto; font-size: clamp(3.25rem, min(7.9cqw, 13.2svh), 7.75rem); line-height: 0.92; letter-spacing: -0.035em; color: var(--color-nickel-hi); padding-top: var(--space-lg); }
+.hero .say { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.4; max-width: 32ch; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); margin-top: var(--space-lg); margin-bottom: auto; }
+.tel { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.125rem, 3.1cqw, 2.875rem); line-height: 1.1; letter-spacing: -0.02em; white-space: nowrap; text-decoration-thickness: 2px; text-underline-offset: 0.16em; padding-block: var(--space-xs); color: var(--color-nickel-hi); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding-inline: var(--space-lg); border-radius: 3px; background: var(--color-nickel); color: var(--color-ink); font: 700 1.1875rem/1 var(--font-body); white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-nickel-hi); }
+.btn:active { transform: translateY(1px); }
+.nest { position: absolute; top: 50%; left: 53cqw; width: var(--bell); aspect-ratio: 1; translate: 0 -50%; padding: calc(var(--bell) * 0.03); border-radius: 50%; background: var(--color-pit); box-shadow: inset 0 18px 30px var(--color-pit), 0 3px 1px var(--color-pile), 0 -14px 34px var(--color-well); }
+.nest img { border-radius: 50%; border: clamp(5px, 0.6cqw, 10px) solid var(--color-nickel); background: var(--color-nickel); }
+.stage { overflow: clip; --edge-page: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter))); }
+
+/* what we repair */
+.kinds { background: var(--color-well); padding-block: var(--space-4xl); }
+.kinds h2 { max-width: 14ch; color: var(--color-nickel-hi); }
+.trio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 1fr); column-gap: var(--gap); margin-top: var(--space-2xl); }
+.trio figure { position: relative; min-height: 560px; } .trio img { position: absolute; inset: 0; }
+.trio h3 { color: var(--color-on-plush); margin-bottom: var(--space-md); }
+.trio > div { display: flex; flex-direction: column; } .trio ul { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.trio li { font-family: var(--font-display); font-weight: 600; font-size: var(--text-list); line-height: 1.18; letter-spacing: -0.02em; }
+.trio div:first-child { text-align: right; }
+figure { overflow: hidden; border-radius: 3px; background: var(--color-pit); }
+
+/* the estimate */
+.light { background: var(--color-nickel); color: var(--color-ink); }
+.light :focus-visible { outline-color: var(--color-ink); }
+.light .btn { background: var(--color-plush); color: var(--color-nickel-hi); } .light .btn:hover { background: var(--color-well); }
+.word { padding-block: var(--space-4xl); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); row-gap: var(--space-xl); }
+.word h2 { grid-column: 1 / -1; font-size: clamp(2.875rem, 7.2cqw, 7rem); line-height: 0.96; letter-spacing: -0.035em; }
+.word figure { grid-column: 1 / -1; height: clamp(260px, 42cqw, 620px); } .word img { object-position: 50% 30%; }
+.word p { font-size: var(--text-lead); line-height: 1.45; max-width: 40ch; }
+
+/* the empty case */
+.loan figure { height: clamp(300px, 50cqw, 860px); border-radius: 0; border-bottom: 8px solid var(--color-nickel); }
+.loan .in { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); align-items: start; padding-block: var(--space-3xl) var(--space-4xl); }
+.loan h2 { color: var(--color-nickel-hi); }
+.loan p { font-size: var(--text-lead); line-height: 1.45; max-width: 38ch; } .loan p + p { margin-top: var(--space-md); }
+
+/* quote */
+.quote { padding-block: var(--space-4xl); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); align-items: center; }
+.quote h2 { max-width: 12ch; }
+.need { margin-top: var(--space-2xl); border-top: 2px solid var(--color-ink); }
+.need li { padding-block: var(--space-md); border-bottom: 1px solid var(--color-nickel-lo); font-size: var(--text-item); font-family: var(--font-display); font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+.terms { margin-top: var(--space-lg); color: var(--color-ink-2); max-width: 46ch; }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); margin-top: var(--space-xl); }
+.send a:not(.btn) { font-weight: 700; padding-block: var(--space-sm); }
+.parts { background: none; border-radius: 0; overflow: visible; justify-self: center; width: 100%; max-width: 420px; }
+.parts svg { width: 100%; height: auto; }
+.parts .wood { fill: var(--color-plush); } .parts .ring { fill: var(--color-nickel-lo); stroke: var(--color-ink); stroke-width: 1.5; } .parts .key { fill: var(--color-nickel-hi); stroke: var(--color-ink); stroke-width: 2; }
+.parts .lead { stroke: var(--color-ink); stroke-width: 1.5; } .parts text { font: 700 19px/1 var(--font-body); fill: var(--color-ink); }
+.parts figcaption { margin-top: var(--space-lg); color: var(--color-ink-2); }
+
+/* visit */
+.visit { padding-block: var(--space-4xl) var(--space-3xl); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); row-gap: var(--space-2xl); }
+.visit h2 { color: var(--color-nickel-hi); } .visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; } .visit h2 a:hover { text-decoration-thickness: 6px; } .visit h2 span { white-space: nowrap; }
+.visit figure { grid-column: 2; grid-row: 1 / span 2; position: relative; min-height: 460px; } .visit img { position: absolute; inset: 0; }
+.facts { display: flex; flex-wrap: wrap; gap: var(--space-xl) var(--space-2xl); align-self: end; line-height: 1.5; }
+.facts h3 { margin-bottom: var(--space-sm); }
+.facts table { border-collapse: collapse; font-variant-numeric: tabular-nums; } .facts th { font-weight: 400; text-align: left; padding: 0 var(--space-lg) 0 0; vertical-align: top; } .facts td { padding: 0; }
+.facts p a { display: inline-block; padding-block: var(--space-2xs); }
+footer { background: var(--color-pit); padding-block: var(--space-lg); font-size: var(--text-sm); color: var(--color-on-plush); }
+
+@media (max-width: 1100px) { .top nav { display: none; } }
+@media (max-width: 860px) {
+  .hero { display: block; min-height: 0; --bell: 104cqw; padding-bottom: 0; }
+  .left { padding-block: var(--space-md) 0; padding-right: var(--gutter); }
+  h1 { margin-top: 0; padding-top: var(--space-lg); font-size: clamp(3rem, 15.6cqw, 7.5rem); }
+  .hero .say { margin-top: var(--space-md); }
+  .act { gap: var(--space-xs) var(--space-lg); margin-top: var(--space-md); }
+  .tel { font-size: clamp(1.875rem, 9.6cqw, 3rem); }
+  .nest { position: relative; inset: auto; translate: none; margin: var(--space-xl) 0 var(--space-2xl) 9cqw; }
+  .kinds, .word, .quote, .visit, .loan .in { padding-block: var(--space-3xl); }
+  .trio { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); column-gap: var(--space-lg); margin-top: var(--space-xl); }
+  .trio figure { grid-column: 1 / -1; grid-row: 2; min-height: 0; height: 112cqw; } .trio div:first-child { text-align: left; }
+  .trio > div { display: flex; flex-direction: column; } .trio ul { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.trio li { font-size: clamp(1.625rem, 7.4cqw, 3.5rem); }
+  .loan .in, .quote, .visit, .word { grid-template-columns: minmax(0, 1fr); } .quote { row-gap: var(--space-2xl); } .word, .loan .in { row-gap: var(--space-lg); }
+  .word figure { height: 62cqw; }
+  .visit figure { grid-column: auto; grid-row: auto; min-height: 0; height: 74cqw; }
+  .need { margin-top: var(--space-xl); }
+}
+@media (max-width: 460px) { .send .btn { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="hero">
+    <div class="left">
+      <header class="top">
+        <div class="name">Consistent-C Winds</div>
+        <nav aria-label="Page">
+          <a href="#repairs">Repairs</a>
+          <a href="#loaners">Loaners</a>
+          <a href="#visit">Visit</a>
+        </nav>
+      </header>
+      <h1>Wind instruments are all we repair.</h1>
+      <p class="say">Brass and woodwind, on Dayton Blvd in Red Bank since 2002.</p>
+      <div class="act">
+        <a class="tel" href="tel:+14238703697">(423) 870-3697</a>
+        <a class="btn" href="#quote">Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="nest"><img src="img/project-1.jpg" width="1400" height="1400" fetchpriority="high" alt="Looking straight into a nickel silver bell, bright at the rim and dark at the throat"></div>
+  </div>
+</div>
+
+<main>
+  <section class="kinds in" id="repairs">
+    <h2>If you blow into it, bring it in.</h2>
+    <div class="trio">
+      <div><h3>Woodwind</h3><ul><li>Piccolo</li><li>Flute</li><li>Oboe</li><li>Clarinet</li><li>Bassoon</li><li>Saxophone</li></ul></div>
+      <figure><img src="img/project-2.jpg" width="1200" height="1500" loading="lazy" alt="Four round nickel silver key cups, small to large, on one long rod over green plush"></figure>
+      <div><h3>Brass</h3><ul><li>Trumpet</li><li>Cornet</li><li>French horn</li><li>Trombone</li><li>Euphonium</li><li>Tuba</li></ul></div>
+    </div>
+  </section>
+
+  <section class="word light in">
+    <h2>We call you before we go past the estimate.</h2>
+    <figure><img src="img/project-3.jpg" width="1600" height="1000" loading="lazy" alt="Three nickel silver valves standing in a row, the middle one pressed down"></figure>
+    <p>You get a price first. If the job turns out to need more, you hear from us before we do it.</p>
+    <p>Only a small adjustment? When the schedule allows, we can often do it right away.</p>
+  </section>
+
+  <section class="loan" id="loaners">
+    <figure><img src="img/project-4.jpg" width="1800" height="1000" loading="lazy" alt="Green plush case lining with five empty hollows in the shape of a clarinet’s parts"></figure>
+    <div class="in">
+      <h2>Your horn is here. Keep playing.</h2>
+      <div>
+        <p>Rent a loaner while yours is in the shop, subject to what we have in stock.</p>
+        <p>We rent instruments too, and run a student rental program.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote light in" id="quote">
+    <div>
+      <h2>What to include for a free quote</h2>
+      <ul class="need">
+        <li>The instrument itself, so we can see it</li>
+        <li>What it is, and who made it</li>
+        <li>What is wrong, and where on the horn</li>
+        <li>The day you need it back</li>
+      </ul>
+      <p class="terms">The estimate is free unless the estimate itself takes more than half an hour.</p>
+      <div class="send">
+        <a class="btn" href="tel:+14238703697">Call (423) 870-3697</a>
+        <a href="mailto:shop.ccwinds@gmail.com?subject=Repair%20quote">Email us first</a>
+      </div>
+    </div>
+    <figure class="parts">
+      <svg viewBox="0 0 340 560" role="img" aria-label="Diagram of a clarinet taken apart, with its parts named from top to bottom: mouthpiece, barrel, upper joint, lower joint and bell.">
+        <path class="wood" d="M66 8Q70 2 76 8L90 70H54Z"/><path class="wood" d="M58 76H86V88H58Z"/>
+        <path class="wood" d="M54 102H90L93 124 90 146H54L51 124Z"/><path class="ring" d="M51 98H93V105H51ZM51 143H93V150H51Z"/>
+        <path class="wood" d="M58 164H86V312H58Z"/><path class="ring" d="M54 305H90V313H54Z"/>
+        <path class="wood" d="M56 328H88V456H56Z"/><path class="ring" d="M52 324H92V332H52ZM52 449H92V457H52Z"/>
+        <path class="wood" d="M54 472H90Q92 512 116 544H28Q52 512 54 472Z"/><path class="ring" d="M50 468H94V476H50ZM26 542H118V550H26Z"/>
+        <g class="key"><circle cx="72" cy="186" r="8"/><circle cx="72" cy="212" r="8"/><circle cx="72" cy="246" r="8"/><circle cx="72" cy="272" r="8"/><circle cx="72" cy="352" r="9"/><circle cx="72" cy="378" r="9"/><circle cx="72" cy="404" r="9"/><circle cx="97" cy="232" r="6"/><circle cx="45" cy="420" r="10"/><circle cx="45" cy="392" r="8"/></g>
+        <path class="lead" d="M98 44H176M102 124H176M116 238H176M102 390H176M112 510H176"/>
+        <text x="186" y="50">Mouthpiece</text><text x="186" y="130">Barrel</text><text x="186" y="244">Upper joint</text><text x="186" y="396">Lower joint</text><text x="186" y="516">Bell</text>
+      </svg>
+      <figcaption>On brass, tell us which valve or slide.</figcaption>
+    </figure>
+  </section>
+
+  <section class="visit in" id="visit">
+    <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=3801+Dayton+Blvd%2C+Chattanooga%2C+TN+37415">3801 Dayton Blvd, <span>Chattanooga</span> <span>(Red Bank),</span> <span>TN 37415</span></a></h2>
+    <figure><img src="img/project-5.jpg" width="1400" height="1100" loading="lazy" alt="Nickel silver tuning slides of three sizes lying on green plush"></figure>
+    <div class="facts">
+      <div><h3>Hours</h3>
+        <table>
+          <tr><th scope="row">Tuesday to Friday</th><td>9:30 to 5:30,<br>lunch 1 to 2</td></tr>
+          <tr><th scope="row">Saturday</th><td>10 to 3</td></tr>
+          <tr><th scope="row">Sunday and Monday</th><td>Closed</td></tr>
+        </table>
+      </div>
+      <div><h3>Contact</h3><p><a href="tel:+14238703697">(423) 870-3697</a><br><a href="mailto:shop.ccwinds@gmail.com">shop.ccwinds@gmail.com</a></p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="in"><p>Website preview created for Consistent-C Winds by Ved Dalwadi. Not their official site yet.</p></footer>
+</body>
+</html>

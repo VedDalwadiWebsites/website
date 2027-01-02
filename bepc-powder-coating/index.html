@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BEPC Powder Coating: blasting, burn-off and powder coating, Wichita, Kansas</title>
+<meta name="description" content="Blasting, burn-off and powder coating in southwest Wichita, with a large batch oven and a coating line with a 5-stage wash. Stock and custom colors. Call (316) 942-8870.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&family=Special+Gothic+Condensed+One&display=swap">
+<style>
+/* Hallmark · shape: The Line, parts hanging from an overhead rail · genre: editorial · theme: custom · job: hire · idea: "The page is a job on our line: bare blasted steel everywhere, and one big plate hanging from the rail in fresh color, which the visitor can change" · vibe: "gray grit, wet-looking lime, steel hooks"
+ * paper: oklch(79% 0.006 240) · accent: oklch(85% 0.235 133) · display: Special Gothic Condensed One · body: Special Gothic · hero: headline on a hanging plate · nav: name and four plain links over the rail · footer: one line · imagery: rendered steel, powder, gloss and color chips in four slots · signature: five swatches that recoat the page
+ * axes: mid/gothic-condensed/chromatic-lime · posture: color-block, lime is the coating and only sits on parts, steel is the ground · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: R, every section could hang from a hook; kept to the two coated plates and the wash line */
+/* Hallmark · waive 80 · diagram of one bracket passing through the five washes and into color, labelled as a diagram · the wash line is hard to picture from words */
+/* Hallmark · waive 26b · the five color swatches are always available and no link or button here is ever disabled · every color can be picked at any time to recoat the plate, and a quote is a plain link */
+/* Hallmark · dismissed F4 · one button shape in two inks, because on a coated plate the button has to change with the chosen color */
+:root {
+  --color-steel: oklch(79% 0.006 240); --color-steel-2: oklch(70% 0.008 240); --color-ink: oklch(20% 0.01 250); --color-ink-2: oklch(34% 0.012 250);
+  --color-dark: oklch(24% 0.01 250); --color-ash: oklch(80% 0.008 250); --color-pale: oklch(98.5% 0.003 250); --color-rust: oklch(43% 0.075 45);
+  --color-g1: oklch(47% 0.01 240); --color-g2: oklch(54% 0.01 240); --color-g3: oklch(62% 0.009 240); --color-g4: oklch(71% 0.008 240); --color-g5: oklch(84% 0.005 240);
+  --color-lime: oklch(85% 0.235 133); --color-red: oklch(50% 0.19 27); --color-blue: oklch(45% 0.16 258); --color-white: oklch(96.5% 0.004 240); --color-black: oklch(22% 0.01 250);
+  --color-coat: var(--color-lime); --color-coat-ink: var(--color-ink); --color-shine-lime: oklch(93% 0.15 130); --color-shine-red: oklch(56% 0.19 27); --color-shine-blue: oklch(52% 0.16 258); --color-shine-white: oklch(99.5% 0.001 240); --color-shine-black: oklch(35% 0.012 250); --color-shine: var(--color-shine-lime);
+  --font-display: "Special Gothic Condensed One", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Special Gothic", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 1rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.4375rem); --text-item: clamp(2rem, 1.6vw + 1.4rem, 2.875rem);
+  --text-section: clamp(3.25rem, 5.6vw + 1rem, 6.5rem); --text-hero: clamp(4rem, 14.2cqw, 13.25rem);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 152px;
+  --container: 1440px; --gutter: clamp(16px, 4vw, 64px); --gap: clamp(32px, 6cqw, 96px); --drop: 52px; --hole: 17px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --grit: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .13 0 0 0 0 .14 .9 0 0 0 -.33'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+:root:has(#c-red:checked) { --color-coat: var(--color-red); --color-coat-ink: var(--color-pale); --color-shine: var(--color-shine-red); }
+:root:has(#c-blue:checked) { --color-coat: var(--color-blue); --color-coat-ink: var(--color-pale); --color-shine: var(--color-shine-blue); }
+:root:has(#c-white:checked) { --color-coat: var(--color-white); --color-coat-ink: var(--color-ink); --color-shine: var(--color-shine-white); }
+:root:has(#c-black:checked) { --color-coat: var(--color-black); --color-coat-ink: var(--color-pale); --color-shine: var(--color-shine-black); }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--grit) var(--color-steel); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-ink); color: var(--color-pale); }
+h1, h2, h3, p, ul, dl, dd, figure, fieldset { margin: 0; padding: 0; border: 0; }
+ul { list-style: none; }
+h1, h2, h3, .big { font-family: var(--font-display); font-weight: 400; font-synthesis: none; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 0.92; letter-spacing: -0.012em; }
+h3 { font-size: var(--text-item); line-height: 1; letter-spacing: -0.005em; }
+p { text-wrap: pretty; }
+img, svg { display: block; }
+img { width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.in { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.42; max-width: 36ch; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 72px; }
+.name { font-family: var(--font-display); font-size: 2rem; line-height: 1; white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-xl); }
+.top nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+/* the rail, its hooks and the plates that hang from them */
+.rail { height: 16px; background: var(--color-ink); }
+.hang { position: relative; padding-top: var(--drop); }
+.hook { position: absolute; z-index: 2; top: 0; width: 40px; height: 120px; fill: none; stroke: var(--color-ink); stroke-width: 7; pointer-events: none; }
+.plate { --x1: 12%; --x2: 88%; position: relative; color: var(--color-coat-ink);
+  background: linear-gradient(112deg, transparent 0 69%, var(--color-shine) 69.15% 77%, transparent 77.15% 78.6%, var(--color-shine) 78.75% 80.2%, transparent 80.35%) var(--color-coat);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 64px), calc(100% - 64px) 100%, 0 100%);
+  mask: radial-gradient(circle at var(--x1) 42px, transparent var(--hole), var(--color-ink) calc(var(--hole) + 0.7px)), radial-gradient(circle at var(--x2) 42px, transparent var(--hole), var(--color-ink) calc(var(--hole) + 0.7px)); mask-composite: intersect; }
+.raw { position: absolute; top: var(--drop); bottom: 0; background: var(--grit) var(--color-steel-2); mask: radial-gradient(circle at 60px 42px, transparent var(--hole), var(--color-ink) calc(var(--hole) + 0.7px)); }
+
+.hero { padding-bottom: var(--space-2xl); }
+.hero .plate { --x1: 90px; --x2: calc(100% - 90px); margin-left: var(--edge); width: min(78cqw, 1240px); padding: 76px var(--space-xl) var(--space-xl); }
+.hero .h1 { left: calc(var(--edge) + 70px); } .hero .h2 { left: calc(var(--edge) + min(78cqw, 1240px) - 110px); }
+.hero .raw { left: calc(var(--edge) + min(78cqw, 1240px) + 48px); right: 0; } .hero .h3 { left: calc(var(--edge) + min(78cqw, 1240px) + 88px); }
+h1 { font-size: var(--text-hero); line-height: 0.86; letter-spacing: -0.015em; }
+.try { display: flex; align-items: center; gap: var(--space-md); margin-top: var(--space-lg); }
+.try legend { float: left; font-weight: 600; }
+.try div { display: flex; gap: var(--space-sm); }
+.try label { position: relative; width: 44px; height: 44px; border: 3px solid currentColor; cursor: pointer; }
+.try input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.try label:has(:checked)::after { content: ""; position: absolute; inset: auto -3px -12px; height: 5px; background: currentColor; }
+.try label:has(:focus-visible) { outline: 3px solid currentColor; outline-offset: 3px; }
+.s-lime { background: var(--color-lime); } .s-red { background: var(--color-red); } .s-blue { background: var(--color-blue); } .s-white { background: var(--color-white); } .s-black { background: var(--color-black); }
+.ask { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-lg) var(--space-xl); margin-top: var(--space-xl); }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-xl); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding-inline: var(--space-lg); background: var(--color-ink); color: var(--color-pale); font-weight: 650; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.plate .btn { background: var(--color-coat-ink); color: var(--color-coat); }
+.btn:hover { background: var(--color-ink-2); } .btn:active { background: var(--color-dark); }
+.plate .btn:hover { text-decoration: underline; text-decoration-thickness: 2px; background: var(--color-coat-ink); } .plate .btn:active { transform: translateY(1px); }
+.tel { font-weight: 650; font-size: clamp(1.375rem, 2cqw, 1.75rem); line-height: 1; letter-spacing: -0.015em; white-space: nowrap; padding-block: var(--space-sm); }
+
+/* taking it off */
+.off { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap); align-items: end; padding-block: var(--space-2xl) var(--space-4xl); }
+.off figure { height: clamp(440px, 56cqw, 860px); margin-right: calc(-1 * var(--edge)); }
+.off ul { display: grid; gap: var(--space-xl); margin-top: var(--space-2xl); }
+.off li p { margin-top: var(--space-xs); max-width: 36ch; }
+
+/* the wash line */
+.line { background: var(--color-dark); color: var(--color-pale); }
+.line .wash { width: 100%; height: auto; }
+.line .h { fill: none; stroke: var(--color-ash); stroke-width: 6; } .line .rust { fill: var(--color-rust); }
+.g1 { fill: var(--color-g1); } .g2 { fill: var(--color-g2); } .g3 { fill: var(--color-g3); } .g4 { fill: var(--color-g4); } .g5 { fill: var(--color-g5); } .coated { fill: var(--color-coat); }
+.line .rail { background: var(--color-ash); }
+.stages { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 1fr); column-gap: var(--space-lg); margin-top: var(--space-md); font-weight: 600; }
+.stages p { border-top: 3px solid var(--color-ash); padding-top: var(--space-sm); }
+.ways { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); column-gap: var(--gap); align-items: start; padding-block: var(--space-3xl); }
+.ways h2 { max-width: 9ch; }
+.ways div p { margin-top: var(--space-sm); color: var(--color-ash); }
+
+/* color */
+.color { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); padding-block: var(--space-4xl) var(--space-3xl); }
+.color .chips { height: clamp(440px, 54cqw, 800px); }
+.color .words { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); }
+.color .words figure { flex: 1; min-height: 240px; position: relative; } .color .words img { position: absolute; inset: 0; }
+.color .lead { margin-top: var(--space-lg); }
+
+/* who it is for: the second coated plate */
+.who .plate { --x1: 20%; --x2: 80%; margin-inline: var(--edge); padding: 112px clamp(20px, 5cqw, 80px) var(--space-3xl); }
+.who .h1 { left: calc(var(--edge) + (100cqw - 2 * var(--edge)) * 0.2 - 20px); } .who .h2 { left: calc(var(--edge) + (100cqw - 2 * var(--edge)) * 0.8 - 20px); }
+.big { font-size: clamp(2.875rem, 7.1cqw, 6.75rem); line-height: 0.94; letter-spacing: -0.012em; }
+
+/* quote checklist */
+.quote { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); row-gap: var(--space-2xl); align-items: center; padding-block: var(--space-4xl) var(--space-3xl); }
+.quote h2 { grid-column: 1 / -1; }
+.need { display: grid; gap: var(--space-md); font-size: clamp(1.25rem, 0.8vw + 1rem, 1.625rem); line-height: 1.3; }
+.need li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: var(--space-md); }
+.need svg { margin-top: 0.25em; fill: none; stroke: var(--color-ink); stroke-width: 4; }
+.size svg { width: 100%; height: auto; }
+.size .coated { stroke: var(--color-ink); stroke-width: 3; } .size .bare { fill: var(--color-steel-2); stroke: var(--color-ink); stroke-width: 3; } .size .thin { fill: none; stroke: var(--color-ink); stroke-width: 2; }
+.size text { font: 600 19px/1 var(--font-body); fill: var(--color-ink); }
+.send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); }
+.mail { font-weight: 650; font-size: 1.1875rem; padding-block: var(--space-sm); }
+
+.gloss { height: clamp(260px, 34cqw, 560px); }
+.visit { background: var(--color-dark); color: var(--color-pale); padding-block: var(--space-3xl) var(--space-2xl); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); row-gap: var(--space-xl); align-items: end; }
+.visit dl { display: grid; gap: var(--space-md); font-size: var(--text-lead); }
+.keep { white-space: nowrap; }
+.visit dt { color: var(--color-ash); }
+footer { background: var(--color-dark); color: var(--color-ash); padding-block: 0 var(--space-lg); font-size: var(--text-sm); }
+
+@media (max-width: 1000px) {
+  .top nav { gap: var(--space-lg); }
+  .ask { display: grid; justify-content: start; }
+  .ways { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); align-items: start; } .ways h2 { grid-column: 1 / -1; }
+  .quote { grid-template-columns: minmax(0, 1fr); } .size { max-width: 480px; }
+}
+@media (max-width: 700px) {
+  :root { --drop: 32px; }
+  .top { min-height: 60px; } .top nav { display: none; } .name { font-size: 1.75rem; }
+  .rail { height: 12px; } .hook { height: 100px; }
+  .plate { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 40px), calc(100% - 40px) 100%, 0 100%); }
+  .hero { padding-bottom: var(--space-xl); }
+  .hero .plate { --x1: 46px; --x2: calc(100% - 46px); width: calc(100cqw - 2 * var(--gutter)); padding: 72px 20px var(--space-xl); }
+  .hero .h1 { left: calc(var(--edge) + 26px); } .hero .h2 { left: auto; right: calc(var(--edge) + 26px); } .hero .raw, .hero .h3 { display: none; }
+  /* sized so each half of the headline keeps to one line */
+  h1 { font-size: calc((100cqw - 2 * var(--gutter) - 40px) / 4.4); }
+  .try { display: block; margin-top: var(--space-md); } .try legend { float: none; margin-bottom: var(--space-xs); } .try div { gap: var(--space-xs); } .ask { margin-top: var(--space-xl); }
+  .acts { gap: var(--space-xs) var(--space-md); } .acts .btn { padding-inline: 20px; }
+  .off, .color, .visit { grid-template-columns: minmax(0, 1fr); }
+  .off { row-gap: var(--space-xl); padding-block: var(--space-xl) var(--space-3xl); } .off figure { height: 84cqw; margin-left: calc(-1 * var(--edge)); } .off ul { margin-top: var(--space-xl); }
+  .ways { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-2xl) var(--space-3xl); }
+  .stages { grid-template-columns: minmax(0, 4fr) minmax(0, 1fr); column-gap: var(--space-sm); font-size: var(--text-sm); }
+  .color { row-gap: var(--space-xl); padding-block: var(--space-3xl) var(--space-2xl); } .color .chips { height: 92cqw; } .color .words figure { min-height: 60cqw; }
+  .who .plate { padding-block: 92px var(--space-2xl); }
+  .quote { padding-block: var(--space-3xl) var(--space-2xl); row-gap: var(--space-xl); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .plate .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<header class="top in">
+  <div class="name">BEPC Powder Coating</div>
+  <nav aria-label="Page"><a href="#off">Blasting</a><a href="#line">Coating</a><a href="#color">Color</a><a href="#visit">Visit</a></nav>
+</header>
+<main>
+  <div class="rail"></div>
+  <div class="hang hero">
+    <svg class="hook h1" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 0V92A9 9 0 0 1 4 97"/></svg><svg class="hook h2" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 0V92A9 9 0 0 1 4 97"/></svg><svg class="hook h3" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 0V92A9 9 0 0 1 4 97"/></svg>
+    <div class="plate">
+      <h1>Raw metal in,<br> this color out.</h1>
+      <fieldset class="try"><legend>Recoat it:</legend><div><label class="s-lime"><input type="radio" name="coat" id="c-lime" value="lime" checked><span class="vh">Lime</span></label><label class="s-red"><input type="radio" name="coat" id="c-red" value="red"><span class="vh">Red</span></label><label class="s-blue"><input type="radio" name="coat" id="c-blue" value="blue"><span class="vh">Blue</span></label><label class="s-white"><input type="radio" name="coat" id="c-white" value="white"><span class="vh">White</span></label><label class="s-black"><input type="radio" name="coat" id="c-black" value="black"><span class="vh">Black</span></label></div></fieldset>
+      <div class="ask">
+        <p class="lead">We blast, burn off and powder coat metal parts in southwest Wichita.</p>
+        <div class="acts">
+          <a class="btn" href="#quote">Get a Quote</a>
+          <a class="tel" href="tel:+13169428870">(316) 942-8870</a>
+        </div>
+      </div>
+    </div>
+    <div class="raw"></div>
+  </div>
+
+  <section class="off in" id="off">
+    <div>
+      <h2>First, the old finish comes off</h2>
+      <ul>
+        <li><h3>Blasting</h3><p>Rust, scale and paint, taken down to clean metal the powder can grip.</p></li>
+        <li><h3>Burn-off</h3><p>Old coating cooked off with heat, so the part can be coated again.</p></li>
+      </ul>
+    </div>
+    <figure><img src="img/project-1.jpg" width="1600" height="1000" alt="Gray blasted steel with the last patches of old blue-gray paint and rust still on it"></figure>
+  </section>
+
+  <section class="line" id="line">
+    <div class="rail"></div>
+    <div class="in">
+      <svg class="wash" viewBox="0 0 1400 310" role="img" aria-label="Diagram of one steel bracket going through five washes, a little cleaner each time, and then into color"><g transform="translate(20 0)"><path class="h" d="M70 0V62"/><path class="g1" fill-rule="evenodd" d="M20 44H120L140 64V210H92V300H20ZM70 52A11 11 0 1 0 70.1 52ZM54 238A15 15 0 1 0 54.1 238ZM112 158A12 12 0 1 0 112.1 158Z"/><path class="rust" d="M47 105a4.7 3.3 0 1 0 9.4 0a4.7 3.3 0 1 0 -9.4 0M39 98a4.7 3.3 0 1 0 9.4 0a4.7 3.3 0 1 0 -9.4 0M46 195a4.0 2.8 0 1 0 8.0 0a4.0 2.8 0 1 0 -8.0 0M42 106a3.7 2.6 0 1 0 7.4 0a3.7 2.6 0 1 0 -7.4 0M104 124a4.2 2.9 0 1 0 8.4 0a4.2 2.9 0 1 0 -8.4 0M110 102a5.8 4.1 0 1 0 11.7 0a5.8 4.1 0 1 0 -11.7 0M92 188a3.5 2.4 0 1 0 7.0 0a3.5 2.4 0 1 0 -7.0 0M68 102a7.6 5.3 0 1 0 15.3 0a7.6 5.3 0 1 0 -15.3 0M85 173a3.4 2.4 0 1 0 6.8 0a3.4 2.4 0 1 0 -6.8 0M29 213a4.0 2.8 0 1 0 8.1 0a4.0 2.8 0 1 0 -8.1 0M77 181a4.4 3.1 0 1 0 8.8 0a4.4 3.1 0 1 0 -8.8 0M123 124a4.8 3.3 0 1 0 9.5 0a4.8 3.3 0 1 0 -9.5 0M44 214a4.0 2.8 0 1 0 8.0 0a4.0 2.8 0 1 0 -8.0 0M27 131a6.7 4.7 0 1 0 13.4 0a6.7 4.7 0 1 0 -13.4 0M85 133a4.3 3.0 0 1 0 8.6 0a4.3 3.0 0 1 0 -8.6 0M43 179a2.7 1.9 0 1 0 5.5 0a2.7 1.9 0 1 0 -5.5 0M50 283a6.8 4.7 0 1 0 13.5 0a6.8 4.7 0 1 0 -13.5 0M63 278a5.9 4.1 0 1 0 11.8 0a5.9 4.1 0 1 0 -11.8 0M106 144a3.6 2.5 0 1 0 7.1 0a3.6 2.5 0 1 0 -7.1 0M68 112a4.6 3.2 0 1 0 9.2 0a4.6 3.2 0 1 0 -9.2 0M26 119a6.8 4.8 0 1 0 13.6 0a6.8 4.8 0 1 0 -13.6 0M61 144a3.0 2.1 0 1 0 6.1 0a3.0 2.1 0 1 0 -6.1 0"/><path class="h" d="M70 50V66A7 7 0 0 1 58 70"/></g><g transform="translate(252 0)"><path class="h" d="M70 0V62"/><path class="g2" fill-rule="evenodd" d="M20 44H120L140 64V210H92V300H20ZM70 52A11 11 0 1 0 70.1 52ZM54 238A15 15 0 1 0 54.1 238ZM112 158A12 12 0 1 0 112.1 158Z"/><path class="rust" d="M31 95a3.4 2.4 0 1 0 6.9 0a3.4 2.4 0 1 0 -6.9 0M93 115a2.7 1.9 0 1 0 5.4 0a2.7 1.9 0 1 0 -5.4 0M69 135a8.0 5.6 0 1 0 16.0 0a8.0 5.6 0 1 0 -16.0 0M33 193a6.8 4.7 0 1 0 13.5 0a6.8 4.7 0 1 0 -13.5 0M64 287a5.1 3.6 0 1 0 10.3 0a5.1 3.6 0 1 0 -10.3 0M49 169a2.7 1.9 0 1 0 5.4 0a2.7 1.9 0 1 0 -5.4 0M63 135a7.4 5.2 0 1 0 14.8 0a7.4 5.2 0 1 0 -14.8 0M50 134a3.6 2.6 0 1 0 7.3 0a3.6 2.6 0 1 0 -7.3 0M28 275a5.6 3.9 0 1 0 11.2 0a5.6 3.9 0 1 0 -11.2 0M74 103a3.7 2.6 0 1 0 7.3 0a3.7 2.6 0 1 0 -7.3 0M55 219a6.9 4.8 0 1 0 13.8 0a6.9 4.8 0 1 0 -13.8 0"/><path class="h" d="M70 50V66A7 7 0 0 1 58 70"/></g><g transform="translate(484 0)"><path class="h" d="M70 0V62"/><path class="g3" fill-rule="evenodd" d="M20 44H120L140 64V210H92V300H20ZM70 52A11 11 0 1 0 70.1 52ZM54 238A15 15 0 1 0 54.1 238ZM112 158A12 12 0 1 0 112.1 158Z"/><path class="rust" d="M29 269a3.2 2.2 0 1 0 6.4 0a3.2 2.2 0 1 0 -6.4 0M39 215a5.6 3.9 0 1 0 11.3 0a5.6 3.9 0 1 0 -11.3 0M26 274a2.6 1.8 0 1 0 5.1 0a2.6 1.8 0 1 0 -5.1 0M109 108a7.0 4.9 0 1 0 13.9 0a7.0 4.9 0 1 0 -13.9 0M110 126a6.2 4.3 0 1 0 12.4 0a6.2 4.3 0 1 0 -12.4 0"/><path class="h" d="M70 50V66A7 7 0 0 1 58 70"/></g><g transform="translate(716 0)"><path class="h" d="M70 0V62"/><path class="g4" fill-rule="evenodd" d="M20 44H120L140 64V210H92V300H20ZM70 52A11 11 0 1 0 70.1 52ZM54 238A15 15 0 1 0 54.1 238ZM112 158A12 12 0 1 0 112.1 158Z"/><path class="rust" d="M73 192a2.6 1.9 0 1 0 5.3 0a2.6 1.9 0 1 0 -5.3 0M26 206a5.2 3.6 0 1 0 10.4 0a5.2 3.6 0 1 0 -10.4 0"/><path class="h" d="M70 50V66A7 7 0 0 1 58 70"/></g><g transform="translate(948 0)"><path class="h" d="M70 0V62"/><path class="g5" fill-rule="evenodd" d="M20 44H120L140 64V210H92V300H20ZM70 52A11 11 0 1 0 70.1 52ZM54 238A15 15 0 1 0 54.1 238ZM112 158A12 12 0 1 0 112.1 158Z"/><path class="h" d="M70 50V66A7 7 0 0 1 58 70"/></g><g transform="translate(1180 0)"><path class="h" d="M70 0V62"/><path class="coated" fill-rule="evenodd" d="M20 44H120L140 64V210H92V300H20ZM70 52A11 11 0 1 0 70.1 52ZM54 238A15 15 0 1 0 54.1 238ZM112 158A12 12 0 1 0 112.1 158Z"/><path class="h" d="M70 50V66A7 7 0 0 1 58 70"/></g></svg>
+      <div class="stages"><p>5-stage wash</p><p>Powder</p></div>
+      <div class="ways">
+        <h2>The line for runs, the oven for size</h2>
+        <div><h3>Coating line</h3><p>Parts go through a 5-stage wash on the line before any powder goes on.</p></div>
+        <div><h3>Batch oven</h3><p>A large oven, for big pieces and for jobs done a batch at a time.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="color in" id="color">
+    <figure class="chips"><img src="img/project-4.jpg" width="1200" height="1200" loading="lazy" alt="Glossy color chips fanned out on bare steel, from lime and black through red, blue, white, orange and green"></figure>
+    <div class="words">
+      <div>
+        <h2>Stock, custom or matched</h2>
+        <p class="lead">Pick a stock color, ask for a custom one, or bring the piece you need it to match.</p>
+      </div>
+      <figure><img src="img/project-2.jpg" width="1200" height="1400" loading="lazy" alt="Lime powder sprayed in two passes across gray blasted steel"></figure>
+    </div>
+  </section>
+
+  <div class="rail"></div>
+  <section class="hang who" aria-label="Who we coat for">
+    <svg class="hook h1" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 0V92A9 9 0 0 1 4 97"/></svg><svg class="hook h2" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 0V92A9 9 0 0 1 4 97"/></svg>
+    <div class="plate"><p class="big">We coat parts for aviation, automotive, agriculture, construction and architecture.</p></div>
+  </section>
+
+  <section class="quote in" id="quote">
+    <h2>What to include for a quote</h2>
+    <ul class="need"><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>What the part is, its size and how many</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>Photos</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>What is on it now: paint, rust or old powder</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>The color you want, or a sample to match</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>The date you need it</li></ul>
+    <figure class="size"><svg viewBox="0 0 440 330" role="img" aria-label="Drawing of a metal bracket, half bare and half coated, with its length, height and depth marked">
+      <path class="bare" d="M70 60H220V250H70Z"/><path class="coated" d="M220 60H330V250H220Z"/>
+      <path class="coated" d="M330 60 378 30V220L330 250Z"/><path class="bare" d="M70 60 118 30H268L220 60Z"/><path class="coated" d="M220 60 268 30H378L330 60Z"/>
+      <circle class="bare" cx="112" cy="155" r="17"/><circle class="bare" cx="288" cy="155" r="17"/>
+      <path class="thin" d="M70 268V292M330 268V292M70 280H330M32 60H56M32 250H56M44 60V250M342 262 390 232M336 256 348 268M384 226 396 238"/>
+      <text x="200" y="314" text-anchor="middle">Length</text><text x="28" y="162" text-anchor="middle" transform="rotate(-90 28 155)">Height</text><text x="376" y="270">Depth</text>
+    </svg></figure>
+    <div class="send">
+      <a class="btn" href="tel:+13169428870">Call (316) 942-8870</a>
+      <a class="mail" href="mailto:info@bepcks.com?subject=Powder%20coating%20quote">Email your list and photos</a>
+    </div>
+  </section>
+
+  <figure class="gloss"><img src="img/project-3.jpg" width="1600" height="900" loading="lazy" alt="Curved metal in glossy lime with two bright lines of light running down it"></figure>
+  <section class="visit in" id="visit">
+    <h2>Bring it to South Hoover Road</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=3500+S+Hoover+Rd%2C+Wichita%2C+KS+67215">3500 S Hoover Rd, <span class="keep">Wichita, KS 67215</span></a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+13169428870">(316) 942-8870</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@bepcks.com">info@bepcks.com</a></dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="in"><p>Website preview created for BEPC Powder Coating by Ved Dalwadi. Not their official site yet.</p></footer>
+</body>
+</html>

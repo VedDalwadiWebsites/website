@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Oscar’s Custom Iron Works: gates, spiral stairs and ornamental iron, San Antonio, Texas</title>
+<meta name="description" content="Hand forged gates, spiral staircases, handrails, fencing, doors, balconies and window guards in San Antonio. Three generations of one family since 1981. Call (210) 733-9659.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@500;600&family=Schibsted+Grotesk:wght@400..700&display=swap">
+<style>
+/* Hallmark · shape: Plan View, ironwork seen from straight above · genre: editorial · theme: custom · job: hire · idea: "Every job is drawn the way an ironworker lays it out on the floor, from above: a spiral stair is a wheel of treads, a gate is two swinging arcs, a fence is a row of squares" · vibe: "black bar, cold light, plan drawing"
+ * paper: oklch(95.5% 0.014 228) · accent: none, iron is the color · display: Grenze · body: Schibsted Grotesk · hero: headline left, a spiral stair in plan running off the right edge · nav: name and three plain links · footer: one line · imagery: rendered iron stock in four slots · signature: the stair wheel
+ * axes: light/blackletter-roman/cool · posture: two-tone, near-black iron on ice · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: R, plan symbols could become clip art; kept to the stair, the gate line and the measuring drawing */
+/* Hallmark · waive 80 · plan drawings of a stair, a gate and a fence with real parts, labelled as diagrams · the drawing is how the ironwork is measured */
+/* Hallmark · waive 82 · the squares are fence pickets seen from above, not a count · the gate line needs its fence */
+:root {
+  --color-ice: oklch(95.5% 0.014 228); --color-ice-2: oklch(90% 0.022 228); --color-iron: oklch(20% 0.018 232); --color-iron-2: oklch(38% 0.022 232);
+  --color-steel: oklch(74% 0.03 230); --color-press: oklch(31% 0.022 232); --color-shade: oklch(15% 0.02 232 / 0.5);
+  --color-t0: oklch(20.0% 0.0180 232); --color-t1: oklch(23.9% 0.0190 232); --color-t2: oklch(27.8% 0.0200 232); --color-t3: oklch(31.7% 0.0210 232); --color-t4: oklch(35.6% 0.0220 232); --color-t5: oklch(39.5% 0.0230 232); --color-t6: oklch(43.4% 0.0240 232); --color-t7: oklch(47.3% 0.0250 232); --color-t8: oklch(51.2% 0.0260 232); --color-t9: oklch(55.1% 0.0270 232); --color-t10: oklch(59.0% 0.0280 232); --color-t11: oklch(62.9% 0.0290 232); --color-t12: oklch(66.8% 0.0300 232); --color-t13: oklch(70.7% 0.0310 232); --color-t14: oklch(74.6% 0.0320 232); --color-t15: oklch(78.5% 0.0330 232); --color-t16: oklch(82.4% 0.0340 232);
+  --font-display: "Grenze", ui-serif, serif; --font-body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 1rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.4375rem); --text-item: clamp(1.875rem, 1.4vw + 1.35rem, 2.625rem);
+  --text-section: clamp(3rem, 4.9vw + 1rem, 5.75rem); --text-hero: clamp(3.5rem, 8.7cqw, 8.5rem);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 152px;
+  --container: 1440px; --gutter: clamp(20px, 4vw, 64px); --gap: clamp(32px, 6cqw, 96px);
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-ice); color: var(--color-iron); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-iron); color: var(--color-ice); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, .name { font-family: var(--font-display); font-weight: 600; font-synthesis: none; font-variant-numeric: lining-nums; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 0.95; letter-spacing: -0.02em; }
+h3 { font-size: var(--text-item); line-height: 1.05; letter-spacing: -0.01em; }
+p { text-wrap: pretty; }
+img, svg { display: block; }
+img { width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-iron); outline-offset: 4px; }
+.in { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 36ch; }
+
+/* first screen: the stair wheel runs off the right edge */
+.first { position: relative; overflow: clip; min-height: min(100svh, 920px); display: grid; grid-template-rows: auto 1fr; }
+.top { position: relative; z-index: 1; display: flex; align-items: baseline; gap: var(--space-2xl); padding-block: var(--space-lg); }
+.name { font-size: 1.875rem; line-height: 1; letter-spacing: -0.01em; }
+.top nav { display: flex; gap: var(--space-xl); }
+.top nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.hero { position: relative; z-index: 1; align-self: center; padding-block: var(--space-md) var(--space-2xl); }
+h1 { font-size: var(--text-hero); line-height: 0.86; letter-spacing: -0.03em; }
+.hero .lead { margin-top: var(--space-lg); }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); margin-top: var(--space-xl); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding-inline: var(--space-lg); background: var(--color-iron); color: var(--color-ice); font-weight: 650; font-size: 1.125rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-iron-2); } .btn:active { background: var(--color-press); }
+.tel { font-weight: 650; font-size: clamp(1.375rem, 1.9cqw, 1.75rem); line-height: 1; letter-spacing: -0.02em; white-space: nowrap; padding-block: var(--space-sm); }
+.wheel { position: absolute; width: clamp(680px, 74cqw, 1180px); aspect-ratio: 1; left: 54%; top: 52%; transform: translateY(-50%); }
+.t0 { fill: var(--color-t0); } .t1 { fill: var(--color-t1); } .t2 { fill: var(--color-t2); } .t3 { fill: var(--color-t3); } .t4 { fill: var(--color-t4); } .t5 { fill: var(--color-t5); } .t6 { fill: var(--color-t6); } .t7 { fill: var(--color-t7); } .t8 { fill: var(--color-t8); } .t9 { fill: var(--color-t9); } .t10 { fill: var(--color-t10); } .t11 { fill: var(--color-t11); } .t12 { fill: var(--color-t12); } .t13 { fill: var(--color-t13); } .t14 { fill: var(--color-t14); } .t15 { fill: var(--color-t15); } .t16 { fill: var(--color-t16); }
+.wheel .pole { fill: var(--color-iron); } .wheel .rail { fill: none; stroke: var(--color-iron); stroke-width: 7; } .wheel .bal { fill: var(--color-iron); } .wheel .sh { fill: var(--color-shade); }
+
+/* stairs */
+.stairs { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); align-items: end; }
+.stairs figure { height: clamp(480px, 62cqw, 940px); margin-left: calc(-1 * var(--edge)); }
+.stairs .lead { margin-top: var(--space-lg); }
+.say { padding-block: var(--space-3xl); }
+
+/* gates: two leaves standing open in a fence line, from above */
+.gates { background: var(--color-iron); color: var(--color-ice); padding-bottom: var(--space-4xl); }
+.gates :focus-visible { outline-color: var(--color-ice); }
+.line { width: 100%; height: clamp(220px, 30cqw, 480px); }
+.line .bar { stroke: var(--color-ice); stroke-width: 9; fill: none; } .line .post { fill: var(--color-ice); } .line .swing { stroke: var(--color-steel); stroke-width: 2.5; stroke-dasharray: 11 9; fill: none; }
+.gatetext { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); align-items: end; padding-block: var(--space-xl) var(--space-3xl); }
+.gatetext h2 { max-width: 11ch; }
+.gates figure { height: clamp(320px, 44cqw, 680px); }
+
+/* openings */
+.openings { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); column-gap: var(--gap); align-items: stretch; padding-block: var(--space-4xl) var(--space-3xl); }
+.openings > div { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-2xl); }
+.openings li { padding-block: var(--space-lg); border-top: 9px solid var(--color-iron); }
+.openings li p { margin-top: var(--space-xs); color: var(--color-iron-2); max-width: 40ch; }
+.openings figure { min-height: clamp(480px, 58cqw, 880px); position: relative; }
+.openings img { position: absolute; inset: 0; }
+
+/* the family */
+.family { background: var(--color-ice-2); }
+.family figure { height: clamp(320px, 48cqw, 760px); }
+.family .words { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); align-items: end; padding-block: var(--space-2xl) var(--space-3xl); }
+.family h2 { max-width: 12ch; }
+
+/* quote checklist */
+.quote { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: var(--gap); row-gap: var(--space-2xl); align-items: center; padding-block: var(--space-4xl) var(--space-3xl); }
+.quote h2 { grid-column: 1 / -1; max-width: 13ch; }
+.need { display: grid; gap: var(--space-md); font-size: clamp(1.1875rem, 0.6vw + 1rem, 1.5rem); line-height: 1.35; }
+.need li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: var(--space-md); }
+.need svg { margin-top: 0.28em; fill: none; stroke: var(--color-iron); stroke-width: 3.5; }
+.plan svg { width: 100%; height: auto; }
+.plan .wall, .plan .post { fill: var(--color-iron); } .plan .leaf { stroke: var(--color-iron); stroke-width: 7; } .plan .thin { stroke: var(--color-iron); stroke-width: 1.5; fill: none; } .plan .swing { stroke: var(--color-iron-2); stroke-width: 1.5; stroke-dasharray: 6 5; fill: none; }
+.plan text { font: 600 17px/1 var(--font-body); fill: var(--color-iron); }
+.send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); }
+.mail { font-weight: 650; font-size: 1.1875rem; padding-block: var(--space-sm); }
+
+/* visit */
+.visit { background: var(--color-iron); color: var(--color-ice); padding-block: var(--space-3xl) var(--space-xl); }
+.visit :focus-visible { outline-color: var(--color-ice); }
+.visit h2 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.visit h2 a:hover { text-decoration-thickness: 6px; }
+.visit h2 span { white-space: nowrap; }
+.visit dl { display: flex; flex-wrap: wrap; gap: var(--space-lg) var(--space-3xl); margin-top: var(--space-2xl); font-size: var(--text-lead); }
+.visit dt { color: var(--color-steel); }
+footer { background: var(--color-iron); color: var(--color-steel); padding-block: var(--space-xl) var(--space-lg); font-size: var(--text-sm); }
+
+@media (max-width: 1000px) {
+  .top { gap: var(--space-xl); } .top nav { gap: var(--space-lg); }
+  .hero .lead { max-width: 25ch; }
+  .gatetext, .family .words { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
+  .quote { grid-template-columns: minmax(0, 1fr); } .plan { max-width: 560px; }
+}
+@media (max-width: 700px) {
+  .first { min-height: 0; }
+  .top { padding-block: var(--space-md); } .top nav { display: none; }
+  .name { font-size: 1.625rem; }
+  h1 { font-size: clamp(3.25rem, 16.6cqw, 6.5rem); }
+  .hero { padding-block: var(--space-xs) 84cqw; }
+  .hero .lead { margin-top: var(--space-md); max-width: 36ch; }
+  .acts { gap: var(--space-sm) var(--space-lg); margin-top: var(--space-lg); } .btn { padding-inline: 20px; }
+  .wheel { width: 138cqw; left: 6%; top: auto; bottom: -62cqw; transform: none; }
+  .stairs, .openings { grid-template-columns: minmax(0, 1fr); }
+  .stairs figure { height: 110cqw; margin-right: calc(-1 * var(--edge)); }
+  .say { padding-block: var(--space-xl) var(--space-3xl); }
+  .gates { padding-bottom: var(--space-3xl); } .gates figure { height: 78cqw; } .gatetext { padding-block: var(--space-lg) var(--space-2xl); }
+  .openings { padding-block: var(--space-3xl); row-gap: var(--space-2xl); } .openings figure { min-height: 110cqw; }
+  .family figure { height: 78cqw; }
+  .quote { padding-block: var(--space-3xl) var(--space-2xl); row-gap: var(--space-xl); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+</style>
+</head>
+<body>
+<div class="first">
+  <svg class="wheel" viewBox="-500 -500 1000 1000" aria-hidden="true"><g><path class="t0" d="M-28.2 -53.0L-216.9 -407.9 -24.2 -461.4 -3.1 -59.9Z"/><path class="sh" d="M-15.5 -58.0L-87.8 -443.4 -63.3 -450.6 -8.4 -59.4Z"/><path class="t1" d="M-8.4 -59.4L-64.3 -457.5 135.1 -441.8 17.5 -57.4Z"/><path class="sh" d="M5.2 -59.8L69.1 -446.7 94.6 -445.1 12.5 -58.7Z"/><path class="t2" d="M12.5 -58.7L96.1 -451.9 278.0 -369.0 36.1 -47.9Z"/><path class="sh" d="M25.4 -54.4L217.8 -396.1 241.1 -385.9 31.8 -50.9Z"/><path class="t3" d="M31.8 -50.9L244.8 -391.8 387.5 -251.6 50.3 -32.7Z"/><path class="sh" d="M42.4 -42.4L340.1 -297.7 358.5 -280.1 47.3 -36.9Z"/><path class="t4" d="M47.3 -36.9L364.1 -284.4 450.2 -103.9 58.5 -13.5Z"/><path class="sh" d="M54.4 -25.4L421.4 -163.5 432.7 -140.6 57.1 -18.5Z"/><path class="t5" d="M57.1 -18.5L439.4 -142.8 458.6 56.3 59.6 7.3Z"/><path class="sh" d="M59.8 -5.2L451.9 -9.5 454.7 15.9 60.0 2.1Z"/><path class="t6" d="M60.0 2.1L461.7 16.1 411.6 209.7 53.5 27.2Z"/><path class="sh" d="M58.0 15.5L427.9 145.7 421.9 170.4 55.6 22.5Z"/><path class="t7" d="M55.6 22.5L428.4 173.1 315.1 337.9 40.9 43.9Z"/><path class="sh" d="M49.1 34.4L352.3 283.2 338.1 304.5 44.6 40.1Z"/><path class="t8" d="M44.6 40.1L343.3 309.1 180.5 425.3 23.4 55.2Z"/><path class="sh" d="M34.4 49.1L234.1 386.6 213.6 401.7 28.2 53.0Z"/><path class="t9" d="M28.2 53.0L216.9 407.9 24.2 461.4 3.1 59.9Z"/><path class="sh" d="M15.5 58.0L87.8 443.4 63.3 450.6 8.4 59.4Z"/><path class="t10" d="M8.4 59.4L64.3 457.5 -135.1 441.8 -17.5 57.4Z"/><path class="sh" d="M-5.2 59.8L-69.1 446.7 -94.6 445.1 -12.5 58.7Z"/><path class="t11" d="M-12.5 58.7L-96.1 451.9 -278.0 369.0 -36.1 47.9Z"/><path class="sh" d="M-25.4 54.4L-217.8 396.1 -241.1 385.9 -31.8 50.9Z"/><path class="t12" d="M-31.8 50.9L-244.8 391.8 -387.5 251.6 -50.3 32.7Z"/><path class="sh" d="M-42.4 42.4L-340.1 297.7 -358.5 280.1 -47.3 36.9Z"/><path class="t13" d="M-47.3 36.9L-364.1 284.4 -450.2 103.9 -58.5 13.5Z"/><path class="sh" d="M-54.4 25.4L-421.4 163.5 -432.7 140.6 -57.1 18.5Z"/><path class="t14" d="M-57.1 18.5L-439.4 142.8 -458.6 -56.3 -59.6 -7.3Z"/><path class="sh" d="M-59.8 5.2L-451.9 9.5 -454.7 -15.9 -60.0 -2.1Z"/><path class="t15" d="M-60.0 -2.1L-461.7 -16.1 -411.6 -209.7 -53.5 -27.2Z"/><path class="sh" d="M-58.0 -15.5L-427.9 -145.7 -421.9 -170.4 -55.6 -22.5Z"/><path class="t16" d="M-55.6 -22.5L-428.4 -173.1 -315.1 -337.9 -40.9 -43.9Z"/><path class="bal" transform="rotate(-113.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-103.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-93.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-83.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-73.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-63.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-53.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-43.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-33.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-23.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-13.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(-3.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(7.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(17.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(27.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(37.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(47.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(57.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(67.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(77.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(87.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(97.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(107.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(117.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(127.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(137.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(147.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(157.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(167.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(177.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(187.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(197.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(207.0)" d="M424-9h18v18h-18Z"/><path class="bal" transform="rotate(217.0)" d="M424-9h18v18h-18Z"/></g><path class="rail" d="M-203.3 -382.3A433 433 0 1 1 -295.3 -316.7"/><circle class="pole" r="52"/></svg>
+  <header class="top in">
+    <div class="name">Oscar’s Custom Iron Works</div>
+    <nav aria-label="Page"><a href="#stairs">Stairs</a><a href="#gates">Gates</a><a href="#openings">Doors</a><a href="#visit">Visit</a></nav>
+  </header>
+  <div class="hero in">
+    <h1>Three<br> generations<br> of San Antonio<br> iron.</h1>
+    <p class="lead">We hand forge gates, stairs, railings and fencing for homes and businesses.</p>
+    <div class="acts">
+      <a class="btn" href="#quote">Get a Quote</a>
+      <a class="tel" href="tel:+12107339659">(210) 733-9659</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="stairs in" id="stairs">
+    <figure><img src="img/project-1.jpg" width="1200" height="1440" alt="Four square iron bars twisted along their length, standing side by side against pale blue light"></figure>
+    <div class="say">
+      <h2>Spiral stairs and handrails</h2>
+      <p class="lead">Each staircase is a custom build: the turn, the treads and the rail are made for the room it goes in. We make handrails on their own, too.</p>
+    </div>
+  </section>
+
+  <section class="gates" id="gates">
+    <svg class="line" viewBox="0 0 1440 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plan drawing of a double gate standing open in a fence line, seen from above">
+      <path class="bar" d="M-400 110H430M1010 110H1840"/><path class="post" d="M-391 99h22v22h-22ZM-351 99h22v22h-22ZM-311 99h22v22h-22ZM-271 99h22v22h-22ZM-231 99h22v22h-22ZM-191 99h22v22h-22ZM-151 99h22v22h-22ZM-111 99h22v22h-22ZM-71 99h22v22h-22ZM-31 99h22v22h-22ZM9 99h22v22h-22ZM49 99h22v22h-22ZM89 99h22v22h-22ZM129 99h22v22h-22ZM169 99h22v22h-22ZM209 99h22v22h-22ZM249 99h22v22h-22ZM289 99h22v22h-22ZM329 99h22v22h-22ZM369 99h22v22h-22ZM1049 99h22v22h-22ZM1089 99h22v22h-22ZM1129 99h22v22h-22ZM1169 99h22v22h-22ZM1209 99h22v22h-22ZM1249 99h22v22h-22ZM1289 99h22v22h-22ZM1329 99h22v22h-22ZM1369 99h22v22h-22ZM1409 99h22v22h-22ZM1449 99h22v22h-22ZM1489 99h22v22h-22ZM1529 99h22v22h-22ZM1569 99h22v22h-22ZM1609 99h22v22h-22ZM1649 99h22v22h-22ZM1689 99h22v22h-22ZM1729 99h22v22h-22ZM1769 99h22v22h-22ZM1809 99h22v22h-22ZM414 86h48v48h-48ZM978 86h48v48h-48Z"/>
+      <path class="bar" d="M438 110 562.6 363.6M1002 110 877.4 363.6"/>
+      <path class="swing" d="M720.6 110A282.6 282.6 0 0 1 562.6 363.6M719.4 110A282.6 282.6 0 0 0 877.4 363.6M462 110H978"/>
+    </svg>
+    <div class="in">
+      <div class="gatetext">
+        <h2>Gates, and the fence on both sides</h2>
+        <p class="lead">Open yours by hand, or have us build it with an automatic gate system. Fencing carries the same ironwork along the rest of the line.</p>
+      </div>
+      <figure><img src="img/project-2.jpg" width="1600" height="1000" loading="lazy" alt="A stack of square and round iron bar seen from the cut ends, some bright and some dark"></figure>
+    </div>
+  </section>
+
+  <section class="openings in" id="openings">
+    <div>
+      <h2>Iron for the front of the house</h2>
+      <ul>
+        <li><h3>Doors</h3><p>Made to the size of your doorway.</p></li>
+        <li><h3>Balconies</h3><p>A place to stand, and iron worth looking up at.</p></li>
+        <li><h3>Window guards</h3><p>Bars with a design to them, sized to your window.</p></li>
+      </ul>
+    </div>
+    <figure><img src="img/project-3.jpg" width="1200" height="1500" loading="lazy" alt="Flat iron straps crossed on the diagonal and riveted where they meet"></figure>
+  </section>
+
+  <section class="family">
+    <figure><img src="img/project-4.jpg" width="1600" height="900" loading="lazy" alt="Dark iron plate covered edge to edge in hammer marks"></figure>
+    <div class="words in">
+      <h2>One family at it since 1981</h2>
+      <p class="lead">We make ornamental iron by hand, from our own designs or yours. Don’t see what you need here? Custom builds are half our name.</p>
+    </div>
+  </section>
+
+  <section class="quote in" id="quote">
+    <h2>What to include for a quote</h2>
+    <ul class="need"><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>A photo of the opening, the steps or the fence line</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>Rough measurements: width, height, number of steps</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>The style you want, or a picture of one you like</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>For a gate, whether you want an automatic opener</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>Where it is, and if it is a home or a business</li></ul>
+    <figure class="plan"><svg viewBox="0 0 520 330" role="img" aria-label="Plan drawing of a gate opening from above. Measure the width between the posts, and note which way the gate swings.">
+      <path class="wall" d="M0 92h86v22H0ZM434 92h86v22h-86Z"/><path class="post" d="M86 84h38v38H86ZM396 84h38v38h-38Z"/>
+      <path class="leaf" d="M105 103 174.5 238.4M415 103 345.5 238.4"/><path class="swing" d="M259 103A154 154 0 0 1 174.5 238.4M261 103A154 154 0 0 0 345.5 238.4M124 103H396"/>
+      <path class="thin" d="M124 36V74M396 36V74M124 54H396M132 49 124 54 132 59M388 49 396 54 388 59"/>
+      <text x="260" y="36" text-anchor="middle">Width between posts</text><text x="260" y="290" text-anchor="middle">Which way it swings</text>
+      <path class="thin" d="M260 268V222M254 231 260 221 266 231"/>
+    </svg></figure>
+    <div class="send">
+      <a class="btn" href="tel:+12107339659">Call (210) 733-9659</a>
+      <a class="mail" href="mailto:office@oscarsiron.com?subject=Ironwork%20quote">Email your list and photos</a>
+    </div>
+  </section>
+
+  <section class="visit in" id="visit">
+    <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=220+Blanco+Rd%2C+San+Antonio%2C+TX+78212"><span>220 Blanco Rd,</span> <span>San Antonio,</span> <span>TX 78212</span></a></h2>
+    <dl>
+      <div><dt>Visits</dt><dd>By appointment</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+12107339659">(210) 733-9659</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:office@oscarsiron.com">office@oscarsiron.com</a></dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="in"><p>Website preview created for Oscar’s Custom Iron Works by Ved Dalwadi. Not their official site yet.</p></footer>
+</body>
+</html>

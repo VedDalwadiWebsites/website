@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Toledo Torch: torch and regulator repair, Toledo, Ohio</title>
+<meta name="description" content="Cutting torch, regulator, and MIG and TIG gun repair on N. Summit St. in Toledo, with custom torches built in our own machine shop. Call (419) 729-3312.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;600&display=swap">
+<style>
+/* Hallmark · shape: The Cut, one flame that runs down through the first screen and the plate below it · genre: editorial · theme: custom · job: hire · idea: "Letters cut from steel plate need stencil bridges, so the page is lettered in stencil, and the first section is being cut off the page by a flame that has already passed the headline" · vibe: "charcoal plate, white-hot core, drag lines on the cut"
+ * paper: oklch(23% 0.012 245) · accent: oklch(93% 0.045 212) · display: Saira Stencil One · body: Saira · hero: stencil headline beside a cutting jet that pierces the plate · nav: name and three plain links, left of the jet · footer: one line · imagery: rendered steel and flame in four slots · signature: the jet and the cut plate
+ * axes: dark/display-stencil/cool · posture: full palette (charcoal is the plate, the blue-white core is the light and the reversed sections) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: R, blue light could coat everything; the glow belongs to the one jet, the rest is flat steel or flat ice */
+/* Hallmark · waive 29 · the jet is one drawn cutting flame, no text sits on it · the blue envelope around a white core is what a cutting flame looks like */
+:root {
+  --color-plate: oklch(23% 0.012 245); --color-plate-2: oklch(30% 0.016 245); --color-plate-3: oklch(41% 0.02 245); --color-steel: oklch(72% 0.02 235);
+  --color-core: oklch(93% 0.045 212); --color-core-hot: oklch(98.5% 0.014 210); --color-body: oklch(87% 0.022 225);
+  --color-blue: oklch(70% 0.15 245); --color-blue-deep: oklch(45% 0.15 257); --color-blue-mid: oklch(62% 0.17 250 / 0.6); --color-blue-none: oklch(55% 0.17 255 / 0);
+  --color-ink: oklch(21% 0.018 250); --color-ink-2: oklch(34% 0.025 250); --color-ice-low: oklch(83% 0.055 222);
+  --font-display: "Saira Stencil One", "Arial Narrow", ui-sans-serif, sans-serif; --font-body: "Saira", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 1rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.5vw + 1.05rem, 1.5rem); --text-item: clamp(1.25rem, 0.6vw + 1.05rem, 1.625rem);
+  --text-section: clamp(2.25rem, 4vw + 0.9rem, 4.5rem);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --gap: clamp(40px, 6cqw, 96px); --container: 1440px; --gutter: clamp(20px, 4vw, 64px);
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --jet: calc(var(--edge) + min(9cqw, 118px)); --jet-room: calc(var(--edge) + min(16cqw, 205px)); --plate: clamp(64px, 8cqw, 120px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
+body { margin: 0; container-type: inline-size; background: var(--color-plate); color: var(--color-body); font: 400 var(--text-md)/1.5 var(--font-body); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-blue-deep); color: var(--color-core-hot); }
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, .cutlist, .place { font-family: var(--font-display); font-weight: 400; overflow-wrap: break-word; min-width: 0; color: var(--color-core); text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1; letter-spacing: -0.02em; }
+p { text-wrap: pretty; }
+img, svg { display: block; }
+img { width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-core-hot); outline-offset: 3px; }
+.in { padding-inline: var(--edge); }
+
+/* the plate, part cut */
+.hero { position: relative; overflow-x: clip; }
+.top { display: flex; align-items: center; gap: var(--space-2xl); min-height: 84px; }
+.name { font-family: var(--font-display); font-size: 1.75rem; line-height: 1; color: var(--color-core); white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-xl); }
+.top nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.say { padding-right: var(--jet-room); padding-block: var(--space-xl) var(--space-2xl); }
+h1 { font-size: clamp(3rem, 9.1cqw, 8.5rem); line-height: 0.96; letter-spacing: -0.025em; }
+.say p { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.4; max-width: 44ch; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); margin-top: var(--space-lg); }
+.tel { font-weight: 600; font-size: clamp(1.875rem, 3cqw, 2.75rem); line-height: 1; letter-spacing: -0.02em; color: var(--color-core-hot); white-space: nowrap; text-decoration: none; padding-block: var(--space-sm); }
+.tel:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding-inline: var(--space-lg); background: var(--color-core); color: var(--color-ink); font-weight: 600; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-core-hot); }
+.btn:active { transform: translateY(1px); }
+.face { position: relative; height: var(--plate); background: linear-gradient(var(--color-plate-3), var(--color-plate-2)); border-top: 2px solid var(--color-steel); }
+.face svg { position: absolute; inset: 0 var(--jet) 0 0; width: calc(100% - var(--jet)); height: 100%; }
+.face .base { fill: url(#lit); } .face .drag { stroke: var(--color-plate); fill: none; stroke-width: 3; } .face .glint { stroke: var(--color-steel); fill: none; stroke-width: 1; opacity: 0.55; }
+#lit .a { stop-color: var(--color-plate-3); } #lit .b { stop-color: var(--color-blue-deep); } #lit .c { stop-color: var(--color-blue); } #lit .d { stop-color: var(--color-core-hot); }
+.jet { position: absolute; top: 0; right: var(--jet); width: 0; height: calc(100% + 200px); pointer-events: none; z-index: 1; }
+.jet svg { position: absolute; top: 0; left: 0; width: clamp(150px, 20cqw, 300px); height: auto; transform: translateX(-50%); z-index: 2; }
+.jet .haze { position: absolute; top: clamp(70px, 10cqw, 150px); bottom: 0; left: 0; width: clamp(70px, 11cqw, 170px); transform: translateX(-50%); background: linear-gradient(90deg, var(--color-blue-none), var(--color-blue-mid) 50%, var(--color-blue-none)); -webkit-mask: linear-gradient(transparent, currentColor 14%, currentColor 45%, transparent); mask: linear-gradient(transparent, currentColor 14%, currentColor 45%, transparent); }
+.jet .core { position: absolute; top: clamp(90px, 12cqw, 180px); bottom: 0; left: 0; width: clamp(7px, 0.9cqw, 14px); transform: translateX(-50%); background: linear-gradient(var(--color-core-hot) 60%, var(--color-core) 78%, var(--color-blue-none)); clip-path: polygon(0 0, 100% 0, 66% 100%, 34% 100%); }
+#brass .a { stop-color: var(--color-plate-2); } #brass .b { stop-color: var(--color-steel); } #brass .c { stop-color: var(--color-plate-3); } #brass .d { stop-color: var(--color-plate); }
+.jet .hot { fill: var(--color-core-hot); } .jet .cone { fill: var(--color-blue); } .jet .seam { fill: var(--color-plate); }
+
+/* repairs */
+.fix { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); column-gap: var(--gap); align-items: center; padding-block: var(--space-4xl); }
+.fix figure { height: clamp(400px, 50cqw, 720px); }
+.cutlist { margin-top: var(--space-xl); font-size: clamp(1.625rem, 3.1cqw, 2.875rem); line-height: 1.28; letter-spacing: -0.01em; }
+.fix h2 { max-width: calc(100% - 4cqw); }
+
+/* the lit side */
+.ice { background: var(--color-core); color: var(--color-ink); }
+.ice h2 { color: var(--color-ink); }
+.ice :focus-visible { outline-color: var(--color-ink); }
+.ice .btn { background: var(--color-ink); color: var(--color-core-hot); } .ice .btn:hover { background: var(--color-ink-2); }
+.wait { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 3fr); column-gap: var(--gap); align-items: end; padding-block: var(--space-4xl); }
+.wait h2 { font-size: clamp(2.5rem, 6.1cqw, 6rem); }
+.wait p { font-size: var(--text-lead); line-height: 1.4; margin-bottom: var(--space-lg); }
+
+/* machine shop */
+.shop figure.long { height: clamp(260px, 36cqw, 600px); }
+.build { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); padding-block: var(--space-2xl) var(--space-4xl); align-items: start; }
+.build h2 { font-size: clamp(2.5rem, 5.4cqw, 5.25rem); }
+.build p { font-size: var(--text-lead); line-height: 1.45; max-width: 38ch; margin-top: var(--space-lg); }
+.build figure { height: clamp(360px, 40cqw, 580px); }
+
+/* also here */
+.also { position: relative; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); align-items: stretch; background: var(--color-plate-2); }
+.also figure { margin-left: calc(-1 * var(--edge)); min-height: clamp(380px, 38cqw, 600px); position: relative; } .also img { position: absolute; inset: 0; }
+.also div { align-self: center; padding-block: var(--space-3xl); }
+.also ul { margin-top: var(--space-xl); display: grid; gap: var(--space-md); font-size: var(--text-item); line-height: 1.3; }
+
+/* quote */
+.quote { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); column-gap: var(--gap); row-gap: var(--space-2xl); align-items: center; padding-block: var(--space-4xl); }
+.quote h2 { grid-column: 1 / -1; max-width: 14ch; }
+.need { display: grid; gap: var(--space-lg); font-size: var(--text-item); line-height: 1.3; }
+.need li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: var(--space-md); }
+.need li::before { content: ""; height: 6px; margin-top: 0.55em; background: var(--color-blue-deep); clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%); }
+.draw svg { width: 100%; height: auto; }
+.draw .tube { stroke: var(--color-ink); stroke-width: 9; fill: none; stroke-linejoin: round; } .draw .solid { fill: var(--color-ink); } .draw .grip { fill: var(--color-blue-deep); } .draw .thin { stroke: var(--color-ink); stroke-width: 1.5; fill: none; } .draw .fire { fill: var(--color-blue); } .draw .mid { fill: var(--color-core-hot); }
+.draw text { font: 600 21px/1 var(--font-body); fill: var(--color-ink); }
+.draw figcaption { margin-top: var(--space-md); color: var(--color-ink-2); }
+.send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-lg) var(--space-xl); }
+.send p { font-size: var(--text-lead); line-height: 1.4; max-width: 36ch; margin-right: auto; }
+.mail { font-weight: 600; font-size: 1.1875rem; white-space: nowrap; padding-block: var(--space-sm); }
+
+/* find us */
+.visit { padding-block: var(--space-4xl) var(--space-3xl); }
+.place { margin-top: var(--space-lg); font-style: normal; font-size: clamp(1.75rem, 6.1cqw, 6rem); line-height: 1.05; letter-spacing: -0.02em; }
+.place span { white-space: nowrap; }
+.place a { text-decoration-thickness: 3px; text-underline-offset: 0.14em; }
+.visit h2 { font-size: clamp(1.5rem, 2.4cqw, 2.25rem); letter-spacing: 0; }
+.reach { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-md) var(--space-2xl); margin-top: var(--space-2xl); font-size: clamp(1.25rem, 2.4cqw, 2rem); font-weight: 600; line-height: 1.3; }
+.reach p { font-weight: 400; font-size: var(--text-lead); }
+footer { padding-block: var(--space-lg); border-top: 1px solid var(--color-plate-3); font-size: var(--text-sm); }
+
+@media (max-width: 900px) {
+  .top nav { display: none; }
+  .wait { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); } .wait p { max-width: 36ch; }
+  .quote { grid-template-columns: minmax(0, 1fr); } .draw { max-width: 620px; }
+}
+@media (max-width: 700px) {
+  :root { --jet: 46px; --jet-room: 72px; }
+  .top { min-height: 64px; } .name { font-size: 1.5rem; }
+  .say { padding-block: var(--space-md) var(--space-xl); }
+  h1 { font-size: clamp(2.5rem, 13.6cqw, 5.5rem); line-height: 1; }
+  .say p { margin-top: var(--space-md); } .act { margin-top: var(--space-md); gap: var(--space-sm); flex-direction: column; align-items: flex-start; }
+  .jet { height: calc(100% + 90px); } .jet svg { width: 104px; } .jet .haze { top: 62px; width: 64px; } .jet .core { top: 58px; }
+  .fix, .build, .also { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .fix { padding-block: var(--space-3xl); } .fix figure { height: 92cqw; order: 2; } .cutlist { font-size: 7.4cqw; margin-top: var(--space-lg); }
+  .wait { padding-block: var(--space-3xl); } .wait h2 { font-size: 11.4cqw; }
+  .shop figure.long { height: 62cqw; } .build { padding-block: var(--space-xl) var(--space-3xl); } .build figure { height: 92cqw; }
+  .also figure { margin-inline: calc(-1 * var(--edge)); min-height: 66cqw; } .also div { padding-block: var(--space-md) var(--space-3xl); } .also ul { margin-top: var(--space-lg); }
+  .quote { padding-block: var(--space-3xl); row-gap: var(--space-xl); }
+  .visit { padding-block: var(--space-3xl) var(--space-2xl); } .reach { margin-top: var(--space-xl); flex-direction: column; } .place { font-size: 8.2cqw; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="jet" aria-hidden="true">
+    <div class="haze"></div><div class="core"></div>
+    <svg viewBox="0 0 300 250"><defs><linearGradient id="brass"><stop class="a" offset="0"/><stop class="b" offset=".28"/><stop class="c" offset=".5"/><stop class="d" offset="1"/></linearGradient></defs>
+      <path fill="url(#brass)" d="M108 0H192V46H108Z"/><path class="seam" d="M108 46H192V51H108Z"/><path fill="url(#brass)" d="M100 51H200V84L182 96 172 150H128L118 96 100 84Z"/>
+      <path class="cone" d="M126 150H143L140 232Z M174 150H157L160 232Z"/><path class="hot" d="M130 150H141L139 205Z M170 150H159L161 205Z M145 150H155L153 250H147Z"/></svg>
+  </div>
+  <header class="top in">
+    <div class="name">Toledo Torch</div>
+    <nav aria-label="Page">
+      <a href="#repair">Repairs</a>
+      <a href="#custom">Custom torches</a>
+      <a href="#visit">Find us</a>
+    </nav>
+  </header>
+  <div class="say in">
+    <h1>We repair torches and build custom ones.</h1>
+    <p>Torch and regulator repair in Toledo since 1984, with our own machine shop.</p>
+    <div class="act">
+      <a class="tel" href="tel:+14197293312">(419) 729-3312</a>
+      <a class="btn" href="#quote">Get a Quote</a>
+    </div>
+  </div>
+  <div class="face" aria-hidden="true"><svg><defs>
+    <linearGradient id="lit"><stop class="a" offset=".25"/><stop class="b" offset=".78"/><stop class="c" offset=".96"/><stop class="d" offset="1"/></linearGradient>
+    <pattern id="lines" width="9" height="120" patternUnits="userSpaceOnUse"><path class="drag" d="M12 -4C12 50 9 80 -4 124M21 -4C21 50 18 80 5 124M3 -4C3 50 0 80 -13 124"/><path class="glint" d="M9 -4C9 50 6 80 -7 124M18 -4C18 50 15 80 2 124"/></pattern></defs>
+    <rect class="base" width="100%" height="100%"/><rect fill="url(#lines)" width="100%" height="100%"/></svg></div>
+</div>
+
+<main>
+  <section class="fix in" id="repair">
+    <figure><img src="img/project-1.jpg" width="1400" height="1300" alt="Steel disc seen head on, with a ring of eight blue-white flames around a center hole"></figure>
+    <div>
+      <h2>What we repair</h2>
+      <ul class="cutlist">
+        <li>Cutting torches</li>
+        <li>Regulators</li>
+        <li>Machine torches</li>
+        <li>Flow meters</li>
+        <li>MIG and TIG guns</li>
+        <li>Arc gouging equipment</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ice wait in">
+    <h2>In town? Wait here while we fix it, if the parts are in stock.</h2>
+    <div>
+      <p>Call with the make and model before you drive over.</p>
+      <a class="btn" href="tel:+14197293312">Call the shop</a>
+    </div>
+  </section>
+
+  <section class="shop" id="custom">
+    <figure class="long"><img src="img/project-2.jpg" width="1600" height="720" loading="lazy" alt="Lathe-turned steel with fine rings and bright streaks of light"></figure>
+    <div class="build in">
+      <div>
+        <h2>Custom torches, built in our own machine shop.</h2>
+        <p>Bring us the dimensions or a sketch and we will build the torch. We modify regulators here too.</p>
+      </div>
+      <figure><img src="img/project-3.jpg" width="1200" height="1300" loading="lazy" alt="Close view of diamond knurling on a round steel grip"></figure>
+    </div>
+  </section>
+
+  <section class="also in">
+    <figure><img src="img/project-4.jpg" width="1600" height="1000" loading="lazy" alt="Edge of a flame-cut steel plate, with curved drag lines and blue light along the top"></figure>
+    <div>
+      <h2>Propane, sales and training</h2>
+      <ul>
+        <li>Propane tank filling</li>
+        <li>Torches and regulators for sale</li>
+        <li>Safety training and consulting</li>
+        <li>Maintenance plans</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ice quote in" id="quote">
+    <h2>What to include for a quote</h2>
+    <ul class="need">
+      <li>The make and model of the torch or regulator</li>
+      <li>What it is doing, or not doing</li>
+      <li>The gas you use</li>
+      <li>For custom work, the dimensions or a sketch</li>
+    </ul>
+    <figure class="draw"><svg viewBox="0 0 600 300" role="img" aria-label="Diagram of a cutting torch from the side. Length runs from the hose end to the head, and the head angle is measured between the tubes and the tip.">
+      <path class="thin" d="M40 30V50M520 30V50M40 40H520"/><text x="280" y="24" text-anchor="middle">Length</text>
+      <path class="solid" d="M40 92H66V108H40ZM40 126H66V142H40Z"/><path class="grip" d="M66 84H226L238 96V138L226 150H66Z"/><path class="mid" d="M84 100H210V105H84ZM84 129H210V134H84Z"/>
+      <path class="tube" d="M238 104H484M238 131H484"/><path class="tube" d="M252 104V80H330"/><path class="solid" d="M326 68H340V92H326ZM478 90H520V146H508L500 158H490L478 146Z"/>
+      <path class="solid" d="M486 162H512L506 204H492Z"/><path class="fire" d="M492 207H506L499 286Z"/><path class="mid" d="M496 207H502L499 250Z"/>
+      <path class="thin" d="M420 146A80 80 0 0 0 482 212"/><text x="410" y="222" text-anchor="end">Head angle</text>
+    </svg><figcaption>For a custom torch, a hand sketch with these two marked is a good start.</figcaption></figure>
+    <div class="send">
+      <p>Call us, or email the list with a photo or sketch.</p>
+      <a class="mail" href="mailto:info@toledotorch.com?subject=Torch%20quote">Email your list</a>
+      <a class="btn" href="tel:+14197293312">Call (419) 729-3312</a>
+    </div>
+  </section>
+
+  <section class="visit in" id="visit">
+    <h2>Find us in Point Place</h2>
+    <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=5017+N.+Summit+St.%2C+Toledo%2C+OH+43611"><span>5017 N. Summit St.,</span> <span>Toledo, OH 43611</span></a></address>
+    <div class="reach">
+      <a href="tel:+14197293312">(419) 729-3312</a>
+      <a href="mailto:info@toledotorch.com">info@toledotorch.com</a>
+      <p>At Summit and 117th</p>
+    </div>
+  </section>
+</main>
+
+<footer class="in"><p>Website preview created for Toledo Torch by Ved Dalwadi. Not their official site yet.</p></footer>
+</body>
+</html>

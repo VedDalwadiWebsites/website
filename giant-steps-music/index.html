@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Giant Steps Music: band and orchestra instrument repair, Chattanooga, Tennessee</title>
+<meta name="description" content="Band and orchestra instrument repair on Hixson Pike in Chattanooga, from small adjustments to full overhauls. Free estimates in person. Call (423) 875-4179.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Albert+Sans:wght@500;700&display=swap">
+<style>
+/* Hallmark · shape: The Uniform Front, a buttoned bib over a belt, then the services fastened like frogging · genre: editorial · theme: custom · job: hire · idea: "The first screen is the chest of a marching band jacket: the headline is on the buttoned front, cords run out to the sleeves, the address and hours are on the belt, and the repair list is fastened in the same cord" · vibe: "periwinkle wool, navy facing, tomato braid, silver buttons"
+ * paper: oklch(75% 0.095 281) · accent: oklch(55% 0.195 31) · display: Abril Fatface · body: Albert Sans · hero: centered headline on a tapered navy bib with two columns of buttons · nav: name and three links on the collar · footer: one line · imagery: rendered tubing, pads, strings and braid in four slots · signature: the jacket front and its cords
+ * axes: mid/fat-face/warm · posture: full palette (periwinkle is the cloth, navy is the facing, tomato is the cord) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R3 V5 · weakest: R, a uniform invites trim everywhere; cords appear only where something is fastened, in the hero and the repair list */
+:root {
+  --color-cloth: oklch(75% 0.095 281); --color-cloth-lit: oklch(91% 0.036 281); --color-cloth-low: oklch(66% 0.105 281);
+  --color-navy: oklch(25% 0.1 272); --color-navy-2: oklch(33% 0.115 272); --color-ink: oklch(22% 0.085 272);
+  --color-white: oklch(98% 0.008 281); --color-peri-ink: oklch(87% 0.055 281);
+  --color-tomato: oklch(60% 0.21 31); --color-tomato-deep: oklch(54% 0.19 31); --color-tomato-press: oklch(47% 0.165 31); --color-tomato-dark: oklch(40% 0.14 30);
+  --color-silver: oklch(80% 0.03 281); --color-shade: oklch(18% 0.08 272 / 0.4); --color-shade-none: oklch(18% 0.08 272 / 0);
+  --font-display: "Abril Fatface", "Bodoni 72", ui-serif, serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-sm: 1rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.45vw + 1.05rem, 1.5rem); --text-item: clamp(1.25rem, 0.6vw + 1.05rem, 1.625rem);
+  --text-section: clamp(2.5rem, 4.2vw + 0.9rem, 4.75rem);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 136px;
+  --gap: clamp(40px, 6cqw, 96px); --container: 1440px; --gutter: clamp(20px, 4vw, 64px);
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+  --taper: clamp(20px, 7cqw, 110px); --button: clamp(22px, 2.7cqw, 38px); --cord: clamp(12px, 1.5cqw, 20px);
+  --braid: repeating-linear-gradient(62deg, var(--color-tomato-dark) 0 1.5px, var(--color-tomato) 2.5px 7px) top / 100% 50% no-repeat, repeating-linear-gradient(-62deg, var(--color-tomato-dark) 0 1.5px, var(--color-tomato) 2.5px 7px) bottom / 100% 50% no-repeat;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-cloth); color: var(--color-ink); font: 500 var(--text-md)/1.5 var(--font-body); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-tomato-deep); color: var(--color-white); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, .frogs, .place { font-family: var(--font-display); font-weight: 400; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 1.02; letter-spacing: -0.015em; }
+p { text-wrap: pretty; }
+img, svg { display: block; }
+img { width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+.navy { background: var(--color-navy); color: var(--color-peri-ink); } .navy h2, .navy h3 { color: var(--color-white); }
+.navy :focus-visible, .collar :focus-visible, .bib :focus-visible { outline-color: var(--color-white); }
+.in { padding-inline: var(--edge); }
+
+/* collar */
+.collar { position: relative; z-index: 2; background: var(--color-navy); color: var(--color-white); border-bottom: 6px solid var(--color-tomato); }
+.collar .in { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 72px; }
+.name { font-family: var(--font-display); font-size: 1.75rem; line-height: 1; white-space: nowrap; }
+.collar nav { display: flex; gap: var(--space-xl); }
+.collar nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.collar nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+/* jacket front */
+.chest { overflow-x: clip; }
+.bib { --bib-top: clamp(36px, 4.4cqw, 64px); --bib-side: calc(var(--taper) + var(--button)); --bib-foot: clamp(40px, 4.8cqw, 72px); position: relative; width: min(74cqw, 1180px); margin-inline: auto; padding: var(--bib-top) var(--bib-side) var(--bib-foot); text-align: center; color: var(--color-peri-ink); }
+.bib::before, .bib::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-tomato); clip-path: polygon(0 0, 100% 0, calc(100% - var(--taper)) 100%, var(--taper) 100%); }
+.bib::after { inset: 0 7px; background: var(--color-navy); }
+.chest, .bib { isolation: isolate; }
+h1 { font-size: clamp(3rem, 7.3cqw, 7.5rem); line-height: 0.98; letter-spacing: -0.015em; color: var(--color-white); }
+.bib p { margin: var(--space-lg) auto 0; max-width: 34ch; font-size: var(--text-lead); line-height: 1.4; text-wrap: balance; }
+.act { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-sm) var(--space-xl); margin-top: var(--space-lg); }
+.tel { font-weight: 700; font-size: clamp(1.625rem, 2.6cqw, 2.375rem); line-height: 1; letter-spacing: -0.02em; color: var(--color-white); white-space: nowrap; text-decoration: none; padding-block: var(--space-sm); }
+.tel:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding-inline: var(--space-lg); background: var(--color-tomato-deep); color: var(--color-white); font-weight: 700; font-size: 1.1875rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-tomato-press); }
+.btn:active { transform: translateY(1px); }
+.cord { position: absolute; top: calc(var(--t) * 100%); width: 60cqw; height: var(--cord); background: var(--braid); box-shadow: 0 5px 5px -1px var(--color-shade); }
+.cord.l { right: calc(100% - var(--t) * var(--taper) - var(--button) * 0.95); } .cord.r { left: calc(100% - var(--t) * var(--taper) - var(--button) * 0.95); }
+.cord::after, .frogs i::after { content: ""; position: absolute; top: 50%; width: var(--button); aspect-ratio: 1; transform: translateY(-50%); border-radius: 50%; background: radial-gradient(circle at 36% 30%, var(--color-white) 0 12%, var(--color-silver) 38%, var(--color-cloth-low) 62%, var(--color-navy-2) 100%); box-shadow: 0 0 0 1.5px var(--color-navy), 2px 4px 5px var(--color-shade); }
+.cord.l::after { right: calc(var(--button) * -0.45); } .cord.r::after { left: calc(var(--button) * -0.45); }
+.belt { position: relative; z-index: 2; background: var(--color-white); box-shadow: 0 -7px 10px -4px var(--color-shade), 0 7px 10px -4px var(--color-shade); }
+.belt .in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2xs) var(--space-xl); min-height: 76px; padding-block: var(--space-sm); font-weight: 700; font-size: clamp(1.0625rem, 1.5cqw, 1.3125rem); line-height: 1.35; }
+
+/* repairs, fastened in cord */
+.fix { padding-block: var(--space-4xl); }
+.lead { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); align-items: center; }
+.lead h2 { font-size: clamp(2.75rem, 6.6cqw, 6.5rem); line-height: 0.98; }
+.lead p { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.45; max-width: 38ch; }
+.lead figure { height: clamp(360px, 40cqw, 580px); }
+.frogs { display: grid; justify-items: center; gap: clamp(20px, 2.4cqw, 36px); margin-top: var(--space-3xl); font-size: clamp(1.75rem, 4.3cqw, 4rem); line-height: 1.05; }
+.frogs li { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: calc(var(--button) * 1.1); width: var(--w); text-align: center; }
+.frogs i { position: relative; height: var(--cord); background: var(--braid); box-shadow: 0 5px 5px -1px var(--color-shade); }
+.frogs i:first-child::after { right: calc(var(--button) * -0.5); } .frogs i:last-child::after { left: calc(var(--button) * -0.5); }
+
+/* band and orchestra */
+.years { padding-block: var(--space-4xl); }
+.years > h2 { max-width: 17ch; }
+.pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl); margin-top: var(--space-2xl); }
+.pair figure { height: clamp(320px, 40cqw, 600px); }
+.pair h3 { margin-top: var(--space-md); font-size: clamp(1.625rem, 2.8cqw, 2.625rem); line-height: 1.1; }
+
+/* rent, learn, buy */
+.also { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap); background: var(--color-cloth-lit); }
+.also figure { position: relative; min-height: clamp(420px, 44cqw, 660px); margin-left: calc(-1 * var(--edge)); } .also img { position: absolute; inset: 0; }
+.also div { align-self: center; padding-block: var(--space-3xl); }
+.also ul { margin-top: var(--space-xl); display: grid; gap: var(--space-sm); font-size: var(--text-item); line-height: 1.3; }
+
+/* quote */
+.quote { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); column-gap: var(--gap); row-gap: var(--space-2xl); align-items: center; padding-block: var(--space-4xl); }
+.quote > h2 { max-width: 13ch; }
+.quote > p { font-size: var(--text-lead); line-height: 1.45; max-width: 36ch; align-self: end; }
+.need { display: grid; gap: var(--space-md); font-size: var(--text-item); line-height: 1.3; }
+.need li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: var(--space-md); }
+.need li::before { content: ""; width: 18px; height: 18px; margin-top: 0.34em; border-radius: 50%; background: var(--color-tomato-deep); box-shadow: inset 0 0 0 3px var(--color-tomato-deep), inset 0 0 0 5px var(--color-white); }
+.draw svg { width: 100%; height: auto; }
+.draw .tube { stroke: var(--color-navy); stroke-width: 11; fill: none; stroke-linecap: round; } .draw .solid { fill: var(--color-navy); } .draw .cap { fill: var(--color-white); stroke: var(--color-navy); stroke-width: 4; } .draw .spot { stroke: var(--color-tomato-dark); stroke-width: 3.5; fill: none; } .draw .thin { stroke: var(--color-tomato-dark); stroke-width: 2; fill: none; }
+.draw text { font: 700 22px/1 var(--font-body); fill: var(--color-ink); }
+.draw figcaption { margin-top: var(--space-md); }
+.send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); }
+.link { font-weight: 700; font-size: 1.1875rem; white-space: nowrap; padding-block: var(--space-sm); }
+
+/* visit */
+.visit { padding-block: var(--space-4xl) var(--space-3xl); }
+.visit h2 { font-size: clamp(1.5rem, 2.6cqw, 2.5rem); }
+.place { margin-top: var(--space-md); font-style: normal; font-size: clamp(2rem, 6.3cqw, 6.25rem); line-height: 1.06; letter-spacing: -0.015em; color: var(--color-white); }
+.place span { white-space: nowrap; } .place a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.info { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); column-gap: var(--gap); row-gap: var(--space-xl); margin-top: var(--space-2xl); font-size: var(--text-item); line-height: 1.45; }
+.info dl { display: grid; grid-template-columns: auto auto; justify-content: start; gap: var(--space-2xs) var(--space-xl); }
+.info p { font-weight: 700; color: var(--color-white); overflow-wrap: anywhere; }
+footer { padding-block: var(--space-lg); background: var(--color-navy); color: var(--color-peri-ink); border-top: 1px solid var(--color-navy-2); font-size: var(--text-sm); }
+
+@media (max-width: 900px) {
+  .bib { width: 84cqw; }
+  .quote, .info { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); } .draw { max-width: 620px; }
+}
+@media (max-width: 700px) {
+  .collar nav { display: none; } .collar .in { min-height: 58px; justify-content: center; } .name { font-size: 1.625rem; }
+  .bib { width: calc(100cqw - 20px); --bib-top: var(--space-lg); --bib-side: 38px; --bib-foot: var(--space-xl); }
+  h1 { font-size: clamp(2rem, 12cqw, 5.5rem); } .bib p { margin-top: var(--space-md); } .act { margin-top: var(--space-md); }
+  .belt .in { flex-direction: column; justify-content: center; text-align: center; }
+  .fix, .years, .quote { padding-block: var(--space-3xl); }
+  .lead, .pair, .also { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); } .lead figure { height: 92cqw; }
+  .frogs { margin-top: var(--space-2xl); font-size: 7.6cqw; gap: var(--space-lg); } .frogs li { width: max(var(--w), 84%); }
+  .pair { margin-top: var(--space-xl); } .pair figure { height: 68cqw; }
+  .also figure { margin-inline: calc(-1 * var(--edge)); min-height: 72cqw; } .also div { padding-block: 0 var(--space-3xl); } .also ul { margin-top: var(--space-lg); }
+  .visit { padding-block: var(--space-3xl) var(--space-2xl); } .place { font-size: 8.6cqw; } .info { margin-top: var(--space-xl); } .info dl { column-gap: var(--space-lg); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<header class="collar">
+  <div class="in">
+    <div class="name">Giant Steps Music</div>
+    <nav aria-label="Page">
+      <a href="#repair">Repairs</a>
+      <a href="#store">Rentals and lessons</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="chest">
+    <div class="bib">
+      <i class="cord l" style="--t:.07" aria-hidden="true"></i><i class="cord r" style="--t:.07" aria-hidden="true"></i>
+      <i class="cord l" style="--t:.28" aria-hidden="true"></i><i class="cord r" style="--t:.28" aria-hidden="true"></i>
+      <i class="cord l" style="--t:.49" aria-hidden="true"></i><i class="cord r" style="--t:.49" aria-hidden="true"></i>
+      <i class="cord l" style="--t:.70" aria-hidden="true"></i><i class="cord r" style="--t:.70" aria-hidden="true"></i>
+      <i class="cord l" style="--t:.89" aria-hidden="true"></i><i class="cord r" style="--t:.89" aria-hidden="true"></i>
+      <h1>We repair band and orchestra instruments.</h1>
+      <p>Our repair technicians have over 120 years of combined experience.</p>
+      <div class="act">
+        <a class="tel" href="tel:+14238754179">(423) 875-4179</a>
+        <a class="btn" href="#quote">Get a Free Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="belt"><div class="in"><span>3841 Hixson Pike, Chattanooga</span><span>Weekdays 9 to 5:30, Saturday 10 to 4</span></div></div>
+
+  <section class="fix in" id="repair">
+    <div class="lead">
+      <div>
+        <h2>From a small adjustment to a full overhaul.</h2>
+        <p>Our technicians handle everything in between. When a part needs to be made, we can make it.</p>
+      </div>
+      <figure><img src="img/project-1.jpg" width="1100" height="1200" alt="White and red woodwind key pads with ridged metal centers, laid out on periwinkle cloth from large to small"></figure>
+    </div>
+    <ul class="frogs">
+      <li style="--w:100%"><i></i>Adjustments<i></i></li>
+      <li style="--w:93%"><i></i>Full overhauls<i></i></li>
+      <li style="--w:86%"><i></i>Re-plating<i></i></li>
+      <li style="--w:79%"><i></i>Refurbishing<i></i></li>
+      <li style="--w:72%"><i></i>Custom work<i></i></li>
+      <li style="--w:65%"><i></i>Part fabrication<i></i></li>
+    </ul>
+  </section>
+
+  <section class="years navy in">
+    <h2>Serving our community for nearly 50 years.</h2>
+    <div class="pair">
+      <div>
+        <figure><img src="img/project-2.jpg" width="1600" height="1000" loading="lazy" alt="Silver tubing bent in nested curves, with periwinkle and red reflections"></figure>
+        <h3>Band instruments</h3>
+      </div>
+      <div>
+        <figure><img src="img/project-3.jpg" width="1300" height="1000" loading="lazy" alt="Four wound strings over dark wood, thick to thin, with colored silk at one end"></figure>
+        <h3>Orchestra instruments</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="also in" id="store">
+    <figure><img src="img/project-4.jpg" width="1300" height="1000" loading="lazy" alt="Periwinkle uniform cloth with rows of red, navy and white braid"></figure>
+    <div>
+      <h2>Rent one, buy one, learn to play it.</h2>
+      <ul>
+        <li>Instrument rentals</li>
+        <li>New and used instruments</li>
+        <li>Lessons</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quote in" id="quote">
+    <h2>What to include for a free quote</h2>
+    <p>Estimates are always free, and we do them in person. Bring the instrument to the store and we will look it over.</p>
+    <ul class="need">
+      <li>The instrument itself</li>
+      <li>What is wrong with it</li>
+      <li>Any loose or broken parts</li>
+      <li>The date you need it back</li>
+    </ul>
+    <figure class="draw"><svg viewBox="0 0 620 300" role="img" aria-label="Diagram of a trumpet with two trouble spots circled, one marked dent and one marked sticky valve">
+      <path class="tube" d="M66 120H440M180 190H400"/><path class="tube" d="M180 190A35 35 0 0 1 180 120M400 190A35 35 0 0 0 400 120"/><path class="tube" d="M250 155H352"/>
+      <path class="solid" d="M44 108H66L74 115V125L66 132H44ZM420 114C490 112 540 100 572 56V184C540 140 490 128 420 126Z"/>
+      <path class="cap" d="M254 92H276V216H254ZM290 92H312V216H290ZM326 92H348V216H326Z"/>
+      <path class="solid" d="M262 74H268V92H262ZM298 74H304V92H298ZM334 74H340V92H334ZM254 66H276V74H254ZM290 66H312V74H290ZM326 66H348V74H326Z"/>
+      <circle class="spot" cx="301" cy="76" r="25"/><path class="thin" d="M301 51V34"/><text x="301" y="24" text-anchor="middle">Sticky valve</text>
+      <circle class="spot" cx="428" cy="155" r="25"/><path class="thin" d="M428 180V236"/><text x="428" y="262" text-anchor="middle">Dent</text>
+    </svg><figcaption>Show us the spot that is giving you trouble.</figcaption></figure>
+    <div class="send">
+      <a class="btn" href="tel:+14238754179">Call (423) 875-4179</a>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=3841+Hixson+Pike%2C+Chattanooga%2C+TN+37415">Get directions</a>
+      <a class="link" href="mailto:sales@giantstepsmusic.com?subject=Instrument%20repair">Email a question</a>
+    </div>
+  </section>
+
+  <section class="visit navy in" id="visit">
+    <h2>Bring it in</h2>
+    <address class="place"><a href="https://www.google.com/maps/search/?api=1&amp;query=3841+Hixson+Pike%2C+Chattanooga%2C+TN+37415"><span>3841 Hixson Pike,</span> <span>Chattanooga, TN 37415</span></a></address>
+    <div class="info">
+      <dl><dt>Monday to Friday</dt><dd>9 to 5:30</dd><dt>Saturday</dt><dd>10 to 4</dd><dt>Sunday</dt><dd>Closed</dd></dl>
+      <p><a href="tel:+14238754179">(423) 875-4179</a><br><a href="mailto:sales@giantstepsmusic.com">sales@giantstepsmusic.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="in"><p>Website preview created for Giant Steps Music by Ved Dalwadi. Not their official site yet.</p></footer>
+</body>
+</html>

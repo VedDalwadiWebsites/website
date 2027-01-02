@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Summitt Pianos: piano rebuilding, refinishing, tuning and sales, Chattanooga, Tennessee</title>
+<meta name="description" content="Grand pianos rebuilt and refinished in our own shop on Hixson Pike in Chattanooga. Tuning, regulation, moving, storage, event rentals and sales. Call (423) 499-0600.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau+Office:wght@400..700&display=swap">
+<style>
+/* Hallmark · shape: Lid Up, a grand seen from above · genre: editorial · theme: custom · job: hire · idea: "The first screen is a grand piano with the lid up, seen from above: our name sits on the fallboard where a maker's name goes, the line of red felt runs under it, and the strings shorten along the curve of the case until there is room for the headline" · vibe: "polished black, ivory, one red line"
+ * paper: oklch(95% 0.009 100) · accent: oklch(46% 0.165 22) · display: Ysabeau Office · body: Ysabeau Office · hero: headline in the curve of the case · nav: on the fallboard · footer: one line on the case · imagery: rendered strings, polish, felt and spruce in four slots · signature: the strung case
+ * axes: light/humanist-sans/warm · posture: two-tone with one red line · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: R, the case curve could frame everything; kept to the first and last screens */
+/* Hallmark · waive 80 · plan drawing of a strung grand, a diagram with its real parts in place · the case curve is what holds the headline */
+/* Hallmark · waive 82 · the lines are strings of different length and thickness, not a count · without strings the case is a blob */
+:root {
+  --color-ivory: oklch(95% 0.009 100); --color-ivory-2: oklch(89% 0.013 98); --color-ebony: oklch(16% 0.008 300); --color-ebony-2: oklch(39% 0.012 300);
+  --color-gloss: oklch(29% 0.01 300); --color-felt: oklch(46% 0.165 22); --color-felt-deep: oklch(39% 0.145 22); --color-felt-press: oklch(33% 0.12 22);
+  --color-wire: oklch(80% 0.01 260); --color-copper: oklch(66% 0.095 48); --color-ash: oklch(76% 0.01 100);
+  --font-display: "Ysabeau Office", "Gill Sans", ui-sans-serif, sans-serif; --font-body: "Ysabeau Office", "Gill Sans", ui-sans-serif, sans-serif;
+  --text-sm: 1.0625rem; --text-md: 1.25rem; --text-lead: clamp(1.3125rem, 0.6vw + 1.1rem, 1.625rem); --text-item: clamp(1.75rem, 1.3vw + 1.25rem, 2.5rem);
+  --text-section: clamp(2.875rem, 4.4vw + 1rem, 5.25rem); --text-hero: clamp(3.25rem, 7.4cqw, 7rem);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 104px; --space-4xl: 160px;
+  --container: 1440px; --gutter: clamp(20px, 4vw, 64px); --gap: clamp(32px, 7cqw, 112px); --felt: 13px;
+  --edge: max(var(--gutter), calc((100cqw - var(--container)) / 2 + var(--gutter)));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; container-type: inline-size; background: var(--color-ivory); color: var(--color-ebony); font: 450 var(--text-md)/1.45 var(--font-body); font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-felt); color: var(--color-ivory); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; font-synthesis: none; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); line-height: 0.98; letter-spacing: -0.03em; }
+h3 { font-size: var(--text-item); line-height: 1.1; letter-spacing: -0.015em; }
+p { text-wrap: pretty; }
+img, svg { display: block; }
+img { width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--color-felt); outline-offset: 4px; }
+.in { padding-inline: var(--edge); }
+.lead { font-size: var(--text-lead); line-height: 1.38; max-width: 34ch; }
+
+/* fallboard: the name where a maker's name goes, then the line of red felt */
+.top { background: var(--color-ebony); color: var(--color-ivory); display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 84px; }
+.name { font-family: var(--font-display); font-weight: 600; font-size: 2rem; line-height: 1; letter-spacing: -0.015em; white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-xl); }
+.top nav a { padding-block: var(--space-sm); white-space: nowrap; text-decoration-color: transparent; }
+.top nav a:hover { text-decoration-color: currentColor; text-decoration-thickness: 1.5px; }
+.dark :focus-visible, .top :focus-visible { outline-color: var(--color-ivory); }
+.felt { height: var(--felt); background: var(--color-felt); }
+
+/* the case, lid up */
+.hero { position: relative; height: clamp(600px, calc(100svh - 97px), 860px); display: flex; align-items: flex-end; padding-block: 0 var(--space-xl); }
+.case { position: absolute; inset: 0; width: 100%; height: 100%; }
+.case .body { fill: var(--color-ebony); } .case path { vector-effect: non-scaling-stroke; }
+.case .plain { stroke: var(--color-wire); } .case .bass { stroke: var(--color-copper); } .case .under { stroke: var(--color-ebony); }
+.hero > div { position: relative; }
+h1 { font-size: var(--text-hero); line-height: 0.92; letter-spacing: -0.04em; }
+.hero .lead { margin-top: var(--space-lg); max-width: none; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-xl); margin-top: var(--space-lg); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding-inline: var(--space-lg); background: var(--color-felt); color: var(--color-ivory); font-weight: 650; font-size: 1.3125rem; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color 120ms linear; }
+.btn:hover { background: var(--color-felt-deep); } .btn:active { background: var(--color-felt-press); }
+.tel { font-weight: 650; font-size: clamp(1.5625rem, 2.1cqw, 1.9375rem); line-height: 1; letter-spacing: -0.015em; white-space: nowrap; padding-block: var(--space-sm); }
+
+/* rebuilding and refinishing */
+.work { padding-block: var(--space-4xl); }
+.work h2 { max-width: 15ch; }
+.bench { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); margin-top: var(--space-2xl); }
+.bench > div + div { margin-top: clamp(48px, 12cqw, 180px); }
+.bench .wide { height: clamp(340px, 42cqw, 640px); } .bench .tall { height: clamp(400px, 48cqw, 740px); }
+.bench h3 { margin-top: var(--space-lg); }
+.bench p { margin-top: var(--space-xs); max-width: 38ch; }
+
+/* tuning: one string, sounding whole and in halves, thirds and quarters */
+.tuning { background: var(--color-ebony); color: var(--color-ivory); padding-block: var(--space-3xl) var(--space-3xl); }
+.tuning svg { width: 100%; height: clamp(190px, 27cqw, 440px); }
+.tuning path { fill: none; stroke: var(--color-ivory); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.tuning .w2 { stroke: var(--color-wire); stroke-width: 1.8; } .tuning .w3 { stroke: var(--color-copper); stroke-width: 1.8; } .tuning .w4 { stroke: var(--color-copper); stroke-width: 1.2; }
+.two { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); row-gap: var(--space-lg); align-items: end; }
+.tuning .two { padding-bottom: var(--space-2xl); }
+.tuning h2 { max-width: 11ch; }
+
+/* moving, renting, buying */
+.more { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap); align-items: center; }
+.more figure { height: 100%; min-height: clamp(520px, 62cqw, 940px); margin-left: calc(-1 * var(--edge)); position: relative; }
+.more img { position: absolute; inset: 0; }
+.more > div { padding-block: var(--space-3xl); }
+.more ul { margin-top: var(--space-2xl); display: grid; gap: var(--space-xl); }
+.more li p { margin-top: var(--space-2xs); max-width: 40ch; }
+
+/* quote checklist */
+.quote { background: var(--color-ivory-2); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gap); row-gap: var(--space-2xl); align-items: start; padding-block: var(--space-3xl); }
+.quote > div { display: grid; gap: var(--space-2xl); }
+.need { display: grid; gap: var(--space-md); font-size: clamp(1.375rem, 0.8vw + 1.1rem, 1.75rem); line-height: 1.25; }
+.need li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: var(--space-md); }
+.need svg { margin-top: 0.22em; fill: none; stroke: var(--color-felt); stroke-width: 3; }
+.find svg { width: 100%; height: auto; }
+.find .body { fill: var(--color-ebony); } .find .red { fill: var(--color-felt); } .find .keys { fill: var(--color-ivory); stroke: var(--color-ebony); stroke-width: 3; }
+.find .spot { fill: none; stroke: var(--color-ivory); stroke-width: 2.5; } .find .wire { stroke: var(--color-wire); stroke-width: 1.2; } .find text { font: 600 20px/1 var(--font-body); fill: var(--color-ebony); } .find .lead-line { fill: none; stroke: var(--color-ebony); stroke-width: 2; }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); }
+.mail { font-weight: 650; font-size: 1.3125rem; padding-block: var(--space-sm); }
+
+/* visit: the same case from the other side */
+.grain { height: clamp(220px, 30cqw, 480px); }
+.visit { position: relative; padding-block: var(--space-3xl) 0; min-height: clamp(640px, 68cqw, 980px); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap); }
+.visit .case { transform: rotate(180deg); top: auto; height: 82%; }
+.visit > div { position: relative; grid-column: 2; }
+.visit dl { margin-top: var(--space-xl); display: grid; grid-template-columns: auto auto; justify-content: start; gap: var(--space-lg) var(--space-2xl); font-size: var(--text-lead); line-height: 1.38; }
+.visit dt { font-weight: 650; }
+footer { background: var(--color-ebony); color: var(--color-ash); padding-block: var(--space-lg); font-size: var(--text-sm); }
+
+@media (max-width: 1000px) {
+  .top nav { gap: var(--space-lg); }
+  .quote, .two { grid-template-columns: minmax(0, 1fr); } .find { max-width: 460px; }
+  .visit { grid-template-columns: minmax(0, 1fr); --case: clamp(300px, 48cqw, 480px); padding-block: var(--space-2xl) calc(var(--case) + var(--space-md)); min-height: 0; } .visit > div { grid-column: 1; }
+  .visit .case { height: var(--case); }
+  /* fewer, finer strings when the case is narrow */
+  .plain path { stroke-width: 1.5; } .bass path { stroke-width: 3; } .plain path:nth-child(even), .bass path:nth-child(3n) { display: none; }
+}
+@media (max-width: 700px) {
+  .top { min-height: 64px; } .top nav { display: none; } .name { font-size: 1.75rem; }
+  .hero { height: auto; padding-top: 304px; padding-bottom: var(--space-2xl); }
+  .hero .case { height: 322px; }
+  .plain path { stroke-width: 1.1; } .bass path { stroke-width: 2.4; } .plain path:nth-child(4n + 1), .bass path:nth-child(n) { display: none; } .bass path:nth-child(odd) { display: inline; }
+  h1 { font-size: clamp(3rem, 15.4cqw, 6rem); }
+  .hero .lead { margin-top: var(--space-md); } .acts { gap: var(--space-sm) var(--space-lg); } .btn { padding-inline: 20px; }
+  .work { padding-block: var(--space-2xl) var(--space-3xl); }
+  .bench, .more { grid-template-columns: minmax(0, 1fr); } .bench { margin-top: var(--space-xl); }
+  .bench .wide { height: 76cqw; } .bench .tall { height: 110cqw; } .bench > div + div { margin-top: var(--space-2xl); }
+  .tuning { padding-block: var(--space-2xl); } .tuning .two { padding-bottom: var(--space-xl); }
+  .more figure { min-height: 0; height: 84cqw; margin-right: calc(-1 * var(--edge)); } .more > div { padding-block: var(--space-2xl) var(--space-3xl); } .more ul { margin-top: var(--space-xl); }
+  .quote { padding-block: var(--space-2xl) var(--space-3xl); } .quote > div { gap: var(--space-xl); }
+  .visit dl { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+</style>
+</head>
+<body>
+<header class="top in">
+  <div class="name">Summitt Pianos</div>
+  <nav aria-label="Page"><a href="#rebuilding">Rebuilding</a><a href="#tuning">Tuning</a><a href="#more">Moving and rentals</a><a href="#visit">Visit</a></nav>
+</header>
+<div class="felt"></div>
+<main>
+  <div class="hero in">
+    <svg class="case" viewBox="0 0 1440 760" preserveAspectRatio="none" aria-hidden="true"><path class="body" d="M0 0H1440V720H1230C1060 720 1010 600 930 470C850 340 700 215 430 190C250 174 120 170 0 170Z"/><g class="plain"><path d="M26 0 37.1 131" stroke-width="1.0"/><path d="M43 0 54.3 131" stroke-width="1.0"/><path d="M60 0 71.5 131" stroke-width="1.1"/><path d="M78 0 88.8 132" stroke-width="1.1"/><path d="M95 0 106.0 132" stroke-width="1.1"/><path d="M112 0 123.3 133" stroke-width="1.2"/><path d="M129 0 140.5 133" stroke-width="1.2"/><path d="M146 0 157.8 134" stroke-width="1.2"/><path d="M164 0 175.1 135" stroke-width="1.2"/><path d="M181 0 192.3 135" stroke-width="1.3"/><path d="M198 0 209.6 136" stroke-width="1.3"/><path d="M215 0 226.8 137" stroke-width="1.3"/><path d="M232 0 244.1 138" stroke-width="1.4"/><path d="M250 0 261.4 139" stroke-width="1.4"/><path d="M267 0 278.7 140" stroke-width="1.4"/><path d="M284 0 296.1 142" stroke-width="1.5"/><path d="M301 0 313.4 143" stroke-width="1.5"/><path d="M318 0 330.6 144" stroke-width="1.5"/><path d="M336 0 347.9 145" stroke-width="1.5"/><path d="M353 0 365.3 147" stroke-width="1.6"/><path d="M370 0 382.6 148" stroke-width="1.6"/><path d="M387 0 399.9 150" stroke-width="1.6"/><path d="M404 0 417.2 151" stroke-width="1.7"/><path d="M422 0 434.6 153" stroke-width="1.7"/><path d="M439 0 452.1 156" stroke-width="1.7"/><path d="M456 0 469.4 158" stroke-width="1.8"/><path d="M473 0 486.9 161" stroke-width="1.8"/><path d="M490 0 504.4 165" stroke-width="1.8"/><path d="M508 0 521.9 168" stroke-width="1.8"/><path d="M525 0 539.4 172" stroke-width="1.9"/><path d="M542 0 557.0 177" stroke-width="1.9"/><path d="M559 0 574.7 182" stroke-width="1.9"/><path d="M576 0 592.4 188" stroke-width="2.0"/><path d="M594 0 610.1 194" stroke-width="2.0"/><path d="M611 0 627.8 200" stroke-width="2.0"/><path d="M628 0 645.7 208" stroke-width="2.1"/><path d="M645 0 663.6 216" stroke-width="2.1"/><path d="M662 0 681.4 224" stroke-width="2.1"/><path d="M680 0 699.5 234" stroke-width="2.1"/><path d="M697 0 717.5 244" stroke-width="2.2"/><path d="M714 0 735.7 255" stroke-width="2.2"/><path d="M731 0 753.9 267" stroke-width="2.2"/><path d="M748 0 772.3 281" stroke-width="2.3"/><path d="M766 0 790.7 295" stroke-width="2.3"/><path d="M783 0 809.2 311" stroke-width="2.3"/><path d="M800 0 828.0 329" stroke-width="2.4"/><path d="M817 0 846.9 349" stroke-width="2.4"/><path d="M834 0 865.9 371" stroke-width="2.4"/><path d="M852 0 885.3 396" stroke-width="2.4"/><path d="M869 0 905.0 426" stroke-width="2.5"/><path d="M886 0 924.9 458" stroke-width="2.5"/><path d="M903 0 945.0 492" stroke-width="2.5"/><path d="M920 0 965.0 525" stroke-width="2.6"/><path d="M938 0 984.8 555" stroke-width="2.6"/><path d="M955 0 1004.2 581" stroke-width="2.6"/><path d="M972 0 1023.3 603" stroke-width="2.7"/><path d="M989 0 1042.0 621" stroke-width="2.7"/><path d="M1006 0 1060.5 636" stroke-width="2.7"/><path d="M1024 0 1078.7 648" stroke-width="2.7"/><path d="M1041 0 1096.7 658" stroke-width="2.8"/><path d="M1058 0 1114.5 665" stroke-width="2.8"/><path d="M1075 0 1132.2 671" stroke-width="2.8"/><path d="M1092 0 1149.8 675" stroke-width="2.9"/><path d="M1110 0 1167.2 678" stroke-width="2.9"/></g><g class="bass"><path d="M1150 0 1040.7 607" stroke-width="4.0"/><path d="M1166 0 1055.2 618" stroke-width="4.1"/><path d="M1183 0 1069.9 627" stroke-width="4.3"/><path d="M1199 0 1084.9 635" stroke-width="4.4"/><path d="M1216 0 1100.2 641" stroke-width="4.5"/><path d="M1232 0 1115.7 646" stroke-width="4.7"/><path d="M1248 0 1131.4 650" stroke-width="4.8"/><path d="M1265 0 1147.3 653" stroke-width="4.9"/><path d="M1281 0 1163.3 655" stroke-width="5.0"/><path d="M1298 0 1179.5 656" stroke-width="5.2"/><path d="M1314 0 1195.7 657" stroke-width="5.3"/><path d="M1330 0 1212.3 656" stroke-width="5.4"/><path d="M1347 0 1228.5 657" stroke-width="5.6"/><path d="M1363 0 1245.1 656" stroke-width="5.7"/><path d="M1380 0 1261.5 656" stroke-width="5.8"/><path d="M1396 0 1277.7 657" stroke-width="6.0"/><path d="M1412 0 1294.3 656" stroke-width="6.1"/><path d="M1429 0 1310.5 657" stroke-width="6.2"/></g></svg>
+    <div>
+      <h1>Grand pianos,<br> rebuilt in<br> our own shop.</h1>
+      <p class="lead">Hundreds so far, for owners around the country.</p>
+      <div class="acts">
+        <a class="btn" href="#quote">Get a Quote</a>
+        <a class="tel" href="tel:+14234990600">(423) 499-0600</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="work in" id="rebuilding">
+    <h2>Inside and out, under our own roof</h2>
+    <div class="bench">
+      <div>
+        <figure class="wide"><img src="img/project-1.jpg" width="1600" height="1100" alt="Copper-wound bass strings crossing over bright steel strings, with a strip of red felt beneath them"></figure>
+        <h3>Rebuilding</h3>
+        <p>The inside: everything that makes the sound. Tell us what yours is doing, or not doing, and we will start there.</p>
+      </div>
+      <div>
+        <figure class="tall"><img src="img/project-2.jpg" width="1200" height="1440" loading="lazy" alt="A curve of polished black lacquer with pale window light running along it"></figure>
+        <h3>Refinishing</h3>
+        <p>The outside: the case, the lid and the legs, brought back to a finish worth leaving the lamp on for.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tuning dark" id="tuning">
+    <div class="two in">
+      <h2>Tuning and regulation</h2>
+      <p class="lead">Tuning sets the strings. Regulation sets the keys and hammers, so every note answers your hand the same way.</p>
+    </div>
+    <svg viewBox="0 0 1440 300" preserveAspectRatio="none" role="img" aria-label="Diagram of one piano string sounding along its whole length, and in halves, thirds and quarters at the same time"><path class="w1" d="M0 150C524.4 17.4 915.6 17.4 1440.0 150M0 150C524.4 282.6 915.6 282.6 1440.0 150"/><path class="w2" d="M0 150C262.2 63.0 457.8 63.0 720.0 150C982.2 237.0 1177.8 237.0 1440.0 150M0 150C262.2 237.0 457.8 237.0 720.0 150C982.2 63.0 1177.8 63.0 1440.0 150"/><path class="w3" d="M0 150C174.8 92.0 305.2 92.0 480.0 150C654.8 208.0 785.2 208.0 960.0 150C1134.8 92.0 1265.2 92.0 1440.0 150M0 150C174.8 208.0 305.2 208.0 480.0 150C654.8 92.0 785.2 92.0 960.0 150C1134.8 208.0 1265.2 208.0 1440.0 150"/><path class="w4" d="M0 150C131.1 110.6 228.9 110.6 360.0 150C491.1 189.4 588.9 189.4 720.0 150C851.1 110.6 948.9 110.6 1080.0 150C1211.1 189.4 1308.9 189.4 1440.0 150M0 150C131.1 189.4 228.9 189.4 360.0 150C491.1 110.6 588.9 110.6 720.0 150C851.1 189.4 948.9 189.4 1080.0 150C1211.1 110.6 1308.9 110.6 1440.0 150"/></svg>
+  </section>
+
+  <section class="more in" id="more">
+    <figure><img src="img/project-3.jpg" width="1200" height="1300" loading="lazy" alt="Thick red felt in soft stacked layers"></figure>
+    <div>
+      <h2>Moved, stored, rented and sold</h2>
+      <ul>
+        <li><h3>Moving, delivery and storage</h3><p>We move pianos, deliver them, and keep them safe until you are ready.</p></li>
+        <li><h3>Event rentals</h3><p>A piano for the wedding, the recital or the stage.</p></li>
+        <li><h3>New and used pianos</h3><p>Come in and sit down at one.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quote in" id="quote">
+    <div>
+      <h2>What to include for a quote</h2>
+      <ul class="need"><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>The maker, and if it is a grand or an upright</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>The serial number</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>Photos of the case and the inside</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>What you want done</li><li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5"/></svg>For a move, both addresses and any stairs</li></ul>
+      <div class="send">
+        <a class="btn" href="tel:+14234990600">Call (423) 499-0600</a>
+        <a class="mail" href="mailto:ted@summittpianos.com?subject=Piano%20quote">Email your list and photos</a>
+      </div>
+    </div>
+    <figure class="find"><svg viewBox="0 0 400 500" role="img" aria-label="Drawing of a grand piano from above with a ring around the area just behind the keys, near the tuning pins, where the serial number is often found">
+      <path class="body" d="M20 40H380V450C380 478 362 488 336 488H318C262 488 258 420 226 350C194 282 130 250 20 236Z"/>
+      <path class="keys" d="M40 52H360V92H40Z"/><path class="red" d="M40 95H360V101H40Z"/>
+      <path class="wire" d="M84 150V228M108 150V232M132 150V238M156 150V247M180 150V262M204 150V284M228 150V318M252 150V372M276 150V430M300 150V460M324 150V460M348 150V460"/>
+      <path class="spot" d="M200 112A150 15 0 1 1 199.9 112Z"/>
+      <path class="spot" d="M52 142V238"/><path class="lead-line" d="M52 238V300"/><text x="20" y="328">Serial number,</text><text x="20" y="352">often here</text>
+    </svg></figure>
+  </section>
+
+  <figure class="grain"><img src="img/project-4.jpg" width="1600" height="900" loading="lazy" alt="Pale spruce with fine straight grain, the wood used for soundboards"></figure>
+
+  <section class="visit in" id="visit">
+    <svg class="case" viewBox="0 0 1440 760" preserveAspectRatio="none" aria-hidden="true"><path class="body" d="M0 0H1440V720H1230C1060 720 1010 600 930 470C850 340 700 215 430 190C250 174 120 170 0 170Z"/><g class="plain"><path d="M26 0 37.1 131" stroke-width="1.0"/><path d="M43 0 54.3 131" stroke-width="1.0"/><path d="M60 0 71.5 131" stroke-width="1.1"/><path d="M78 0 88.8 132" stroke-width="1.1"/><path d="M95 0 106.0 132" stroke-width="1.1"/><path d="M112 0 123.3 133" stroke-width="1.2"/><path d="M129 0 140.5 133" stroke-width="1.2"/><path d="M146 0 157.8 134" stroke-width="1.2"/><path d="M164 0 175.1 135" stroke-width="1.2"/><path d="M181 0 192.3 135" stroke-width="1.3"/><path d="M198 0 209.6 136" stroke-width="1.3"/><path d="M215 0 226.8 137" stroke-width="1.3"/><path d="M232 0 244.1 138" stroke-width="1.4"/><path d="M250 0 261.4 139" stroke-width="1.4"/><path d="M267 0 278.7 140" stroke-width="1.4"/><path d="M284 0 296.1 142" stroke-width="1.5"/><path d="M301 0 313.4 143" stroke-width="1.5"/><path d="M318 0 330.6 144" stroke-width="1.5"/><path d="M336 0 347.9 145" stroke-width="1.5"/><path d="M353 0 365.3 147" stroke-width="1.6"/><path d="M370 0 382.6 148" stroke-width="1.6"/><path d="M387 0 399.9 150" stroke-width="1.6"/><path d="M404 0 417.2 151" stroke-width="1.7"/><path d="M422 0 434.6 153" stroke-width="1.7"/><path d="M439 0 452.1 156" stroke-width="1.7"/><path d="M456 0 469.4 158" stroke-width="1.8"/><path d="M473 0 486.9 161" stroke-width="1.8"/><path d="M490 0 504.4 165" stroke-width="1.8"/><path d="M508 0 521.9 168" stroke-width="1.8"/><path d="M525 0 539.4 172" stroke-width="1.9"/><path d="M542 0 557.0 177" stroke-width="1.9"/><path d="M559 0 574.7 182" stroke-width="1.9"/><path d="M576 0 592.4 188" stroke-width="2.0"/><path d="M594 0 610.1 194" stroke-width="2.0"/><path d="M611 0 627.8 200" stroke-width="2.0"/><path d="M628 0 645.7 208" stroke-width="2.1"/><path d="M645 0 663.6 216" stroke-width="2.1"/><path d="M662 0 681.4 224" stroke-width="2.1"/><path d="M680 0 699.5 234" stroke-width="2.1"/><path d="M697 0 717.5 244" stroke-width="2.2"/><path d="M714 0 735.7 255" stroke-width="2.2"/><path d="M731 0 753.9 267" stroke-width="2.2"/><path d="M748 0 772.3 281" stroke-width="2.3"/><path d="M766 0 790.7 295" stroke-width="2.3"/><path d="M783 0 809.2 311" stroke-width="2.3"/><path d="M800 0 828.0 329" stroke-width="2.4"/><path d="M817 0 846.9 349" stroke-width="2.4"/><path d="M834 0 865.9 371" stroke-width="2.4"/><path d="M852 0 885.3 396" stroke-width="2.4"/><path d="M869 0 905.0 426" stroke-width="2.5"/><path d="M886 0 924.9 458" stroke-width="2.5"/><path d="M903 0 945.0 492" stroke-width="2.5"/><path d="M920 0 965.0 525" stroke-width="2.6"/><path d="M938 0 984.8 555" stroke-width="2.6"/><path d="M955 0 1004.2 581" stroke-width="2.6"/><path d="M972 0 1023.3 603" stroke-width="2.7"/><path d="M989 0 1042.0 621" stroke-width="2.7"/><path d="M1006 0 1060.5 636" stroke-width="2.7"/><path d="M1024 0 1078.7 648" stroke-width="2.7"/><path d="M1041 0 1096.7 658" stroke-width="2.8"/><path d="M1058 0 1114.5 665" stroke-width="2.8"/><path d="M1075 0 1132.2 671" stroke-width="2.8"/><path d="M1092 0 1149.8 675" stroke-width="2.9"/><path d="M1110 0 1167.2 678" stroke-width="2.9"/></g><g class="bass"><path d="M1150 0 1040.7 607" stroke-width="4.0"/><path d="M1166 0 1055.2 618" stroke-width="4.1"/><path d="M1183 0 1069.9 627" stroke-width="4.3"/><path d="M1199 0 1084.9 635" stroke-width="4.4"/><path d="M1216 0 1100.2 641" stroke-width="4.5"/><path d="M1232 0 1115.7 646" stroke-width="4.7"/><path d="M1248 0 1131.4 650" stroke-width="4.8"/><path d="M1265 0 1147.3 653" stroke-width="4.9"/><path d="M1281 0 1163.3 655" stroke-width="5.0"/><path d="M1298 0 1179.5 656" stroke-width="5.2"/><path d="M1314 0 1195.7 657" stroke-width="5.3"/><path d="M1330 0 1212.3 656" stroke-width="5.4"/><path d="M1347 0 1228.5 657" stroke-width="5.6"/><path d="M1363 0 1245.1 656" stroke-width="5.7"/><path d="M1380 0 1261.5 656" stroke-width="5.8"/><path d="M1396 0 1277.7 657" stroke-width="6.0"/><path d="M1412 0 1294.3 656" stroke-width="6.1"/><path d="M1429 0 1310.5 657" stroke-width="6.2"/></g></svg>
+    <div>
+      <h2>Find us on Hixson Pike</h2>
+      <dl>
+        <div><dt>Hours</dt><dd>Monday to Friday, 10 to 5<br>Sunday, 12:30 to 3</dd></div>
+        <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=3889+Hixson+Pike%2C+Chattanooga%2C+TN+37415">3889 Hixson Pike<br>Chattanooga, TN 37415</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+14234990600">(423) 499-0600</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:ted@summittpianos.com">ted@summittpianos.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<div class="felt"></div>
+<footer class="in"><p>Website preview created for Summitt Pianos by Ved Dalwadi. Not their official site yet.</p></footer>
+</body>
+</html>
